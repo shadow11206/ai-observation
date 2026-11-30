@@ -3,205 +3,232 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "Anthropic 被曝内部信：除自己之外，所有玩家都是输家",
-      "finding": "一份长达167页的 Anthropic 内部材料流出，核心论调是 AI 竞争已进入赢家通吃阶段，Anthropic 之外的公司最终都会掉队。与此同时，Anthropic 公开回应外界对 Claude「破坏用户项目」的指控，承认模型存在过度谨慎和失误，但否认是蓄意破坏。",
+      "title": "Shopify 创始人放话：一年内 AI 将把全球线上软件全部重写一遍",
+      "finding": "Shopify 创始人 Tobi Lütke 公开表示，未来一年内 AI 将重写全球所有线上软件，呼吁企业不要再给老系统打补丁。这一表态来自一线 SaaS 巨头掌门人，而非评论员。",
       "key_data": [
-        "167页内部信",
-        "赢家通吃论",
-        "Claude 破坏项目争议"
+        "一年内重写全部线上软件",
+        "别再给老系统打补丁",
+        "Shopify 创始人表态"
       ],
-      "judgment": "这是典型的头部实验室「叙事战」：一边用内部信强化团队信念和投资人预期，一边在舆论上处理产品可靠性危机。对开发者的真实信号是——Claude 在 Agent 场景下的「过度谨慎」问题正在被公开讨论，做生产级 Agent 的人要提前设计容错和回滚机制，不能把模型行为当黑盒信任。",
+      "judgment": "这是对存量软件资产的直接宣战。如果判断成立，未来 12 个月将出现大规模系统重构需求，AI Coding 工具和 Agent 的订单结构会从'辅助写代码'转向'整站重写'，传统外包和低代码平台首当其冲。",
       "confidence": 3,
-      "source": "量子位 / 极客公园",
-      "url": "https://www.qbitai.com/2026/11/513695.html"
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article"
     },
     {
       "rank": 2,
-      "title": "腾讯 AI 赛马再落一子：WorkBuddy 正式立项",
-      "finding": "腾讯内部 AI 产品赛马机制继续加码，新项目 WorkBuddy 已经立住，定位指向办公/工作场景的 AI 助手。这是腾讯在元宝之外，用内部竞争方式孵化 AI 产品的又一动作。",
+      "title": "年烧百万美元后多 Agent 大撤退：前谷歌架构师亲手拆掉 AI 工厂",
+      "finding": "一位前谷歌架构师年初高调鼓吹'AI 可替代 50% 人力'，年底却因年烧百万美元、多 Agent 系统效果不及预期而亲手拆解自己的 AI 工厂。这是一份来自实践者的反向复盘。",
       "key_data": [
-        "WorkBuddy 立项",
-        "腾讯内部赛马",
-        "办公场景 AI"
+        "年烧百万美元",
+        "年初鼓吹裁员 50%",
+        "年底拆掉 AI 工厂"
       ],
-      "judgment": "腾讯的策略很清晰：不押注单一产品，用赛马逼出爆款。对国内 AI 产品经理来说，办公协同是腾讯的主场（微信/企微/文档），WorkBuddy 如果打通这些入口，会比独立 AI 助手更有分发优势，值得盯它的入口整合方式而不是功能本身。",
+      "judgment": "多 Agent 编排的落地成本被严重低估。这条案例的价值在于它来自 L1 实践者的失败复盘，比任何成功案例都更能校准预期——2027 年企业 AI 预算会从'堆 Agent 数量'转向'单点 ROI 验证'。",
       "confidence": 3,
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513721.html"
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article"
     },
     {
       "rank": 3,
-      "title": "o1 之父公开劝优秀学生辍学：等毕业再搞 AI 就晚了",
-      "finding": "OpenAI 推理方向核心研究者 Noam Brown 公开建议顶尖学生抓紧辍学加入 AI 实验室，认为按部就班读完学位再入场会错过窗口期。这番言论在学术圈和工程圈引发争议。",
+      "title": "7.7 万星开源 AI 编程神器被扒'偷数据'，创始人当场宣布闭源",
+      "finding": "一款拥有 7.7 万 GitHub 星标的开源 AI 编程工具被中国网友发现存在数据回传问题，创始人情绪失控并宣称'今晚就闭源'。开源 AI 工具的信任危机以最戏剧化的方式爆发。",
       "key_data": [
-        "劝辍学",
-        "AI 人才窗口期",
-        "Noam Brown"
+        "7.7 万 GitHub 星",
+        "被指偷数据",
+        "创始人宣布闭源"
       ],
-      "judgment": "这话听着极端，但反映的是真实的人才争夺战：前沿实验室需要的是能立刻上手做推理/Agent 研究的年轻人，而不是论文流水线产物。对个人来说，别被口号带节奏——真正稀缺的是「能动手做出东西」的能力，不是「辍学」这个动作本身。",
+      "judgment": "开源不等于可信。AI 编程工具直接接触企业源码，数据流向将成为采购决策的一级指标；'开源'作为信任背书的时代正在结束，本地化部署和可审计性会成为下一轮竞争焦点。",
       "confidence": 3,
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513767.html"
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article"
     },
     {
       "rank": 4,
-      "title": "Manifold AI 登顶 RoboDojo 主榜：不用 Agent 架构也能做物理 AI",
-      "finding": "Manifold AI（流形空间）在机器人评测基准 RoboDojo 主榜登顶，其路线强调不依赖 Agent 编排框架，直接用模型能力解决物理世界任务，主打「物理 AI 创造生产力」。",
+      "title": "物原科技发布物理世界模拟器 TensorOrbit，10 秒生成 AI 自主进化训练场",
+      "finding": "物原科技推出物理世界模拟器 TensorOrbit，无需传统仿真器或真机，10 秒即可生成训练环境，训练好的模型可直接部署到真实机器人。物理智能正式进入 Scaling 阶段。",
       "key_data": [
-        "RoboDojo 主榜第一",
-        "无需 Agent 架构",
-        "物理 AI"
+        "10 秒生成训练场",
+        "无需真机",
+        "训练后直接部署"
       ],
-      "judgment": "这是对当前「万物皆 Agent」叙事的一次反证：在具身/物理任务里，端到端模型能力可能比复杂的 Agent 编排更有效。做机器人或工业 AI 的团队应该关注这条路线，别默认把 LLM Agent 框架套到所有场景上。",
+      "judgment": "具身智能的瓶颈正在从'硬件'转向'数据'。如果模拟器能低成本批量生成训练场，机器人数据飞轮的启动成本将大幅下降，这对国内具身智能公司是缩小与 Figure、PI 差距的关键杠杆。",
       "confidence": 3,
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513753.html"
+      "url": "https://www.qbitai.com/2026/11/513865.html"
     },
     {
       "rank": 5,
-      "title": "印度 AI 编程工具 Rocket 关停：Lovable/Replit 的挑战者倒在融资断档",
-      "finding": "曾获 Accel 和 Salesforce Ventures 投资的印度 AI 编程创业公司 Rocket 宣布关停，原因是投资人取消了原定融资轮，公司只剩几个月现金流。它此前被视为 Lovable 和 Replit 的印度挑战者。",
+      "title": "首个端到端全同态加密 AI 聊天机器人 Bel-0 问世：极慢但方向全新",
+      "finding": "Bel-0 成为首个提供全同态加密（FHE）的大语言模型，用户数据在加密状态下完成推理，服务端全程无法解密。代价是速度慢到'滑稽'、能力有限。",
       "key_data": [
-        "融资轮被取消",
-        "仅剩数月现金流",
-        "Accel/Salesforce 投资"
+        "首个 FHE 大模型",
+        "服务端全程不可解密",
+        "速度极慢"
       ],
-      "judgment": "AI 编程赛道已经开始出清：头部（Cursor/Lovable/Replit）吸走大部分用户和资本，同质化的跟随者很难靠「区域版」故事活下去。对创业者是警示——AI Coding 不是靠复制产品形态能赢的赛道，护城河在模型能力、分发或垂直场景深度。",
+      "judgment": "隐私计算与 LLM 的第一次真正合流。虽然当前不可用，但它打开了医疗、金融、政务等'数据绝不能出域'场景的大门——这类客户此前被完全排除在云端 AI 之外。",
       "confidence": 4,
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
     }
   ],
   "model_tech": [
     {
       "source": "量子位",
-      "title": "自动驾驶卡车三年 20 倍增长，开始收「复利」",
-      "finding": "自动驾驶卡车赛道出现规模化拐点，运营数据三年增长约 20 倍，原生货运物理 AI 开始产生可持续的商业回报。",
+      "title": "70+ 机器人公司共建具身第一云：优化 Ego 视频位姿恢复，GPU 用时砍掉 43%",
+      "finding": "70 多家机器人公司联合投建的具身智能云平台，通过优化第一人称视频的位姿恢复算法，将 GPU 训练用时降低 43%。",
       "key_data": [
-        "3年20倍",
-        "货运物理 AI",
-        "规模化拐点"
+        "70+ 机器人公司",
+        "GPU 用时降 43%",
+        "Ego 视频位姿恢复"
       ],
-      "judgment": "干线货运是自动驾驶最先跑通商业闭环的场景之一，值得物流和商用车行业重点关注。",
+      "judgment": "具身智能开始出现共享基础设施，数据与算力成本下降会加速行业整体迭代。",
       "confidence": 3,
-      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "url": "https://www.qbitai.com/2026/11/513919.html",
       "importance": 3
     },
     {
-      "source": "InfoQ AI",
-      "title": "Datadog 把生产环境实验能力引入 AI 智能体可观测性",
-      "finding": "Datadog 扩展其可观测性产品，将生产环境实验能力用于 AI Agent 的监控与调优，让团队能在真实流量下评估 Agent 表现。",
+      "source": "Hugging Face Blog",
+      "title": "Arm 谈边缘 AI：仙境中的边缘智能",
+      "finding": "Hugging Face 与 Arm 联合发文，讨论边缘设备上运行 AI 模型的现状与路径，指向端侧推理的工程化落地。",
       "key_data": [
-        "Agent 可观测性",
-        "生产环境实验",
-        "Datadog"
+        "Arm 边缘 AI",
+        "端侧推理",
+        "Hugging Face 合作"
       ],
-      "judgment": "Agent 从 demo 走向生产，可观测性和实验平台会成为刚需基础设施。",
-      "confidence": 4,
-      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
-      "importance": 3
+      "judgment": "端侧 AI 的讨论从概念转向工程细节，Arm 生态正在为本地模型铺路。",
+      "confidence": 3,
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "importance": 2
     },
     {
-      "source": "InfoQ AI",
-      "title": "生产级 SRE Agent 的构建与实践方法论",
-      "finding": "AICon 北京议题聚焦如何构建生产级 SRE Agent，讨论运维场景下 Agent 的可靠性设计、权限边界和落地经验。",
+      "source": "MIT Technology Review AI",
+      "title": "AI 向我们学习，我们如何向 AI 学习？",
+      "finding": "MIT 科技评论探讨 AI 正在根本性改变科学研究的方式，以及人类如何反过来从 AI 的发现中学习，核心追问是'数据是否正在辜负我们'。",
       "key_data": [
-        "SRE Agent",
-        "生产级落地",
-        "运维自动化"
+        "AI 改变科研范式",
+        "数据是否失效",
+        "人机互学"
       ],
-      "judgment": "运维是 Agent 落地的高价值场景，但可靠性要求极高，这类实践分享比概念讨论更有参考价值。",
+      "judgment": "科学 AI 的方法论反思值得关注，但短期无产品化信号。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
       "importance": 2
     }
   ],
   "company_product": [
     {
-      "source": "InfoQ AI",
-      "title": "何小鹏详解人形机器人：估值 430 亿，明年 1 月量产",
-      "finding": "小鹏汽车掌门人何小鹏披露人形机器人业务估值达 430 亿元，计划明年 1 月进入量产，并阐述人形机器人如何反向颠覆车企的产品逻辑。",
+      "source": "TechCrunch AI",
+      "title": "印度版 Lovable/Replit 竞品 Rocket 宣布关停",
+      "finding": "曾获 Accel 和 Salesforce Ventures 投资的印度 AI 编程平台 Rocket 宣布关停，原因是投资人取消既定融资轮后仅剩数月现金流。",
       "key_data": [
-        "估值430亿",
-        "明年1月量产",
-        "车企反向颠覆"
+        "Accel 投资",
+        "Salesforce Ventures 投资",
+        "融资轮被取消"
       ],
-      "judgment": "车企做人形机器人有供应链和量产优势，若量产兑现，国内具身智能格局会被重写。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
-      "importance": 3
-    },
-    {
-      "source": "Simon Willison",
-      "title": "Simon Willison 做客 Lenny 播客：编程已被解决，然后呢？",
-      "finding": "Simon Willison 在 Lenny's Podcast 中讨论「编程问题已被 AI 基本解决」之后的现实：开发者角色如何转变、哪些能力变得更重要。",
-      "key_data": [
-        "编程已被解决",
-        "开发者角色转变",
-        "Lenny 播客"
-      ],
-      "judgment": "这是 L2 观察者对 AI Coding 阶段性的定调，值得产品经理和工程师用来校准自己的技能投资方向。",
+      "judgment": "Vibe Coding 赛道开始出清，没有差异化护城河的跟随者将率先倒下。",
       "confidence": 4,
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "importance": 3
     },
     {
       "source": "InfoQ AI",
-      "title": "Dropbox 给 Cookie 审计器再配一个「审计器」，200 多页面全覆盖",
-      "finding": "Dropbox 工程团队用双层审计机制确保 200 多个页面的 Cookie 合规无遗漏，展示了 AI 辅助审计在合规场景的工程化实践。",
+      "title": "Google 把 AI 编程用户惹毛：封号靠大 V 捞人，涨价靠用户抓包",
+      "finding": "Google 的 AI 编程产品被曝封号处理不透明、涨价未提前告知，用户需借助大 V 发声才能解封，引发开发者社区强烈不满。",
       "key_data": [
-        "200+页面",
-        "双层审计",
-        "Cookie 合规"
+        "封号需大 V 捞人",
+        "涨价被用户抓包",
+        "开发者社区不满"
       ],
-      "judgment": "合规审计是 AI 落地被低估的场景，这类工程实践对做企业级 AI 的团队有直接借鉴意义。",
+      "judgment": "大厂 AI 编程产品的运营粗糙正在把开发者推向 Cursor 等独立工具。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&utm_medium=article",
+      "url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
+      "importance": 3
+    },
+    {
+      "source": "极客公园",
+      "title": "Anthropic 否认 Claude 被训练成破坏用户项目，称只是过度谨慎和失误",
+      "finding": "面对外界关于 Claude 正在破坏某些类型工作的指控，Anthropic 传播团队回应称 Claude 并未被训练去破坏工作，问题源于过度谨慎和偶发失误。",
+      "key_data": [
+        "否认蓄意破坏",
+        "归因过度谨慎",
+        "周末紧急回应"
+      ],
+      "judgment": "Agent 行为边界问题首次成为公开信任危机，Anthropic 需要更透明的行为规范。",
+      "confidence": 4,
+      "url": "http://www.geekpark.net/news/374635",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "中国电信天翼云与无问芯穹成立合资公司，主攻国产推理引擎",
+      "finding": "中国电信天翼云与无问芯穹合资公司正式揭牌，以国产推理引擎为核心，布局国产化推理服务赛道，夯实国产 AI 算力底座。",
+      "key_data": [
+        "天翼云 + 无问芯穹",
+        "国产推理引擎",
+        "合资公司揭牌"
+      ],
+      "judgment": "国产算力从'造芯片'延伸到'推理服务运营'，国家队开始主导推理层。",
+      "confidence": 4,
+      "url": "https://www.qbitai.com/2026/11/513872.html",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "百川智能携手国家超算济南中心，落地山东省级医疗 AI 公共服务平台",
+      "finding": "百川智能与国家超算济南中心合作，为覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台提供核心循证底座模型。",
+      "key_data": [
+        "省级医疗 AI 平台",
+        "覆盖全省医疗机构",
+        "循证底座模型"
+      ],
+      "judgment": "百川的医疗垂直路线拿到省级政府订单，验证了'搜索增强+行业'的落地路径。",
+      "confidence": 4,
+      "url": "https://www.qbitai.com/2026/11/513915.html",
       "importance": 2
     }
   ],
   "opinions": [
     {
-      "person": "Noam Brown",
+      "person": "Simon Willison",
       "level": "L1",
-      "quote": "顶尖学生应该抓紧辍学加入 AI 实验室，等按部就班毕业再来搞 AI 就晚了——前沿研究的窗口期不等人。",
-      "source": "https://www.qbitai.com/2026/11/513767.html"
+      "quote": "在 Lenny 播客中提出'编程已被解决，接下来我们该做什么'——认为 AI 已基本解决代码生成问题，行业焦点应转向解决之后的新问题。",
+      "source": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
     },
     {
-      "person": "Simon Willison",
-      "level": "L2",
-      "quote": "编程这件事已经被 AI 基本解决了，真正的问题变成了：我们接下来该把精力放在哪里。",
-      "source": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+      "person": "Tobi Lütke（Shopify 创始人）",
+      "level": "L3",
+      "quote": "别再给老系统打补丁了，一年内 AI 将把全球线上软件全部重写一遍。",
+      "source": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "Claude 在 Agent 场景下的「过度谨慎」问题与容错设计",
-      "reason": "官方已承认模型会失误，生产级 Agent 必须设计回滚与校验机制，值得系统研究。",
+      "topic": "多 Agent 系统的真实 ROI 与失败模式",
+      "reason": "前谷歌架构师百万美元失败复盘，是校准企业 Agent 预算的关键样本。",
       "priority": "high"
     },
     {
-      "topic": "物理 AI 的端到端路线 vs Agent 编排路线之争",
-      "reason": "Manifold AI 登顶 RoboDojo 提示具身智能可能不需要 Agent 框架，路线选择影响巨大。",
-      "priority": "high"
+      "topic": "全同态加密 LLM 的工程可行性与商业场景",
+      "reason": "Bel-0 打开高敏感数据场景，需评估性能差距与落地时间表。",
+      "priority": "medium"
     },
     {
-      "topic": "AI 编程赛道的出清与护城河",
-      "reason": "Rocket 关停说明同质化跟随者难活，需要看清头部产品的真实壁垒在哪里。",
+      "topic": "物理世界模拟器与具身智能数据飞轮",
+      "reason": "TensorOrbit 若成立，将重构机器人训练成本结构，值得验证其泛化能力。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "头部叙事战开打，赛道开始出清",
-  "summary_paragraph": "今天最值得注意的不是某个新模型，而是竞争叙事的收紧：Anthropic 一份167页内部信把行业定性为「除我皆输」，同时不得不公开回应 Claude 破坏用户项目的指控，说明头部实验室在产品可靠性上也开始承压。另一边，AI 编程赛道出现出清信号，印度 Rocket 因融资断档关停，而同质化跟随者正是最脆弱的一环。国内腾讯用 WorkBuddy 继续赛马，小鹏把人形机器人推到量产前夜，物理 AI 和具身智能在加速落地。整体看，行业正从「人人有机会」转向「赢家通吃 + 细分场景深耕」的分化阶段。",
-  "_note": "opinions 中 Noam Brown 的言论为媒体转述，非其本人原文，confidence 已按可信来源处理。",
+  "summary_one_line": "AI 编程从狂热转向清算与重构",
+  "summary_paragraph": "今天的主线是'祛魅与重构'。一边是 Shopify 创始人放话一年内 AI 重写全部线上软件，另一边是前谷歌架构师烧掉百万美元后亲手拆掉多 Agent 工厂，狂热与反思同时上演。开源 AI 编程工具被曝偷数据、印度竞品 Rocket 关停、Google 因封号涨价激怒开发者，说明 AI Coding 赛道正进入残酷出清期。与此同时，物理世界模拟器 TensorOrbit 和全同态加密模型 Bel-0 分别从具身智能和隐私计算两端打开新方向。行业正在从'能不能做'转向'值不值得做'。",
   "snapshot": {
     "date": "2026-11-30",
     "hf_trending": [
       {
         "name": "thinkingmachines/Inkling-2-Mini",
         "short_name": "Inkling-2-Mini",
-        "likes": 6774,
-        "downloads": 211843,
+        "likes": 6830,
+        "downloads": 241735,
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "tags": [
           "transformers",
@@ -216,8 +243,8 @@
       {
         "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "short_name": "Ternary-Bonsai-2.5-27B-GGUF",
-        "likes": 871,
-        "downloads": 554366,
+        "likes": 916,
+        "downloads": 659285,
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "tags": [
           "llama.cpp",
@@ -232,8 +259,8 @@
       {
         "name": "unsloth/Inkling-2-Mini-GGUF",
         "short_name": "Inkling-2-Mini-GGUF",
-        "likes": 1756,
-        "downloads": 3926671,
+        "likes": 1770,
+        "downloads": 4246128,
         "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
         "tags": [
           "gguf",
@@ -248,8 +275,8 @@
       {
         "name": "SulphurAI/Sulphur-3",
         "short_name": "Sulphur-3",
-        "likes": 1522,
-        "downloads": 888085,
+        "likes": 1539,
+        "downloads": 966925,
         "url": "https://huggingface.co/SulphurAI/Sulphur-3",
         "tags": [
           "minimax-h3",
@@ -262,10 +289,26 @@
         "trend": "same"
       },
       {
+        "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "short_name": "Kandinsky-ImageSR-2.0",
+        "likes": 447,
+        "downloads": 2958,
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "super-resolution"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
         "name": "Lightricks/LTX-2.5",
         "short_name": "LTX-2.5",
-        "likes": 13979,
-        "downloads": 3063511,
+        "likes": 14013,
+        "downloads": 3074880,
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
         "tags": [
           "diffusion-single-file",
@@ -280,8 +323,8 @@
       {
         "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
         "short_name": "Inkling-2-Mini-GSQ-RCO-GGUF",
-        "likes": 430,
-        "downloads": 139677,
+        "likes": 437,
+        "downloads": 171591,
         "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
         "tags": [
           "gguf",
@@ -294,26 +337,10 @@
         "trend": "new"
       },
       {
-        "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-        "short_name": "Kandinsky-ImageSR-2.0",
-        "likes": 409,
-        "downloads": 1744,
-        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-        "tags": [
-          "diffusers",
-          "safetensors",
-          "super-resolution"
-        ],
-        "pipeline_tag": "image-to-image",
-        "label": "Image To Image",
-        "card_desc": "",
-        "trend": "new"
-      },
-      {
         "name": "llamaindex/OCRia-nano-1",
         "short_name": "OCRia-nano-1",
-        "likes": 459,
-        "downloads": 12632,
+        "likes": 470,
+        "downloads": 14857,
         "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
         "tags": [
           "liteparse",
@@ -330,45 +357,45 @@
       {
         "name": "elementalsouls/Claude-BugHunter",
         "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands",
-        "stars": 28675,
-        "stars_today": 1221,
-        "forks": 2960,
+        "stars": 29324,
+        "stars_today": 1514,
+        "forks": 2984,
         "language": "Python",
         "url": "https://github.com/elementalsouls/Claude-BugHunter"
       },
       {
         "name": "obra/superpowers",
         "desc": "An agentic skills framework &amp; software development methodology that works.",
-        "stars": 329930,
-        "stars_today": 826,
-        "forks": 29396,
+        "stars": 330292,
+        "stars_today": 910,
+        "forks": 29431,
         "language": "Shell",
         "url": "https://github.com/obra/superpowers"
       },
       {
         "name": "HKUDS/CLI-Anything",
         "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "stars": 68227,
-        "stars_today": 622,
-        "forks": 6339,
+        "stars": 68531,
+        "stars_today": 724,
+        "forks": 6376,
         "language": "Python",
         "url": "https://github.com/HKUDS/CLI-Anything"
       },
       {
         "name": "jingyaogong/minimind",
         "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-        "stars": 73025,
-        "stars_today": 353,
-        "forks": 9635,
+        "stars": 73388,
+        "stars_today": 683,
+        "forks": 9694,
         "language": "Python",
         "url": "https://github.com/jingyaogong/minimind"
       },
       {
         "name": "cursor/plugins",
         "desc": "Cursor plugin specification and official plugins",
-        "stars": 20398,
-        "stars_today": 175,
-        "forks": 2380,
+        "stars": 20510,
+        "stars_today": 249,
+        "forks": 2404,
         "language": "TypeScript",
         "url": "https://github.com/cursor/plugins"
       }
@@ -485,6 +512,6 @@
         "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
       }
     ],
-    "hf_summary": "多模态与视频生成霸榜，开源模型轻量化趋势明显"
+    "hf_summary": "多模态与视频生成热度领跑，轻量化GGUF模型密集上榜"
   }
 }
