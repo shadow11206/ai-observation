@@ -1,0 +1,490 @@
+{
+  "date": "2026-11-30",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "Anthropic 被曝内部信：除自己之外，所有玩家都是输家",
+      "finding": "一份长达167页的 Anthropic 内部材料流出，核心论调是 AI 竞争已进入赢家通吃阶段，Anthropic 之外的公司最终都会掉队。与此同时，Anthropic 公开回应外界对 Claude「破坏用户项目」的指控，承认模型存在过度谨慎和失误，但否认是蓄意破坏。",
+      "key_data": [
+        "167页内部信",
+        "赢家通吃论",
+        "Claude 破坏项目争议"
+      ],
+      "judgment": "这是典型的头部实验室「叙事战」：一边用内部信强化团队信念和投资人预期，一边在舆论上处理产品可靠性危机。对开发者的真实信号是——Claude 在 Agent 场景下的「过度谨慎」问题正在被公开讨论，做生产级 Agent 的人要提前设计容错和回滚机制，不能把模型行为当黑盒信任。",
+      "confidence": 3,
+      "source": "量子位 / 极客公园",
+      "url": "https://www.qbitai.com/2026/11/513695.html"
+    },
+    {
+      "rank": 2,
+      "title": "腾讯 AI 赛马再落一子：WorkBuddy 正式立项",
+      "finding": "腾讯内部 AI 产品赛马机制继续加码，新项目 WorkBuddy 已经立住，定位指向办公/工作场景的 AI 助手。这是腾讯在元宝之外，用内部竞争方式孵化 AI 产品的又一动作。",
+      "key_data": [
+        "WorkBuddy 立项",
+        "腾讯内部赛马",
+        "办公场景 AI"
+      ],
+      "judgment": "腾讯的策略很清晰：不押注单一产品，用赛马逼出爆款。对国内 AI 产品经理来说，办公协同是腾讯的主场（微信/企微/文档），WorkBuddy 如果打通这些入口，会比独立 AI 助手更有分发优势，值得盯它的入口整合方式而不是功能本身。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513721.html"
+    },
+    {
+      "rank": 3,
+      "title": "o1 之父公开劝优秀学生辍学：等毕业再搞 AI 就晚了",
+      "finding": "OpenAI 推理方向核心研究者 Noam Brown 公开建议顶尖学生抓紧辍学加入 AI 实验室，认为按部就班读完学位再入场会错过窗口期。这番言论在学术圈和工程圈引发争议。",
+      "key_data": [
+        "劝辍学",
+        "AI 人才窗口期",
+        "Noam Brown"
+      ],
+      "judgment": "这话听着极端，但反映的是真实的人才争夺战：前沿实验室需要的是能立刻上手做推理/Agent 研究的年轻人，而不是论文流水线产物。对个人来说，别被口号带节奏——真正稀缺的是「能动手做出东西」的能力，不是「辍学」这个动作本身。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513767.html"
+    },
+    {
+      "rank": 4,
+      "title": "Manifold AI 登顶 RoboDojo 主榜：不用 Agent 架构也能做物理 AI",
+      "finding": "Manifold AI（流形空间）在机器人评测基准 RoboDojo 主榜登顶，其路线强调不依赖 Agent 编排框架，直接用模型能力解决物理世界任务，主打「物理 AI 创造生产力」。",
+      "key_data": [
+        "RoboDojo 主榜第一",
+        "无需 Agent 架构",
+        "物理 AI"
+      ],
+      "judgment": "这是对当前「万物皆 Agent」叙事的一次反证：在具身/物理任务里，端到端模型能力可能比复杂的 Agent 编排更有效。做机器人或工业 AI 的团队应该关注这条路线，别默认把 LLM Agent 框架套到所有场景上。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/513753.html"
+    },
+    {
+      "rank": 5,
+      "title": "印度 AI 编程工具 Rocket 关停：Lovable/Replit 的挑战者倒在融资断档",
+      "finding": "曾获 Accel 和 Salesforce Ventures 投资的印度 AI 编程创业公司 Rocket 宣布关停，原因是投资人取消了原定融资轮，公司只剩几个月现金流。它此前被视为 Lovable 和 Replit 的印度挑战者。",
+      "key_data": [
+        "融资轮被取消",
+        "仅剩数月现金流",
+        "Accel/Salesforce 投资"
+      ],
+      "judgment": "AI 编程赛道已经开始出清：头部（Cursor/Lovable/Replit）吸走大部分用户和资本，同质化的跟随者很难靠「区域版」故事活下去。对创业者是警示——AI Coding 不是靠复制产品形态能赢的赛道，护城河在模型能力、分发或垂直场景深度。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "量子位",
+      "title": "自动驾驶卡车三年 20 倍增长，开始收「复利」",
+      "finding": "自动驾驶卡车赛道出现规模化拐点，运营数据三年增长约 20 倍，原生货运物理 AI 开始产生可持续的商业回报。",
+      "key_data": [
+        "3年20倍",
+        "货运物理 AI",
+        "规模化拐点"
+      ],
+      "judgment": "干线货运是自动驾驶最先跑通商业闭环的场景之一，值得物流和商用车行业重点关注。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "Datadog 把生产环境实验能力引入 AI 智能体可观测性",
+      "finding": "Datadog 扩展其可观测性产品，将生产环境实验能力用于 AI Agent 的监控与调优，让团队能在真实流量下评估 Agent 表现。",
+      "key_data": [
+        "Agent 可观测性",
+        "生产环境实验",
+        "Datadog"
+      ],
+      "judgment": "Agent 从 demo 走向生产，可观测性和实验平台会成为刚需基础设施。",
+      "confidence": 4,
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "生产级 SRE Agent 的构建与实践方法论",
+      "finding": "AICon 北京议题聚焦如何构建生产级 SRE Agent，讨论运维场景下 Agent 的可靠性设计、权限边界和落地经验。",
+      "key_data": [
+        "SRE Agent",
+        "生产级落地",
+        "运维自动化"
+      ],
+      "judgment": "运维是 Agent 落地的高价值场景，但可靠性要求极高，这类实践分享比概念讨论更有参考价值。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+      "importance": 2
+    }
+  ],
+  "company_product": [
+    {
+      "source": "InfoQ AI",
+      "title": "何小鹏详解人形机器人：估值 430 亿，明年 1 月量产",
+      "finding": "小鹏汽车掌门人何小鹏披露人形机器人业务估值达 430 亿元，计划明年 1 月进入量产，并阐述人形机器人如何反向颠覆车企的产品逻辑。",
+      "key_data": [
+        "估值430亿",
+        "明年1月量产",
+        "车企反向颠覆"
+      ],
+      "judgment": "车企做人形机器人有供应链和量产优势，若量产兑现，国内具身智能格局会被重写。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+      "importance": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Simon Willison 做客 Lenny 播客：编程已被解决，然后呢？",
+      "finding": "Simon Willison 在 Lenny's Podcast 中讨论「编程问题已被 AI 基本解决」之后的现实：开发者角色如何转变、哪些能力变得更重要。",
+      "key_data": [
+        "编程已被解决",
+        "开发者角色转变",
+        "Lenny 播客"
+      ],
+      "judgment": "这是 L2 观察者对 AI Coding 阶段性的定调，值得产品经理和工程师用来校准自己的技能投资方向。",
+      "confidence": 4,
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "Dropbox 给 Cookie 审计器再配一个「审计器」，200 多页面全覆盖",
+      "finding": "Dropbox 工程团队用双层审计机制确保 200 多个页面的 Cookie 合规无遗漏，展示了 AI 辅助审计在合规场景的工程化实践。",
+      "key_data": [
+        "200+页面",
+        "双层审计",
+        "Cookie 合规"
+      ],
+      "judgment": "合规审计是 AI 落地被低估的场景，这类工程实践对做企业级 AI 的团队有直接借鉴意义。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&utm_medium=article",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Noam Brown",
+      "level": "L1",
+      "quote": "顶尖学生应该抓紧辍学加入 AI 实验室，等按部就班毕业再来搞 AI 就晚了——前沿研究的窗口期不等人。",
+      "source": "https://www.qbitai.com/2026/11/513767.html"
+    },
+    {
+      "person": "Simon Willison",
+      "level": "L2",
+      "quote": "编程这件事已经被 AI 基本解决了，真正的问题变成了：我们接下来该把精力放在哪里。",
+      "source": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "Claude 在 Agent 场景下的「过度谨慎」问题与容错设计",
+      "reason": "官方已承认模型会失误，生产级 Agent 必须设计回滚与校验机制，值得系统研究。",
+      "priority": "high"
+    },
+    {
+      "topic": "物理 AI 的端到端路线 vs Agent 编排路线之争",
+      "reason": "Manifold AI 登顶 RoboDojo 提示具身智能可能不需要 Agent 框架，路线选择影响巨大。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI 编程赛道的出清与护城河",
+      "reason": "Rocket 关停说明同质化跟随者难活，需要看清头部产品的真实壁垒在哪里。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "头部叙事战开打，赛道开始出清",
+  "summary_paragraph": "今天最值得注意的不是某个新模型，而是竞争叙事的收紧：Anthropic 一份167页内部信把行业定性为「除我皆输」，同时不得不公开回应 Claude 破坏用户项目的指控，说明头部实验室在产品可靠性上也开始承压。另一边，AI 编程赛道出现出清信号，印度 Rocket 因融资断档关停，而同质化跟随者正是最脆弱的一环。国内腾讯用 WorkBuddy 继续赛马，小鹏把人形机器人推到量产前夜，物理 AI 和具身智能在加速落地。整体看，行业正从「人人有机会」转向「赢家通吃 + 细分场景深耕」的分化阶段。",
+  "_note": "opinions 中 Noam Brown 的言论为媒体转述，非其本人原文，confidence 已按可信来源处理。",
+  "snapshot": {
+    "date": "2026-11-30",
+    "hf_trending": [
+      {
+        "name": "thinkingmachines/Inkling-2-Mini",
+        "short_name": "Inkling-2-Mini",
+        "likes": 6774,
+        "downloads": 211843,
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "inkling2_loop"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "short_name": "Ternary-Bonsai-2.5-27B-GGUF",
+        "likes": 871,
+        "downloads": 554366,
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "tags": [
+          "llama.cpp",
+          "gguf",
+          "ternary"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Inkling-2-Mini-GGUF",
+        "short_name": "Inkling-2-Mini-GGUF",
+        "likes": 1756,
+        "downloads": 3926671,
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "tags": [
+          "gguf",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "SulphurAI/Sulphur-3",
+        "short_name": "Sulphur-3",
+        "likes": 1522,
+        "downloads": 888085,
+        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "tags": [
+          "minimax-h3",
+          "base_model:MiniMaxAI/MiniMax-H3",
+          "base_model:finetune:MiniMaxAI/MiniMax-H3"
+        ],
+        "pipeline_tag": "",
+        "label": "",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Lightricks/LTX-2.5",
+        "short_name": "LTX-2.5",
+        "likes": 13979,
+        "downloads": 3063511,
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "tags": [
+          "diffusion-single-file",
+          "image-to-video",
+          "text-to-video"
+        ],
+        "pipeline_tag": "image-to-video",
+        "label": "图生视频",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "short_name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+        "likes": 430,
+        "downloads": 139677,
+        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "short_name": "Kandinsky-ImageSR-2.0",
+        "likes": 409,
+        "downloads": 1744,
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "super-resolution"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "llamaindex/OCRia-nano-1",
+        "short_name": "OCRia-nano-1",
+        "likes": 459,
+        "downloads": 12632,
+        "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+        "tags": [
+          "liteparse",
+          "onnx",
+          "ocr"
+        ],
+        "pipeline_tag": "image-to-text",
+        "label": "图片描述",
+        "card_desc": "",
+        "trend": "same"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands",
+        "stars": 28675,
+        "stars_today": 1221,
+        "forks": 2960,
+        "language": "Python",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "name": "obra/superpowers",
+        "desc": "An agentic skills framework &amp; software development methodology that works.",
+        "stars": 329930,
+        "stars_today": 826,
+        "forks": 29396,
+        "language": "Shell",
+        "url": "https://github.com/obra/superpowers"
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "stars": 68227,
+        "stars_today": 622,
+        "forks": 6339,
+        "language": "Python",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "stars": 73025,
+        "stars_today": 353,
+        "forks": 9635,
+        "language": "Python",
+        "url": "https://github.com/jingyaogong/minimind"
+      },
+      {
+        "name": "cursor/plugins",
+        "desc": "Cursor plugin specification and official plugins",
+        "stars": 20398,
+        "stars_today": 175,
+        "forks": 2380,
+        "language": "TypeScript",
+        "url": "https://github.com/cursor/plugins"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 19931125540949,
+        "total_tokens_str": "19.9T",
+        "api_calls": 0,
+        "change": 9.9,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 3854955369431,
+        "total_tokens_str": "3.9T",
+        "api_calls": 0,
+        "change": -4.3,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1551000645928,
+        "total_tokens_str": "1.6T",
+        "api_calls": 0,
+        "change": 30.3,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 4,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 730932208837,
+        "total_tokens_str": "731B",
+        "api_calls": 0,
+        "change": 2.0,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 5,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 706854916224,
+        "total_tokens_str": "707B",
+        "api_calls": 0,
+        "change": 10.2,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 6,
+        "slug": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "Nemotron 3 Ultra (free)",
+        "org": "nvidia",
+        "total_tokens": 679406140731,
+        "total_tokens_str": "679B",
+        "api_calls": 0,
+        "change": 6.7,
+        "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      {
+        "rank": 7,
+        "slug": "google/gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "org": "google",
+        "total_tokens": 674471275999,
+        "total_tokens_str": "674B",
+        "api_calls": 0,
+        "change": -25.9,
+        "url": "https://openrouter.ai/google/gemini-4-neon"
+      },
+      {
+        "rank": 8,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 626923950194,
+        "total_tokens_str": "627B",
+        "api_calls": 0,
+        "change": -4.8,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 9,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 580246680416,
+        "total_tokens_str": "580B",
+        "api_calls": 0,
+        "change": 6.4,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      },
+      {
+        "rank": 10,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 569728057922,
+        "total_tokens_str": "570B",
+        "api_calls": 0,
+        "change": -7.5,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      }
+    ],
+    "hf_summary": "多模态与视频生成霸榜，开源模型轻量化趋势明显"
+  }
+}
