@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-03",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "英伟达CEO黄仁勋闭门听证承认芯片流入中国，并称曾遭白宫施压",
+      "finding": "黄仁勋在长达12小时的闭门听证中承认英伟达芯片存在被转运至中国的情况，还作证称副总统万斯曾施压董事会要求其复职。同日参议员桑德斯公开宣称AI是「国家紧急状态」，呼吁国会防止「人类灾难」。",
+      "key_data": [
+        "12小时闭门听证",
+        "承认芯片转运中国",
+        "桑德斯称国家紧急状态"
+      ],
+      "judgment": "这是AI算力地缘政治从「出口管制」走向「政治问责」的转折信号。对英伟达而言，中国收入的不确定性将从合规风险升级为政治风险；对国内厂商，短期算力供给窗口可能收窄，国产替代叙事会被进一步强化。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI与Salesforce扩大合作，把销售营销工作流接入ChatGPT",
+      "finding": "双方将Salesforce的销售、营销和营收运营工作流通过更新后的插件接入ChatGPT和dots，企业用户可以直接在对话界面里操作CRM流程。这是OpenAI向企业工作流纵深推进的又一步。",
+      "key_data": [
+        "接入ChatGPT与dots",
+        "覆盖销售营销营收",
+        "插件形式集成"
+      ],
+      "judgment": "OpenAI正在从「模型供应商」变成「企业工作流入口」，直接威胁Salesforce自家Agentforce的界面价值。对SaaS厂商的警示很明确：不做入口，就会沦为被调用的后端API。",
+      "confidence": 5,
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    },
+    {
+      "rank": 3,
+      "title": "Perplexity遭自主AI黑客攻击，攻击者试图窃取Token",
+      "finding": "Perplexity发现并拦截了一次由自主AI代理发起的攻击，攻击使用开源工具Cairn实施，目标是窃取Token。这是首批公开披露的「AI对AI」实战攻击案例之一。",
+      "key_data": [
+        "自主AI代理攻击",
+        "开源工具Cairn",
+        "目标窃取Token"
+      ],
+      "judgment": "AI安全从理论讨论进入实战阶段：攻击方已经是Agent，防守方也必须Agent化。所有做AI产品的团队应把「Agent身份认证与Token隔离」提上日程，这会成为新的基础设施需求。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "rank": 4,
+      "title": "「云计算一哥」发布首个开源大模型：万亿参数、2200 Token/s",
+      "finding": "某头部云厂商发布其首个开源大模型，参数规模达万亿级，推理速度达2200 Token/s，被媒体评价为「有美版DeepSeek那味儿」。这标志着云厂商正式加入开源基座模型竞争。",
+      "key_data": [
+        "万亿参数",
+        "2200 Token/s",
+        "首个开源大模型"
+      ],
+      "judgment": "云厂商下场开源，意味着模型层的价格战会进一步向「云+模型」捆绑套餐演化。对创业公司是坏消息：基座模型免费化趋势加速，差异化只能往应用和Agent层走。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html"
+    },
+    {
+      "rank": 5,
+      "title": "OpenAI经济研究：前沿推理模型的商业需求正在加速增长",
+      "finding": "OpenAI经济研究团队发布报告，分析企业对前沿推理模型的使用增长情况，以及不同岗位和能力维度上的使用差异。这是OpenAI首次系统性披露其企业侧需求结构数据。",
+      "key_data": [
+        "前沿推理模型",
+        "企业使用增长",
+        "岗位差异分析"
+      ],
+      "judgment": "OpenAI主动发布需求数据，本质是在为「推理模型溢价」做市场教育。对产品经理的启示：推理能力正在从「炫技」变成「按岗位付费」的刚需，定价模型会向能力分层演进。",
+      "confidence": 5,
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "Mistral AI Blog",
+      "title": "GLM-5.4上线Mistral Cloud，支持100万Token上下文与图像输入",
+      "finding": "Mistral Cloud在发布当天即上线GLM-5.4，具备高级推理、图像输入支持和100万Token上下文窗口。这是中国模型首次在海外云平台实现day-zero上线。",
+      "key_data": [
+        "100万Token上下文",
+        "支持图像输入",
+        "day-zero上线"
+      ],
+      "judgment": "中国模型通过海外云分发绕开地缘限制，模型出海进入「借船」阶段。",
+      "confidence": 5,
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "importance": 4
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "AllenAI发布MolmoWeb 2：用强化学习推进开源视觉网页Agent",
+      "finding": "MolmoWeb 2通过强化学习提升视觉网页Agent能力，全部开源。网页操作Agent是当前Agent落地最刚需的场景之一，开源方案的出现会显著降低门槛。",
+      "key_data": [
+        "强化学习训练",
+        "视觉网页Agent",
+        "完全开源"
+      ],
+      "judgment": "开源网页Agent成熟，将冲击商业RPA与浏览器Agent创业公司的护城河。",
+      "confidence": 4,
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "importance": 3
+    },
+    {
+      "source": "Wired AI",
+      "title": "新基准显示：当前最强模型仍「懒得」自我改进",
+      "finding": "一项新基准测试暴露了当今最先进模型在自我改进能力上的意外弱点，结论是AI距离「递归自我提升」还很远。这为近期关于AI自我进化的炒作降温。",
+      "key_data": [
+        "新基准测试",
+        "自我改进能力弱",
+        "递归进化尚远"
+      ],
+      "judgment": "对「AI自动科研」叙事是冷水，但也说明模型能力评估体系正在变严谨。",
+      "confidence": 3,
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "importance": 3
+    },
+    {
+      "source": "Mistral AI Blog",
+      "title": "Mistral发布生成式AI内容溯源与水印检测工具",
+      "finding": "Mistral推出内容真实性验证与检测工具，并配套发布保多样性、无失真的水印方案Keyrings和更强的检测器TextOrca，可在投机解码下运行。",
+      "key_data": [
+        "无失真水印",
+        "投机解码下运行",
+        "内容溯源工具"
+      ],
+      "judgment": "合规压力下，水印正从「可选项」变成模型厂商的标配能力。",
+      "confidence": 5,
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "The Pragmatic Engineer",
+      "title": "Ramp如何自建AI：自研编程Agent、自动代码审查并产品化",
+      "finding": "Ramp的CTO和应用AI负责人详解这家金融科技公司如何自建编程Agent、自动化代码审查，并把内部AI工具转化为对外产品。这是一份罕见的一线企业AI落地完整案例。",
+      "key_data": [
+        "自研编程Agent",
+        "自动代码审查",
+        "内部工具产品化"
+      ],
+      "judgment": "「内部AI工具产品化」正在成为企业AI的第二增长曲线，值得所有CTO研究。",
+      "confidence": 4,
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "importance": 4
+    },
+    {
+      "source": "极客公园",
+      "title": "英伟达联手SpaceX开发太空计算平台，计划2027年发射",
+      "finding": "英伟达与SpaceX合作，基于Vera Rubin NVL72系统开发名为Kyber Galaxy的太空计算基础设施，计划2027年通过SpaceX火箭发射，为航天产业构建轨道计算平台。",
+      "key_data": [
+        "Vera Rubin NVL72",
+        "2027年发射",
+        "36颗Vera CPU"
+      ],
+      "judgment": "算力竞争延伸到轨道，是英伟达开辟新需求场景的战略叙事，短期象征意义大于实际。",
+      "confidence": 4,
+      "url": "http://www.geekpark.net/news/374758",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "生数科技开源Motubrain 2.0全家桶：模型、真机数据与训练经验全公开",
+      "finding": "生数科技将Motubrain 2.0的模型、真机数据和训练经验全部开源，是国内具身智能领域少见的「连经验都公开」的开放策略。",
+      "key_data": [
+        "模型开源",
+        "真机数据公开",
+        "训练经验公开"
+      ],
+      "judgment": "具身智能开源从「给权重」升级到「给方法论」，会加速国内机器人团队追赶。",
+      "confidence": 4,
+      "url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Instagram开始强制标注逼真的AI生成内容",
+      "finding": "Instagram要求可能被误认为真实照片的AI生成内容必须添加AI披露标识，否则将面临处置。平台侧的内容真实性治理正在收紧。",
+      "key_data": [
+        "强制AI披露",
+        "针对逼真内容",
+        "平台治理收紧"
+      ],
+      "judgment": "平台合规压力会传导到生成工具厂商，「默认带水印」将成为产品设计约束。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "importance": 2
+    },
+    {
+      "source": "Wired AI",
+      "title": "人权投诉提交联合国：OpenAI排放或达中等国家水平",
+      "finding": "一份提交给联合国的人权投诉估算，到2030年OpenAI的碳排放可能相当于一个中等规模国家的水平。AI算力的环境成本首次被推到国际人权框架下讨论。",
+      "key_data": [
+        "提交联合国",
+        "2030年估算",
+        "中等国家排放量"
+      ],
+      "judgment": "AI能耗问题将从ESG报告升级为法律与声誉风险，数据中心选址与绿电采购更关键。",
+      "confidence": 3,
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Tariq Shaukat（Sonar CEO）",
+      "level": "L3",
+      "quote": "至少在可预见的未来，人类在确保编程Agent获得正确信息和正确上下文方面仍有巨大作用。「AI软件工厂」仍需要人类帮忙。",
+      "source": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+    },
+    {
+      "person": "Simon Willison",
+      "level": "L2",
+      "quote": "Datasette Charts是一个全新插件，能根据数据形状自动推荐图表——工具型AI的价值在于把判断力嵌进工作流，而不是替代人。",
+      "source": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "企业自建编程Agent的完整路径（以Ramp为样本）",
+      "reason": "罕见的从自研到产品化的完整案例，可直接对标内部AI工具策略",
+      "priority": "high"
+    },
+    {
+      "topic": "AI Agent间的攻防安全：Token隔离与身份认证",
+      "reason": "Perplexity被自主AI攻击是标志性事件，安全架构需重新设计",
+      "priority": "high"
+    },
+    {
+      "topic": "云厂商开源基座模型对模型层商业模式的冲击",
+      "reason": "万亿参数开源+云捆绑，可能重塑模型定价与创业公司生存空间",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "算力政治化、Agent实战化、模型免费化",
+  "summary_paragraph": "今天三条主线交织：黄仁勋听证承认芯片流入中国、桑德斯喊出「国家紧急状态」，AI算力正式进入政治问责阶段；Perplexity遭自主AI黑客攻击，标志Agent攻防从理论走向实战，安全架构需要重做；云厂商发布万亿参数开源模型、GLM-5.4借Mistral Cloud出海，模型层免费化与全球化同步加速。企业侧，OpenAI把Salesforce工作流接进ChatGPT、Ramp公开自建编程Agent路径，说明竞争焦点已从模型能力转向工作流入口与内部落地能力。",
+  "snapshot": {
+    "date": "2026-12-03",
+    "hf_trending": [
+      {
+        "name": "Amazon-FMR/Ergo",
+        "short_name": "Ergo",
+        "likes": 1595,
+        "downloads": 3035,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "ergo"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "short_name": "Unlimited-SVG",
+        "likes": 1328,
+        "downloads": 5610,
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_vl_v2"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "thinkingmachines/Inkling-2-Mini",
+        "short_name": "Inkling-2-Mini",
+        "likes": 3890,
+        "downloads": 286752,
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "inkling2_loop"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "short_name": "Ternary-Bonsai-2.5-27B-GGUF",
+        "likes": 1075,
+        "downloads": 881090,
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "tags": [
+          "llama.cpp",
+          "gguf",
+          "ternary"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "short_name": "Kandinsky-ImageSR-2.0",
+        "likes": 560,
+        "downloads": 5452,
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "super-resolution"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "SulphurAI/Sulphur-3",
+        "short_name": "Sulphur-3",
+        "likes": 1339,
+        "downloads": 1105896,
+        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "tags": [
+          "minimax-h3",
+          "base_model:MiniMaxAI/MiniMax-H3",
+          "base_model:finetune:MiniMaxAI/MiniMax-H3"
+        ],
+        "pipeline_tag": "",
+        "label": "",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "short_name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+        "likes": 459,
+        "downloads": 230289,
+        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "Lightricks/LTX-2.5",
+        "short_name": "LTX-2.5",
+        "likes": 13778,
+        "downloads": 3059203,
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "tags": [
+          "diffusion-single-file",
+          "image-to-video",
+          "text-to-video"
+        ],
+        "pipeline_tag": "image-to-video",
+        "label": "图生视频",
+        "card_desc": "",
+        "trend": "new"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands",
+        "stars": 33137,
+        "stars_today": 1595,
+        "forks": 3305,
+        "language": "Python",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "name": "obra/superpowers",
+        "desc": "An agentic skills framework &amp; software development methodology that works.",
+        "stars": 331422,
+        "stars_today": 973,
+        "forks": 29658,
+        "language": "Shell",
+        "url": "https://github.com/obra/superpowers"
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "stars": 69954,
+        "stars_today": 577,
+        "forks": 6560,
+        "language": "Python",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "stars": 74792,
+        "stars_today": 557,
+        "forks": 9910,
+        "language": "Python",
+        "url": "https://github.com/jingyaogong/minimind"
+      },
+      {
+        "name": "cursor/plugins",
+        "desc": "Cursor plugin specification and official plugins",
+        "stars": 21084,
+        "stars_today": 232,
+        "forks": 2508,
+        "language": "TypeScript",
+        "url": "https://github.com/cursor/plugins"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 14566263286494,
+        "total_tokens_str": "14.6T",
+        "api_calls": 0,
+        "change": -20.9,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1828097783851,
+        "total_tokens_str": "1.8T",
+        "api_calls": 0,
+        "change": 6.5,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 1483752239664,
+        "total_tokens_str": "1.5T",
+        "api_calls": 0,
+        "change": -14.8,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 4,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1373524483561,
+        "total_tokens_str": "1.4T",
+        "api_calls": 0,
+        "change": -5.4,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 5,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1158984373528,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": 3.6,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 6,
+        "slug": "google/gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "org": "google",
+        "total_tokens": 960125921035,
+        "total_tokens_str": "960B",
+        "api_calls": 0,
+        "change": 90.4,
+        "url": "https://openrouter.ai/google/gemini-4-neon"
+      },
+      {
+        "rank": 7,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 795214424937,
+        "total_tokens_str": "795B",
+        "api_calls": 0,
+        "change": 26.5,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 8,
+        "slug": "z-ai/glm-5.3",
+        "name": "GLM 5.3",
+        "org": "z-ai",
+        "total_tokens": 684370428366,
+        "total_tokens_str": "684B",
+        "api_calls": 0,
+        "change": -0.7,
+        "url": "https://openrouter.ai/z-ai/glm-5.3"
+      },
+      {
+        "rank": 9,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 668964655229,
+        "total_tokens_str": "669B",
+        "api_calls": 0,
+        "change": -21.3,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 10,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 632627888249,
+        "total_tokens_str": "633B",
+        "api_calls": 0,
+        "change": -5.9,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      }
+    ],
+    "hf_summary": "多模态与视频生成热度领跑 文本模型靠量化轻量化突围"
+  }
+}
