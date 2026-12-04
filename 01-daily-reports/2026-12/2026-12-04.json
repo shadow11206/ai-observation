@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-04",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "MiniMax 发布 M4 旗舰模型：2.74 万亿参数，适配国产芯片",
+      "finding": "MiniMax 发布新一代原生多模态大模型 M4，总参数达 2.74 万亿，单 Token 仅激活 660 亿参数，支持百万 Token 上下文，长程编码能力明显提升。同步首发 MiniMax Code，并适配华为 950DT、平头哥真武 M890 等国产芯片，承诺完成安全评测后开放权重。",
+      "key_data": [
+        "总参数 2.74 万亿",
+        "单 Token 激活 660 亿",
+        "百万 Token 上下文",
+        "适配国产芯片"
+      ],
+      "judgment": "这是国产大模型在参数规模与国产算力适配上的一次标志性发布。MoE 架构下 660 亿激活参数意味着推理成本可控，而主动适配华为、平头哥芯片，说明头部模型厂商正在为「去英伟达化」的推理部署提前铺路，国产芯片生态的软件栈成熟度将成下一阶段竞争焦点。",
+      "confidence": 4,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/374873"
+    },
+    {
+      "rank": 2,
+      "title": "NSA 联合前沿实验室与云厂商，紧急呼吁立即迁移后量子加密",
+      "finding": "Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 等联合发布声明，基于「私有 AI 披露」的情报，敦促企业立即将加密系统迁移至后量子密码学。NSA 同步发出模糊但措辞严厉的警告，称「不要忽视、不要低估」。",
+      "key_data": [
+        "NSA 紧急警告",
+        "7 家巨头联合声明",
+        "后量子加密迁移",
+        "情报未公开"
+      ],
+      "judgment": "AI 与量子计算的交叉威胁第一次以「行业集体行动」的形式浮出水面。对 AI 公司而言，这意味着模型训练数据、API 通信、用户隐私的加密底座需要重新设计；对产品经理，安全合规将从「加分项」变成「准入门槛」。NSA 的含糊措辞反而放大了紧迫感，值得持续跟踪。",
+      "confidence": 4,
+      "source": "Latent Space / Ars Technica",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+    },
+    {
+      "rank": 3,
+      "title": "英伟达 CEO 黄仁勋国会作证遭两党质疑，沃伦称应刑事起诉",
+      "finding": "黄仁勋在参议院银行委员会作证三小时，就芯片走私中国、与特朗普的关系及个人丑闻接受质询，将芯片走私归咎于「供应链泄漏」。两党参议员质疑其可信度，民主党参议员沃伦表示将推动司法部刑事转介。",
+      "key_data": [
+        "作证 3 小时",
+        "两党质疑",
+        "刑事转介威胁",
+        "芯片走私"
+      ],
+      "judgment": "英伟达的政治风险正在从「监管摩擦」升级为「个人信誉危机」。对 AI 行业而言，这意味着高端 GPU 的对华出口管制可能进一步收紧，供应链合规成本上升；对依赖英伟达算力的公司，需要开始认真评估算力来源的多元化与地缘风险对冲。",
+      "confidence": 4,
+      "source": "TechCrunch / Wired",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "rank": 4,
+      "title": "上海创智学院学生团队从零训出千亿级开源基模，跻身 300B 量级第一梯队",
+      "finding": "上海创智学院一支以学生为主的团队，从零开始训练出千亿参数级开源基础模型，跻身 300B 量级第一梯队。报道强调这是「一群学生」完成的成果，而非大厂实验室。",
+      "key_data": [
+        "学生团队",
+        "千亿参数",
+        "300B 第一梯队",
+        "从零训练"
+      ],
+      "judgment": "这条信号的意义不在模型本身，而在「训练门槛的坍塌」：千亿级基模不再是巨头专属，高校团队借助开源工具链和算力调度也能完成。这会加速开源模型生态的多样化，但也意味着「参数规模」作为护城河正在快速贬值，差异化将转向数据、后训练和产品化。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514531.html"
+    },
+    {
+      "rank": 5,
+      "title": "企业买了 AI Coding 工具却不见效：阿里云高管称近 200 家企业面临同一困惑",
+      "finding": "阿里云资深副总裁刘伟光过去一年拜访近 200 家企业，发现几乎每家都困惑于同一问题：AI Coding 工具买了、代码生成速度上去了，但真实业务交付效率没涨多少。文章剖析了工具落地与工程效能之间的断层。",
+      "key_data": [
+        "拜访近 200 家企业",
+        "代码生成提速",
+        "交付效率未涨",
+        "落地断层"
+      ],
+      "judgment": "这是对当前 AI Coding 热潮最冷静的一盆冷水。工具层的「生成速度」不等于组织层的「交付速度」，瓶颈在需求拆解、代码审查、测试验证和协作流程。对 AI Coding 厂商，下一阶段的竞争点不是模型能力，而是能否重构整个研发工作流——谁能解决「最后一公里」，谁就能拿下企业市场。",
+      "confidence": 4,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/374844"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "Hugging Face Blog (AllenAI)",
+      "title": "Molmo 3：为开源视觉语言模型引入 3D 理解与空间定位能力",
+      "finding": "AllenAI 发布 Molmo 3，在开源视觉语言模型中首次系统性地引入 3D 理解和空间 grounding 能力，让模型不仅能识别物体，还能理解其在三维空间中的位置关系。",
+      "key_data": [
+        "开源 VLM",
+        "3D 理解",
+        "空间 grounding"
+      ],
+      "judgment": "3D 空间理解是具身智能和机器人操作的前置能力，开源化将降低机器人视觉栈的研发门槛。",
+      "confidence": 4,
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "importance": 4
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "VisionPsy2：把端侧视觉语言模型推进到 10 亿参数以下",
+      "finding": "VisionPsy2 探索 sub-1B 参数规模的端侧视觉语言模型，目标是在手机、边缘设备上本地运行多模态理解，而不依赖云端推理。",
+      "key_data": [
+        "<10 亿参数",
+        "端侧 VLM",
+        "本地推理"
+      ],
+      "judgment": "端侧多模态是隐私敏感场景和离线场景的关键拼图，小模型能力边界每推进一步，云端 API 的护城河就薄一分。",
+      "confidence": 3,
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.LG",
+      "title": "Born Attention：基于量子测量的精确亚二次注意力与恒定状态推理",
+      "finding": "研究者提出 Born Attention，利用量子测量框架实现精确的亚二次复杂度注意力机制，并支持恒定状态的推理，绕开了 softmax 注意力 O(T²) 的固有瓶颈，而非近似替代。",
+      "key_data": [
+        "亚二次复杂度",
+        "精确注意力",
+        "恒定状态推理"
+      ],
+      "judgment": "若可工程化，将直接冲击长上下文推理的成本结构，值得关注后续复现与规模化验证。",
+      "confidence": 2,
+      "url": "https://arxiv.org/abs/2612.02459",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.CL",
+      "title": "DR Tulu 2：为深度研究 Agent 扩展模拟环境",
+      "finding": "针对深度研究 Agent 的长程强化学习难以规模化的问题，DR Tulu 2 用模拟环境替代真实网页搜索 API 调用，降低 rollout 延迟和成本，从而扩展训练规模。",
+      "key_data": [
+        "深度研究 Agent",
+        "模拟环境",
+        "长程 RL"
+      ],
+      "judgment": "Agent 训练的基础设施化是明年的主线之一，模拟环境的质量将决定 Agent 能力的上限。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.02821",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "仅看答案准确率测错了东西：奥数数学评测的防猜测验证协议",
+      "finding": "研究指出，仅以答案准确率评测 LLM 数学能力在奥数题上测的是「错误构念」——模型可能靠猜测或记忆蒙对答案。作者提出「验证缺口」协议，要求模型同时给出可验证的推理过程。",
+      "key_data": [
+        "答案准确率失真",
+        "防猜测协议",
+        "奥数评测"
+      ],
+      "judgment": "评测方法论的纠偏会重塑模型排行榜的可信度，靠刷榜营销的模型将更难藏拙。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.02543",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "Mistral AI Blog",
+      "title": "Mistral 发布 Crash Dynamics：秒级预测整车碰撞轨迹",
+      "finding": "Mistral 推出 Crash Dynamics（Crashtral），可在数秒内以毫米级精度预测整车碰撞轨迹，将传统需要大规模仿真的碰撞测试转化为 AI 预测任务。",
+      "key_data": [
+        "秒级预测",
+        "毫米级精度",
+        "整车碰撞"
+      ],
+      "judgment": "这是 Mistral 从通用模型向垂直科学计算延伸的信号，工业仿真可能是大模型下一个高价值落地场景。",
+      "confidence": 4,
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding 创业公司转向广告增长，垃圾信息风险浮现",
+      "finding": "Google 支持的 Emergent 与 Replit 开始在 AI 编程平台中集成 Google Ads，帮助用户为自己的产品获客。这意味着 vibe-coding 平台正从「开发工具」向「分发渠道」延伸。",
+      "key_data": [
+        "集成 Google Ads",
+        "Replit",
+        "Emergent",
+        "分发渠道"
+      ],
+      "judgment": "AI 编程平台商业化路径从订阅转向广告，短期利好增长，长期可能污染平台生态、稀释开发者信任。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "importance": 3
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Intuit 与 OpenAI 共建 NightFalcon，自动化安全调查与修复",
+      "finding": "Intuit 结合自身业务上下文与 OpenAI 的网络安全能力，构建 NightFalcon 系统，自动执行安全事件调查并引导修复流程。",
+      "key_data": [
+        "安全自动化",
+        "事件调查",
+        "企业级落地"
+      ],
+      "judgment": "安全运营是 Agent 落地的高确定性场景，但客户案例营销色彩浓，实际效果需看后续披露。",
+      "confidence": 3,
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "importance": 2
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "OpenAI 详解对齐度量方法：静态评测、训练监控与对抗审计",
+      "finding": "OpenAI 系统阐述其对齐度量体系，包括静态评测、训练与部署期间的监控，以及对抗性审计三类手段，并坦承每种方法能揭示什么、在哪里失效。",
+      "key_data": [
+        "静态评测",
+        "部署监控",
+        "对抗审计"
+      ],
+      "judgment": "主动披露方法论短板是重建信任的必要动作，但「度量什么」本身仍是黑箱，外部审计权才是关键。",
+      "confidence": 4,
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "GPU 租赁价格保持稳定，AI 算力市场最重要的指标尚未转红",
+      "finding": "作为算力市场最受关注的先行指标，GPU 租赁价格目前保持稳定，显示市场在评估英伟达状态时尚未出现需求崩塌信号。",
+      "key_data": [
+        "GPU 租赁价稳定",
+        "先行指标",
+        "需求未崩"
+      ],
+      "judgment": "算力价格是 AI 泡沫论最诚实的温度计，目前未转红说明需求侧仍健康，但需警惕政治风险传导。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "importance": 3
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Matthew Prince（Cloudflare CEO）",
+      "level": "L3",
+      "quote": "不要忽视这件事，不要低估它。是的，我们被通报了一些情况；是的，这是件大事；不，我们还不能给出全部细节。但立即将加密系统迁移到后量子加密是紧迫的。",
+      "source": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+    },
+    {
+      "person": "Sri Kosuri（Octant 联合创始人兼 CEO）",
+      "level": "L1",
+      "quote": "AI 可能在理解细胞内部机制之前，就先学会「科学方法」——即选择下一个实验的能力。这种「实验设计优先于机制理解」的路径，可能重塑生物学研究范式。",
+      "source": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
+    },
+    {
+      "person": "刘伟光（阿里云资深副总裁）",
+      "level": "L3",
+      "quote": "企业买了 AI Coding 工具、代码生成速度提上去了，但真实业务交付效率没涨多少——这是近 200 家企业共同的困惑，瓶颈不在模型，在工程流程。",
+      "source": "http://www.geekpark.net/news/374844"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "后量子加密迁移对 AI 基础设施的冲击",
+      "reason": "NSA 与七大巨头联合预警，涉及模型训练、API 通信、数据存储全链路，是明年安全合规的硬约束。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI Coding 的「最后一公里」：从代码生成到交付提效",
+      "reason": "近 200 家企业共性困惑，揭示工具层与组织层的断层，是 AI Coding 厂商下一阶段竞争核心。",
+      "priority": "high"
+    },
+    {
+      "topic": "国产芯片适配与去英伟达化的推理部署路径",
+      "reason": "MiniMax M4 主动适配华为、平头哥芯片，叠加英伟达政治风险，国产算力软件栈成熟度值得系统评估。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "国产模型冲顶，算力政治风险升温",
+  "summary_paragraph": "今天两条主线交织：一边是技术侧的加速——MiniMax 以 2.74 万亿参数发布 M4 并适配国产芯片，上海学生团队从零训出千亿级开源基模，千亿参数的门槛正在坍塌；另一边是风险侧的升温——黄仁勋在国会遭两党质疑、沃伦威胁刑事转介，NSA 联合七大巨头紧急呼吁后量子加密迁移。与此同时，阿里云高管用近 200 家企业的调研给 AI Coding 热潮泼了冷水：代码生成快了，交付效率没涨。技术能力与组织落地之间的鸿沟，以及地缘政治对算力供应链的扰动，正在成为 2027 年前最值得盯住的两条暗线。",
+  "snapshot": {
+    "date": "2026-12-04",
+    "hf_trending": [
+      {
+        "name": "Amazon-FMR/Ergo",
+        "short_name": "Ergo",
+        "likes": 2027,
+        "downloads": 10312,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "ergo"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "short_name": "Unlimited-SVG",
+        "likes": 1596,
+        "downloads": 20060,
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_vl_v2"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "thinkingmachines/Inkling-2-Mini",
+        "short_name": "Inkling-2-Mini",
+        "likes": 4037,
+        "downloads": 300528,
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "inkling2_loop"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "short_name": "Ternary-Bonsai-2.5-27B-GGUF",
+        "likes": 1172,
+        "downloads": 962541,
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "tags": [
+          "llama.cpp",
+          "gguf",
+          "ternary"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "short_name": "Kandinsky-ImageSR-2.0",
+        "likes": 657,
+        "downloads": 7870,
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "super-resolution"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Lightricks/LTX-2.5",
+        "short_name": "LTX-2.5",
+        "likes": 13940,
+        "downloads": 3030400,
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "tags": [
+          "diffusion-single-file",
+          "image-to-video",
+          "text-to-video"
+        ],
+        "pipeline_tag": "image-to-video",
+        "label": "图生视频",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ibm-granite/granite-docling-v2-2b",
+        "short_name": "granite-docling-v2-2b",
+        "likes": 418,
+        "downloads": 6054,
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "granite_docling"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "short_name": "Inkling-2-Mini-GSQ-RCO-GGUF",
+        "likes": 508,
+        "downloads": 261617,
+        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "elementalsouls/Claude-BugHunter",
+        "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands",
+        "stars": 34515,
+        "stars_today": 1422,
+        "forks": 3372,
+        "language": "Python",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "name": "obra/superpowers",
+        "desc": "An agentic skills framework &amp; software development methodology that works.",
+        "stars": 332294,
+        "stars_today": 904,
+        "forks": 29734,
+        "language": "Shell",
+        "url": "https://github.com/obra/superpowers"
+      },
+      {
+        "name": "HKUDS/CLI-Anything",
+        "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "stars": 70579,
+        "stars_today": 585,
+        "forks": 6616,
+        "language": "Python",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      {
+        "name": "jingyaogong/minimind",
+        "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "stars": 75312,
+        "stars_today": 513,
+        "forks": 9975,
+        "language": "Python",
+        "url": "https://github.com/jingyaogong/minimind"
+      },
+      {
+        "name": "cursor/plugins",
+        "desc": "Cursor plugin specification and official plugins",
+        "stars": 21386,
+        "stars_today": 290,
+        "forks": 2533,
+        "language": "TypeScript",
+        "url": "https://github.com/cursor/plugins"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 15971028870631,
+        "total_tokens_str": "16.0T",
+        "api_calls": 0,
+        "change": 9.6,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 2517601866379,
+        "total_tokens_str": "2.5T",
+        "api_calls": 0,
+        "change": 37.7,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1585655051047,
+        "total_tokens_str": "1.6T",
+        "api_calls": 0,
+        "change": 15.4,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 4,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 1247920763312,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": -15.9,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1212163818446,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": 4.6,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 6,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 768158500837,
+        "total_tokens_str": "768B",
+        "api_calls": 0,
+        "change": -3.4,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 7,
+        "slug": "openai/gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "org": "openai",
+        "total_tokens": 702504843666,
+        "total_tokens_str": "703B",
+        "api_calls": 0,
+        "change": 90.9,
+        "url": "https://openrouter.ai/openai/gpt-5.6-luna"
+      },
+      {
+        "rank": 8,
+        "slug": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "Nemotron 3 Ultra (free)",
+        "org": "nvidia",
+        "total_tokens": 674509023360,
+        "total_tokens_str": "675B",
+        "api_calls": 0,
+        "change": 10.1,
+        "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      {
+        "rank": 9,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 660032782158,
+        "total_tokens_str": "660B",
+        "api_calls": 0,
+        "change": -1.3,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 10,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 628696735348,
+        "total_tokens_str": "629B",
+        "api_calls": 0,
+        "change": -0.6,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      }
+    ],
+    "hf_summary": "视频生成热度断层领先，多模态与轻量文本模型并行升温"
+  }
+}
