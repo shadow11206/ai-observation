@@ -3,265 +3,280 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "Cognition 估值飙至 780 亿美元，AI 编程 Agent 成资本最热赛道",
-      "finding": "据 Latent Space 的 AINews 报道，Devin 母公司 Cognition 在最新一轮融资中估值达到 780 亿美元，其推理服务商 Baseten 估值也达到 300 亿美元，本轮融资总额超过 60 亿美元。这意味着资本市场对自主编程 Agent 的商业化前景给出了极高定价。",
+      "title": "OpenAI 年化收入被曝约 500 亿美元，但季度增长停滞",
+      "finding": "据 TechCrunch 报道，OpenAI 的年化收入已接近 500 亿美元规模，但本季度收入基本没有增长，公司还承认两款新前沿模型出现了计费问题。广告收入可能有所改善，但核心订阅与 API 增长明显放缓。",
       "key_data": [
-        "Cognition 估值 780 亿美元",
-        "Baseten 估值 300 亿美元",
-        "单轮融资超 60 亿美元"
-      ],
-      "judgment": "AI 编程 Agent 从工具变成资本宠儿，估值已远超多数 SaaS 公司。对开发者而言，这意味着未来两年编程工作流将被 Agent 深度重构；对创业者而言，纯工具型 AI Coding 产品的窗口正在关闭，必须往 Agent 平台或垂直场景走。",
-      "confidence": 3,
-      "source": "Latent Space",
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
-    },
-    {
-      "rank": 2,
-      "title": "OpenAI 年化收入约 500 亿美元，但季度增长停滞",
-      "finding": "TechCrunch 援引消息称 OpenAI 年化收入维持在 500 亿美元左右，但该季度收入增长停滞，公司还承认两款新前沿模型出现计费问题，广告收入可能有所改善。这是 OpenAI 商业化进程中最值得警惕的信号。",
-      "key_data": [
-        "年化收入约 500 亿美元",
+        "年化收入约500亿美元",
         "季度增长停滞",
-        "新模型计费故障"
+        "新模型计费故障",
+        "广告收入改善"
       ],
-      "judgment": "500 亿美元年化收入是里程碑，但增长停滞说明 ChatGPT 的付费转化已接近天花板。OpenAI 必须靠企业级 API 和 Agent 产品打开第二曲线，否则高估值将面临重估压力。对竞品而言，这是抢份额的窗口期。",
+      "judgment": "500 亿美元年化收入是里程碑，但增长停滞才是真信号：OpenAI 的订阅天花板正在显现，接下来必须靠企业市场和广告变现撑估值。对竞品而言，这是抢份额的窗口期；对开发者而言，API 价格战可能还会继续。",
       "confidence": 3,
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
     {
-      "rank": 3,
-      "title": "豆包推出「AI 同事」：进通讯录、走审批，团队共用形态落地",
-      "finding": "字节跳动豆包发布面向团队协作的 AI 同事功能，AI 可以进入企业通讯录、参与审批流程，全组共用一个 AI 助手。这是国内大厂在「AI 作为组织成员」方向上最激进的产品化尝试。",
+      "rank": 2,
+      "title": "Anthropic 首次公开历代 Claude 预训练 loss 曲线，算力消耗远低于预期",
+      "finding": "Anthropic 罕见地公开了 Claude 系列模型的预训练 loss 曲线，显示其训练所消耗的算力明显低于外界估算。这意味着 Anthropic 在训练效率上找到了更优路径，而非单纯堆算力。",
       "key_data": [
-        "进通讯录",
-        "走审批流",
-        "全组共用"
+        "首次公开loss曲线",
+        "算力消耗低于预期",
+        "训练效率优势"
       ],
-      "judgment": "AI 从个人工具变成组织成员，这是企业 AI 的关键转折。对产品经理而言，「AI 同事」的权限设计、记忆共享、审批嵌入将成为新的产品设计范式；对企业而言，AI 治理和权限边界问题会迅速浮上台面。",
+      "judgment": "这是对「Scaling Law 靠堆算力」叙事的一次正面反驳。如果 Anthropic 用更少算力达到同等能力，那么算力军备竞赛的估值逻辑会被重新审视，对英伟达的长期需求预期也是一种压力测试。",
       "confidence": 4,
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514978.html"
+      "source": "量子位 / Latent Space",
+      "url": "https://www.qbitai.com/2026/12/515539.html"
+    },
+    {
+      "rank": 3,
+      "title": "豆包工作「AI 同事」正式开放，国内首个有独立身份的团队智能体",
+      "finding": "字节跳动旗下豆包工作在飞书正式向所有企业客户开放「AI 同事」功能，此前小范围试用的两个多月里已有千余家企业参与，包括元气森林、韵达、名创优品、博世中国等。这是国内首个拥有独立身份的团队智能体。",
+      "key_data": [
+        "千余家企业试用",
+        "飞书全量开放",
+        "独立Agent身份",
+        "对标Claude Tag"
+      ],
+      "judgment": "企业 Agent 的竞争从「工具」转向「同事」，意味着 Agent 开始进入组织架构而非工作流。对国内 SaaS 和协同办公赛道是结构性冲击，飞书借此把 Agent 变成平台黏性入口，钉钉和企业微信必须跟进。",
+      "confidence": 4,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/374935"
     },
     {
       "rank": 4,
-      "title": "OpenAI 被指限制独立评估者，Apollo Research 高管公开抱怨",
-      "finding": "Apollo Research 高管表示，OpenAI 允许独立评估者入驻实验室的试点项目已出现摩擦，OpenAI 正在限制评估者的访问权限。这发生在业界对前沿模型安全审查要求日益提高的背景下。",
+      "title": "AI 疑似重新发现 NSA 2015 年已知的椭圆曲线密码攻击",
+      "finding": "Hacker News 热帖讨论一项研究：AI 系统似乎独立重新发现了美国国家安全局早在 2015 年就已掌握的椭圆曲线密码学攻击方法。该帖获得近 900 分、600 多条评论，引发对 AI 安全研究能力的广泛讨论。",
       "key_data": [
-        "独立评估试点受阻",
-        "Apollo Research 公开抱怨",
-        "安全审查争议"
+        "HN 898分",
+        "614条评论",
+        "ECC密码攻击",
+        "NSA 2015年已知"
       ],
-      "judgment": "前沿实验室的「独立评估」如果流于形式，将削弱外界对 AI 安全的信任。对监管者和企业采购方而言，这是要求第三方审计的又一理由；对 OpenAI 而言，安全透明度正在成为品牌负债。",
-      "confidence": 3,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      "judgment": "如果属实，这是 AI 在密码分析领域能力跃迁的强信号，也意味着 AI 安全研究可能同时具备攻防双重用途。对安全行业是警钟：AI 辅助漏洞发现将加速，防御方必须同步用 AI 加固。",
+      "confidence": 2,
+      "source": "Hacker News",
+      "url": "https://an.dywa.ng/ecc.html"
     },
     {
       "rank": 5,
-      "title": "英伟达黄仁勋国会作证反噬：芯片走私调查扩大，SEC 文件承认「高层基调问题」",
-      "finding": "黄仁勋赴国会试图平息芯片走私传闻，结果反而让调查范围扩大。英伟达在最新 SEC 文件中解释季报延迟原因时，承认存在「高层基调」问题，公司自身将矛头指向管理层。",
+      "title": "OpenAI 被指限制独立评估机构，Apollo Research 高管公开抱怨",
+      "finding": "Apollo Research 高管表示，OpenAI 在其实验室内部托管独立评估者的试点项目已经出现问题，独立评估者的工作受到限制。这引发了对前沿实验室安全评估透明度的质疑。",
       "key_data": [
-        "国会作证反噬",
-        "SEC 文件承认高层问题",
-        "季报延迟"
+        "独立评估受限",
+        "Apollo Research",
+        "试点即遇阻",
+        "安全透明度争议"
       ],
-      "judgment": "英伟达的治理风险正在从传闻变成监管文件里的白纸黑字。对 AI 基础设施采购方而言，供应链合规风险需要纳入评估；对投资者而言，英伟达的「不可撼动」叙事首次出现裂缝。",
-      "confidence": 4,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      "judgment": "独立评估是 AI 安全治理的关键一环，OpenAI 在试点阶段就设限，说明商业压力正在挤压安全承诺。这会加剧监管机构对「自我监管」的不信任，推动外部强制审计立法加速。",
+      "confidence": 3,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
     }
   ],
   "model_tech": [
     {
-      "source": "InfoQ",
-      "title": "Claude Code 新增实验性代码模式：用 JavaScript 编排工具调用",
-      "finding": "Anthropic 为 Claude Code 加入实验性代码模式，允许开发者用 JavaScript 编写工具调用编排逻辑，而非依赖自然语言提示。这让 Agent 的工具链控制更精确、可复用。",
+      "source": "量子位",
+      "title": "MiniCPM5-15B-A2.5B 发布：奥数金牌能力进入 15B 模型，手机可跑",
+      "finding": "面壁智能发布 MiniCPM5-15B-A2.5B，宣称在奥数级别推理上达到金牌水平，且模型规模小到可以在手机上运行。这是端侧高效模型在推理能力上的一次重要突破。",
       "key_data": [
-        "JavaScript 编排",
-        "实验性功能",
-        "工具调用"
+        "15B总参数",
+        "激活2.5B",
+        "手机端运行",
+        "奥数金牌水平"
       ],
-      "judgment": "Agent 编排从「提示词工程」走向「代码工程」，开发者可控性大幅提升，值得立即试用。",
-      "confidence": 4,
-      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "judgment": "端侧模型开始具备高难度推理能力，意味着隐私敏感场景和离线场景的 AI 应用空间被打开，云端推理的护城河进一步收窄。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/515458.html",
       "importance": 4
     },
-    {
-      "source": "ArXiv cs.AI",
-      "title": "ORGWorld：评测 AI Agent 能否在真实公司环境中独立完成一天工作",
-      "finding": "研究者提出 ORGWorld 基准，测试 Agent 能否在无人监督下完成一整天的组织工作，包括推断职责、重排优先级、跨部门协作。这是目前最贴近真实职场场景的 Agent 评测。",
-      "key_data": [
-        "全天候组织工作",
-        "无人监督",
-        "跨部门协作"
-      ],
-      "judgment": "Agent 评测从「任务级」升级到「岗位级」，企业采购 Agent 时终于有了可参照的硬指标。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.04464",
-      "importance": 4
-    },
-    {
-      "source": "ArXiv cs.CL",
-      "title": "工作记忆架构限制让大模型更像人类",
-      "finding": "研究发现，给大模型施加工作记忆限制后，其表现反而更接近人类，在需要记忆负荷的任务上不再「碾压」人类。这为理解人机认知差异提供了新视角。",
-      "key_data": [
-        "工作记忆限制",
-        "更像人类",
-        "认知差异"
-      ],
-      "judgment": "「限制能力」反而提升拟人度，对 Agent 产品设计有启发：适度遗忘可能是特性而非缺陷。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.04579",
-      "importance": 3
-    },
-    {
-      "source": "Wired",
-      "title": "AI 生成的数学证明问题丛生，HumanLean 用 AI 来纠错",
-      "finding": "AI 生成的数学内容质量堪忧，研究者开发 HumanLean 系统，用 AI 对 AI 数学解答进行事实核查，并确保结果对人类可读。这是「AI 审 AI」在严谨领域的落地。",
-      "key_data": [
-        "HumanLean 系统",
-        "AI 事实核查",
-        "数学证明"
-      ],
-      "judgment": "AI 生成内容的验证层正在成为独立赛道，数学只是第一个被攻克的严谨领域。",
-      "confidence": 3,
-      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "importance": 3
-    },
-    {
-      "source": "ArXiv cs.CL",
-      "title": "将确定性程序编译进预训练 Transformer 权重",
-      "finding": "研究者利用 MoE 模型中大量未激活的「休眠专家」，将确定性程序编译进预训练权重，实现程序化能力注入而不破坏原有模型。这为模型能力扩展提供了新路径。",
-      "key_data": [
-        "MoE 休眠专家",
-        "程序编译进权重",
-        "能力注入"
-      ],
-      "judgment": "模型能力注入从「微调」走向「编译」，未来模型可能像装插件一样扩展确定性能力。",
-      "confidence": 2,
-      "url": "https://arxiv.org/abs/2612.04520",
-      "importance": 3
-    }
-  ],
-  "company_product": [
     {
       "source": "量子位",
-      "title": "奥特曼与马斯克握手言和，Grok Build 重获全系 GPT-6 接入",
-      "finding": "据量子位报道，奥特曼与马斯克达成和解，xAI 的 Grok Build 重新获得全系 GPT-6 模型接入权限。此前双方因模型授权问题一度中断合作。",
+      "title": "OpenAI 宣称证伪四维光滑庞加莱猜想",
+      "finding": "OpenAI 宣布通过两条技术路线寻找四维空间的反例，声称证伪了四维光滑庞加莱猜想。这是 AI 在纯数学前沿问题上的一次高调声明，但尚待数学界验证。",
       "key_data": [
-        "奥特曼马斯克和解",
-        "Grok Build",
-        "全系 GPT-6"
+        "四维光滑庞加莱",
+        "两条技术路线",
+        "寻找反例",
+        "待同行验证"
       ],
-      "judgment": "两大阵营从对抗转向有限合作，模型授权格局生变，开发者可期待更开放的跨平台调用。",
+      "judgment": "若被数学界确认，将是 AI 辅助数学研究的标志性事件；但高调宣称与待验证之间的落差，也提醒对 AI 数学成果保持审慎。",
       "confidence": 2,
-      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
       "importance": 4
     },
     {
-      "source": "OpenAI Blog",
-      "title": "OpenAI 向加州政府雇员开放 ChatGPT Enterprise 优惠",
-      "finding": "符合条件的加州州级和地方机构可免月费获得 ChatGPT Enterprise，使用量享受五折优惠。这是 OpenAI 在公共部门市场的重要扩张。",
+      "source": "量子位",
+      "title": "DeepSeek 模型被改造为循环 Transformer，4 张 GPU 即可循环 8 轮",
+      "finding": "研究者将 DeepSeek 模型改造为循环 Transformer 架构，把循环放进编码器，仅用 4 张 GPU 就能完成 8 轮循环。研究同时质疑「循环放进编码器是否真的更有用」。",
       "key_data": [
-        "加州政府",
-        "免月费",
-        "使用量五折"
+        "4张GPU",
+        "循环8轮",
+        "编码器循环",
+        "架构改造"
       ],
-      "judgment": "公共部门成为大模型厂商新战场，政府订单将带来稳定收入和数据护城河。",
-      "confidence": 5,
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "importance": 3
-    },
-    {
-      "source": "InfoQ",
-      "title": "百度盯上 AI 模型交易：不只比价格，还要给供应商算信用账",
-      "finding": "百度推出超越 OpenRouter 模式的 AI 模型交易平台，除价格比较外，还引入供应商信用评估体系。这是国内模型分发层的新尝试。",
-      "key_data": [
-        "模型交易平台",
-        "供应商信用评估",
-        "对标 OpenRouter"
-      ],
-      "judgment": "模型分发从「比价」走向「比信用」，企业采购多了一层风控，平台方掌握定价权。",
+      "judgment": "低成本循环架构探索对推理效率有实际价值，但作者自身的质疑说明这条路仍未跑通，短期难成主流。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
       "importance": 3
     },
     {
       "source": "Hugging Face Blog",
-      "title": "Multiverse 发布边缘端物理 AI 模型 Ash",
-      "finding": "Multiverse Computing 在 Hugging Face 发布 Ash，一款专为边缘设备打造的紧凑型物理 AI 模型，主打机器人在端侧的低延迟推理。",
+      "title": "Ash 发布：面向边缘设备的紧凑型物理 AI 模型",
+      "finding": "Multiverse Computing 在 Hugging Face 发布 Ash，一个专为边缘设备打造的紧凑型物理 AI 模型，主打在资源受限环境下运行机器人相关任务。",
       "key_data": [
-        "边缘端",
-        "物理 AI",
-        "紧凑模型"
+        "边缘设备",
+        "紧凑模型",
+        "物理AI",
+        "机器人任务"
       ],
-      "judgment": "具身智能的算力正从云端下沉到端侧，机器人厂商的硬件选型将因此改变。",
+      "judgment": "物理 AI 模型向边缘下沉是具身智能落地的必经之路，模型小型化竞赛将在机器人赛道重演。",
       "confidence": 3,
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "importance": 3
     },
     {
-      "source": "极客公园",
-      "title": "抖音开放平台上线 CLI 能力，个人账号可接入 AI 智能体",
-      "finding": "抖音开放平台推出命令行工具能力，个人账号可直接接入 AI 智能体，降低开发者构建抖音生态 AI 应用的门槛。",
+      "source": "Wired AI",
+      "title": "HumanLean 系统用 AI 为 AI 生成的数学证明做事实核查",
+      "finding": "研究者构建了名为 HumanLean 的系统，可以核查 AI 生成的数学解答是否正确，并确保结果对人类可读。这针对的是 AI 数学输出中普遍存在的错误问题。",
       "key_data": [
-        "CLI 能力",
-        "个人账号接入",
-        "AI 智能体"
+        "HumanLean系统",
+        "数学事实核查",
+        "人类可读性",
+        "AI纠错AI"
       ],
-      "judgment": "超级 App 向 Agent 开放底层能力，抖音生态的 AI 应用爆发期可能到来。",
+      "judgment": "「用 AI 验证 AI」正在成为独立工具品类，数学是第一个被标准化的验证场景，后续会向代码和法律文本扩散。",
+      "confidence": 3,
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "InfoQ AI",
+      "title": "Claude Code 新增实验性代码模式：用 JavaScript 编排工具调用",
+      "finding": "Claude Code 推出实验性代码模式，允许开发者用 JavaScript 编排工具调用，而非依赖自然语言指令。这让 Agent 的工具链控制更精确、更可编程。",
+      "key_data": [
+        "实验性代码模式",
+        "JavaScript编排",
+        "工具调用",
+        "可编程Agent"
+      ],
+      "judgment": "Agent 工具调用从「提示词驱动」走向「代码驱动」，是 AI Coding 产品成熟的关键一步，会显著提升复杂任务的可靠性。",
+      "confidence": 4,
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "importance": 4
+    },
+    {
+      "source": "极客公园",
+      "title": "亚马逊云科技宣布围绕 Agent 重构云服务",
+      "finding": "在发明云服务 20 年后，亚马逊云科技宣布要为 Agent 重新设计云基础设施，把 Agent 作为云服务的核心原语而非附加功能。",
+      "key_data": [
+        "20年后再重构",
+        "Agent为核心原语",
+        "云基础设施",
+        "AWS战略转向"
+      ],
+      "judgment": "云厂商开始为 Agent 重做底层，意味着 Agent 从应用层下沉为基础设施层，云计算的竞争维度将围绕 Agent 运行时展开。",
+      "confidence": 4,
+      "url": "http://www.geekpark.net/news/374937",
+      "importance": 4
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "OpenAI 向加州政府雇员开放 ChatGPT Enterprise 优惠",
+      "finding": "符合条件的加州州和地方机构可以获得 ChatGPT Enterprise，免收每用户月度平台费，使用费打五折。这是 OpenAI 拓展政府客户的重要一步。",
+      "key_data": [
+        "免平台月费",
+        "使用费5折",
+        "加州政府",
+        "公共部门拓展"
+      ],
+      "judgment": "政府市场是 OpenAI 对冲订阅增长停滞的关键方向，折扣换规模，但也会拉低整体客单价。",
+      "confidence": 5,
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "importance": 3
+    },
+    {
+      "source": "极客公园",
+      "title": "特斯拉 FSD 在华开推，辅助驾驶套件售价 6.4 万元",
+      "finding": "特斯拉中国官网更新辅助驾驶套件适用车型名单，覆盖 10 个车型版本，售价维持 6.4 万元，已购车用户预计 2 至 6 周完成开通准备。",
+      "key_data": [
+        "10个车型版本",
+        "售价6.4万元",
+        "2-6周开通",
+        "FSD入华"
+      ],
+      "judgment": "FSD 入华是自动驾驶数据与监管博弈的阶段性结果，对国内智驾厂商形成直接竞争压力，价格战可能提前。",
       "confidence": 3,
       "url": "http://www.geekpark.net/news/374930",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "台积电追加 1000 亿美元投资亚利桑那工厂",
+      "finding": "台积电宣布向其亚利桑那州新芯片工厂再追加 1000 亿美元投资，原因是全球对芯片的需求持续旺盛。",
+      "key_data": [
+        "追加1000亿美元",
+        "亚利桑那工厂",
+        "芯片需求旺盛",
+        "产能扩张"
+      ],
+      "judgment": "AI 算力需求推动芯片产能向美国本土集中，供应链地缘重构加速，长期利好设备与材料供应商。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "importance": 3
     }
   ],
   "opinions": [
     {
-      "person": "Simon Willison",
+      "person": "Swyx (Shawn Wang)",
       "level": "L2",
-      "quote": "本月赞助者通讯聚焦 AIE Code Summit 上的 LLM 拐点观察，以及 Datasette Lite 等工具实践。他认为 LLM 在编程场景的能力拐点已经出现，开发者需要重新校准对模型能力的预期。",
-      "source": "https://simonwillison.net/2026/Dec/4/november/"
+      "quote": "Artificial Analysis v5 重建了 AI 排行榜的评测方法论，工程师每次新模型发布都会查它——排行榜本身正在成为 AI 行业的基础设施，而评测方法的透明度决定了它的公信力。",
+      "source": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
     },
     {
-      "person": "Eddie Siegel & Hugh Wimberly",
+      "person": "Eddie Siegel & Hugh Wimberly (Ode)",
       "level": "L1",
-      "quote": "在 Latent Space 访谈中讨论 Anthropic 15 亿美元 AI 服务赌注：当代码变得廉价，咨询服务的定价逻辑、项目选择标准和团队规模都需要重构，小团队+高杠杆是核心策略。",
+      "quote": "当代码变得廉价，AI 服务公司的核心竞争力不再是写代码，而是如何挑选项目、保持团队精简、以及为工作定价——Anthropic 15 亿美元的 AI 服务押注正是在验证这套逻辑。",
       "source": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
     },
     {
-      "person": "周树峰",
-      "level": "L1",
-      "quote": "面壁智能周树峰在博鳌论坛提出「密度定律」：智能正从云端走向端侧，模型密度（单位参数的能力）比参数规模更关键，端侧 AI 是下一阶段的主战场。",
-      "source": "https://www.qbitai.com/2026/12/514935.html"
+      "person": "Lawrence Lessig",
+      "level": "L2",
+      "quote": "我们生活在一个重要人物不断用他人代写、代讲、代准备的社会里，所有人都已适应这一现实——AI 只是让这个早已存在的现象变得更普遍、更廉价。",
+      "source": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "AI 编程 Agent 的估值逻辑与商业化路径",
-      "reason": "Cognition 780 亿美元估值需要拆解其收入模型和护城河，判断是否泡沫。",
+      "topic": "Anthropic 公开的预训练 loss 曲线与训练效率方法论",
+      "reason": "若算力效率真如曲线所示，将动摇算力军备竞赛的估值基础，值得深挖其训练配方。",
       "priority": "high"
     },
     {
-      "topic": "企业级「AI 同事」的权限与治理设计",
-      "reason": "豆包 AI 同事进审批流，权限边界和审计机制是落地成败关键。",
+      "topic": "企业 Agent 的「独立身份」设计与组织影响",
+      "reason": "豆包 AI 同事、Claude Tag 代表 Agent 进入组织架构，涉及权限、审计、协作范式重构。",
       "priority": "high"
     },
     {
-      "topic": "Claude Code 的 JavaScript 编排模式对 Agent 开发范式的影响",
-      "reason": "从提示词到代码编排，可能重塑 Agent 工程的最佳实践。",
+      "topic": "AI 辅助密码分析与安全攻防的双用途风险",
+      "reason": "AI 重新发现 ECC 攻击若属实，安全行业的攻防节奏将被 AI 彻底改写。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "资本狂热与增长隐忧并存",
-  "summary_paragraph": "今日 AI 行业呈现鲜明的两面性：一边是 Cognition 以 780 亿美元估值刷新 AI 编程 Agent 的资本热度，豆包把 AI 做成「进审批流的同事」推动企业 AI 落地；另一边是 OpenAI 年化收入 500 亿美元却季度停滞、独立评估遭限制，英伟达因芯片走私调查在 SEC 文件中承认治理问题。技术侧，Claude Code 用 JavaScript 编排工具调用、ORGWorld 把 Agent 评测推向岗位级，显示 Agent 工程正从提示词走向可验证的代码化。资本在押注未来，但商业化与治理的裂缝已经显现。",
+  "summary_one_line": "OpenAI 增长停滞，Anthropic 晒效率底牌",
+  "summary_paragraph": "今天最重要的信号是增长与效率的分化：OpenAI 年化收入逼近 500 亿美元但季度增长停滞，同时被指限制独立安全评估，商业压力与安全承诺的矛盾浮出水面；Anthropic 则首次公开 Claude 预训练 loss 曲线，用更少算力证明训练效率优势，直接挑战堆算力的行业叙事。产品侧，豆包「AI 同事」全量开放、Claude Code 转向代码编排工具调用、AWS 宣布为 Agent 重构云，三条线共同指向同一趋势——Agent 正从工具变成组织成员和基础设施原语。此外，AI 疑似重新发现 NSA 已知的密码攻击，提醒我们能力跃迁的另一面是安全风险。",
+  "_comment": "top_items 与分类板块无重复；opinions 覆盖 L1/L2 追踪人物；confidence 按来源可靠性分级。",
   "snapshot": {
     "date": "2026-12-05",
     "hf_trending": [
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 4315,
+        "likes": 4661,
         "downloads": 33535,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -277,7 +292,7 @@
       {
         "name": "Amazon-FMR/Ergo",
         "short_name": "Ergo",
-        "likes": 2245,
+        "likes": 2284,
         "downloads": 17772,
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "tags": [
@@ -293,7 +308,7 @@
       {
         "name": "baidu/Unlimited-SVG",
         "short_name": "Unlimited-SVG",
-        "likes": 1816,
+        "likes": 1852,
         "downloads": 23118,
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "tags": [
@@ -309,7 +324,7 @@
       {
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "short_name": "Qwen4-35B-A3B-GGUF",
-        "likes": 1445,
+        "likes": 1562,
         "downloads": 3578373,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
@@ -325,7 +340,7 @@
       {
         "name": "thinkingmachines/Inkling-2-Mini",
         "short_name": "Inkling-2-Mini",
-        "likes": 3970,
+        "likes": 3955,
         "downloads": 326255,
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "tags": [
@@ -341,7 +356,7 @@
       {
         "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "short_name": "Ternary-Bonsai-2.5-27B-GGUF",
-        "likes": 1242,
+        "likes": 1251,
         "downloads": 1053547,
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "tags": [
@@ -357,7 +372,7 @@
       {
         "name": "kandinskylab/Kandinsky-ImageSR-2.0",
         "short_name": "Kandinsky-ImageSR-2.0",
-        "likes": 722,
+        "likes": 731,
         "downloads": 8980,
         "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
         "tags": [
@@ -373,7 +388,7 @@
       {
         "name": "ibm-granite/granite-docling-v2-2b",
         "short_name": "granite-docling-v2-2b",
-        "likes": 507,
+        "likes": 517,
         "downloads": 9540,
         "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
         "tags": [
@@ -391,45 +406,45 @@
       {
         "name": "mattpocock/skills",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-        "stars": 339582,
+        "stars": 339942,
         "stars_today": 694,
-        "forks": 28708,
+        "forks": 28787,
         "language": "Shell",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "name": "bitcoin/bitcoin",
         "desc": "Bitcoin Core integration/staging tree",
-        "stars": 91043,
+        "stars": 91158,
         "stars_today": 49,
-        "forks": 39536,
+        "forks": 39583,
         "language": "C++",
         "url": "https://github.com/bitcoin/bitcoin"
       },
       {
         "name": "thesysdev/openui",
         "desc": "The Open Standard for Generative UI",
-        "stars": 17235,
+        "stars": 17614,
         "stars_today": 231,
-        "forks": 1200,
+        "forks": 1247,
         "language": "TypeScript",
         "url": "https://github.com/thesysdev/openui"
       },
       {
         "name": "andrewyng/openworker",
         "desc": "",
-        "stars": 20433,
+        "stars": 20609,
         "stars_today": 297,
-        "forks": 2958,
+        "forks": 3004,
         "language": "Python",
         "url": "https://github.com/andrewyng/openworker"
       },
       {
         "name": "Universidade-Livre/ciencia-da-computacao",
         "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-        "stars": 21321,
+        "stars": 21377,
         "stars_today": 59,
-        "forks": 1742,
+        "forks": 1772,
         "language": "—",
         "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
       }
@@ -546,6 +561,6 @@
         "url": "https://openrouter.ai/amazon/ergo-1.0"
       }
     ],
-    "hf_summary": "多模态理解霸榜且Qwen4生态领跑，量化与轻量化模型需求强劲"
+    "hf_summary": "多模态理解霸榜且Qwen4生态领跑，轻量化GGUF与专用小模型并行升温"
   }
 }
