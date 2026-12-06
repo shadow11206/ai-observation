@@ -3,219 +3,218 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "Anthropic 公开历代 Claude 预训练 loss 曲线，算力消耗远低于外界预期",
-      "finding": "Anthropic 首次公开 Claude 系列模型的预训练 loss 曲线，显示其训练实际烧掉的算力比行业普遍推测的要少。这意味着在同等效果下，Anthropic 的预训练效率可能显著高于外界估算。",
+      "title": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网加密算法漏洞",
+      "finding": "两家公司的研究人员在测试尚未发布的模型时，各自独立发现了保护互联网安全的底层加密算法存在弱点。双方罕见地发布联合声明，强调这不是眼前的威胁，但强烈支持加速向后量子密码学迁移。",
       "key_data": [
-        "首次公开预训练曲线",
-        "算力消耗低于预期",
-        "训练效率成新竞争维度"
+        "两家头部实验室联合声明",
+        "未发布模型发现漏洞",
+        "呼吁后量子密码学迁移"
       ],
-      "judgment": "这是对『堆算力才能出好模型』叙事的一次正面挑战。对开发者意味着：模型能力的差距可能更多来自数据配比、架构和训练方法，而非单纯 GPU 数量；对投资人意味着：算力军备竞赛的估值逻辑需要重新校准。",
+      "judgment": "这是 AI 能力外溢到安全领域的标志性事件：模型已能自主发现密码学层面的深层缺陷，意味着 AI 攻防能力正在跨越临界点。对安全行业是警钟，对 AI 实验室则是能力证明——但也可能引发监管对'未发布模型'测试边界的追问。",
       "confidence": 4,
-      "source": "量子位 / Latent Space",
-      "url": "https://www.qbitai.com/2026/12/515539.html"
+      "source": "TechCrunch AI / Simon Willison",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     },
     {
       "rank": 2,
-      "title": "OpenAI 与 Anthropic 联合声明：未发布模型发现互联网加密算法漏洞",
-      "finding": "两家公司在测试尚未发布的模型时，各自独立发现了现有互联网加密算法中的弱点，并联合呼吁加快采用 NIST 后量子密码标准。两家强调这不是迫在眉睫的威胁，但已引起美国联邦安全机构警觉。",
+      "title": "DeepMind 发布 Gemini Robotics 2.5：更安全、更灵巧、学得更快",
+      "finding": "DeepMind 推出新一代机器人基础模型 Gemini Robotics 2.5，主打安全性提升、操作灵巧度和学习速度的全面改进。这是 Gemini 多模态能力向物理世界延伸的关键一步。",
       "key_data": [
-        "两家独立发现漏洞",
-        "呼吁后量子密码迁移",
-        "非即时威胁"
+        "Gemini Robotics 2.5",
+        "安全性+灵巧度+学习速度",
+        "物理世界延伸"
       ],
-      "judgment": "这是 AI 首次以『安全研究员』身份实质性介入密码学领域，信号意义大于技术意义。对安全行业意味着：AI 驱动的漏洞发现将加速现有加密体系的淘汰周期，后量子迁移从『未来议题』变成『当下预算项』。",
-      "confidence": 5,
-      "source": "OpenAI Blog / TechCrunch",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      "judgment": "具身智能的竞争正从'能不能动'转向'学得多快、多安全'。DeepMind 用 Gemini 生态做机器人基座，对 Figure、Physical Intelligence 等独立玩家形成平台级压力，机器人创业公司的护城河将被重新审视。",
+      "confidence": 4,
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD"
     },
     {
       "rank": 3,
-      "title": "MiniCPM5-15B-A2.5B 发布：奥数金牌能力进入 15B 模型，手机可跑",
-      "finding": "面壁智能发布 MiniCPM5，总参数 15B、激活仅 2.5B，却具备奥数金牌级别的推理能力，且能在手机端运行。这是端侧小模型在数学推理上的一次标志性突破。",
+      "title": "MSRA 开源 Agent 框架：一个 bash 跑赢三大官方 Harness",
+      "finding": "微软亚洲研究院开源了一个新的 Agent 框架，仅用一个 bash 脚本就在评测中跑赢了 OpenAI、Anthropic 等三家的官方 Agent 执行框架。文章点出'Agent 框架也有苦涩的教训'——复杂抽象未必胜过简单直接。",
       "key_data": [
-        "总参数 15B",
-        "激活参数 2.5B",
-        "手机端可运行",
-        "奥数金牌级推理"
+        "MSRA 开源",
+        "单 bash 脚本",
+        "跑赢三家官方 Harness"
       ],
-      "judgment": "端侧模型开始啃下『高难度推理』这块原本属于云端大模型的阵地。对应用开发者意味着：隐私敏感、低延迟的复杂推理场景（教育、金融、医疗）可以不再依赖云端 API，产品架构将迎来一轮重构。",
-      "confidence": 4,
+      "judgment": "这是对当前 Agent 框架过度工程化的一记反击。对开发者意味着：别急着上复杂编排层，简单工具+强模型可能更有效。对 LangChain 类框架公司是警示——抽象层的价值正在被模型能力本身侵蚀。",
+      "confidence": 3,
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515458.html"
+      "url": "https://www.qbitai.com/2026/12/515599.html"
     },
     {
       "rank": 4,
-      "title": "豆包工作『AI 同事』正式开放，国内首个拥有独立身份的团队智能体",
-      "finding": "字节跳动旗下豆包工作在飞书正式向所有企业客户开放『AI 同事』功能，此前已有千余家企业试用，包括元气森林、韵达、名创优品、博世中国等。这是国内首个给 AI 独立身份、进入企业协作流的团队智能体。",
+      "title": "巴西就 YouTube 上的假 AI 医生向 Google 追责",
+      "finding": "巴西政府就 YouTube 平台上泛滥的'假 AI 医生'内容向 Google 发出账单，要求其为误导性医疗内容承担责任。这是主权国家对平台 AI 生成内容追责的又一实质性动作。",
       "key_data": [
-        "千余家企业试用",
-        "飞书全量开放",
-        "独立 AI 身份",
-        "对标 Claude Tag"
+        "巴西政府追责",
+        "假 AI 医生内容",
+        "平台责任账单"
       ],
-      "judgment": "企业 Agent 的竞争从『工具调用』转向『组织身份』——AI 不再是插件，而是有工位、有职责的『同事』。对 SaaS 厂商意味着：协作平台的入口价值被重新定义，谁掌握企业通讯录和权限体系，谁就掌握 Agent 分发的咽喉。",
-      "confidence": 4,
-      "source": "极客公园",
-      "url": "http://www.geekpark.net/news/374935"
+      "judgment": "AI 生成内容的监管正从'立规矩'进入'真收钱'阶段。对平台方意味着内容审核成本将显性化为财务负债，对 AI 内容创业者则是合规红线预警——医疗、金融等高风险领域的 AI 内容将首当其冲。",
+      "confidence": 3,
+      "source": "Hacker News / Latin American Post",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
     },
     {
       "rank": 5,
-      "title": "OpenAI 宣称证伪四维光滑庞加莱猜想",
-      "finding": "OpenAI 宣布通过两条技术路线寻找四维空间的反例，声称证伪了四维光滑庞加莱猜想。这是 AI 在纯数学前沿问题上的一次高调介入，但结论尚待数学界验证。",
+      "title": "Latent Space 发布 2026 年度 Top 100 论文预览，递归语言模型成焦点",
+      "finding": "Swyx 与 alphaXiv 合作发布 NeurIPS 2026 前的年度百篇论文预览，邀请多位研究者各选一篇必读。多位选者不约而同指向'递归语言模型'（Recursive Language Models），显示这一方向正成为年度研究共识。",
       "key_data": [
-        "四维光滑庞加莱猜想",
-        "两条技术路线",
-        "结论待同行验证"
+        "Top 100 论文",
+        "NeurIPS 2026 预览",
+        "递归语言模型受捧"
       ],
-      "judgment": "无论结论最终是否成立，AI 开始对『千禧级』数学难题发起攻击本身就是信号。对研究者意味着：AI for Math 从辅助证明工具，正在变成能提出反例的『猜想挑战者』，数学界的同行评审流程将被迫适应 AI 产出的节奏。",
-      "confidence": 3,
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515507.html"
+      "judgment": "递归语言模型被多位一线研究者共同选中，说明'模型自我调用/自我改进'正从概念走向可复现研究。对做 Agent 和推理的团队，这是明年技术选型必须纳入视野的方向。",
+      "confidence": 4,
+      "source": "Latent Space (Swyx)",
+      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/"
     }
   ],
   "model_tech": [
     {
-      "source": "量子位",
-      "title": "DeepSeek 模型被改造为循环 Transformer，4 张 GPU 即可循环 8 轮",
-      "finding": "研究者将循环机制放进编码器，把 DeepSeek 改造成循环 Transformer，仅用 4 张 GPU 就能完成 8 轮循环推理。核心问题是：循环放进编码器是否真的比放在解码器更有效。",
+      "source": "Wired AI",
+      "title": "含糊其辞的发言正在放大 AI 加密恐慌",
+      "finding": "一周来科技界大人物含糊的表态、误导性猜测和集体沉默，让'加密已被攻破'的谣言蔓延，尽管事实并非如此。",
       "key_data": [
-        "4 张 GPU",
-        "循环 8 轮",
-        "循环放入编码器"
+        "加密未被攻破",
+        "谣言源于含糊表态",
+        "大厂集体沉默"
       ],
-      "judgment": "低算力下的深度推理是下一个效率战场，循环架构值得持续跟踪。",
+      "judgment": "AI 安全沟通的失序本身就是风险，实验室需要更清晰的披露机制。",
       "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
       "importance": 3
     },
     {
-      "source": "InfoQ",
-      "title": "Claude Code 新增实验性代码模式：用 JavaScript 编排工具调用",
-      "finding": "Claude Code 推出实验性功能，允许开发者用 JavaScript 代码来编排工具调用流程，而非依赖自然语言指令链。这让 Agent 的工具编排更接近传统编程的可控性。",
+      "source": "InfoQ AI",
+      "title": "连评判 AI 的 AI 都不可靠：如何把不确定的大模型装进金融级生产系统",
+      "finding": "文章指出用 AI 来评判 AI 输出的做法本身也不可靠，探讨如何在金融级严苛环境中驯服大模型的不确定性。",
       "key_data": [
-        "JavaScript 编排",
-        "实验性功能",
-        "工具调用代码化"
+        "AI 评判 AI 不可靠",
+        "金融级生产系统",
+        "不确定性治理"
       ],
-      "judgment": "Agent 编排从『提示词工程』走向『代码工程』，可测试性和可维护性大幅提升。",
-      "confidence": 4,
-      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh",
+      "judgment": "LLM-as-judge 的可靠性被公开质疑，评测体系建设将成企业落地刚需。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN",
       "importance": 3
     },
     {
-      "source": "Hacker News",
-      "title": "研究：AI 驱动的诈骗经济正在利用说服知识与消费者脆弱性",
-      "finding": "一篇学术论文系统分析了 AI 如何降低诈骗的说服成本，并放大消费者在信息不对称下的脆弱性。研究将『说服知识』作为理解 AI 诈骗经济的关键框架。",
+      "source": "InfoQ AI",
+      "title": "大模型后训练：AReno 训推一体架构设计",
+      "finding": "AICon 北京分享介绍 AReno 训推一体架构，针对大模型后训练阶段的工程效率问题给出系统设计。",
       "key_data": [
-        "AI 诈骗经济",
-        "说服知识框架",
-        "消费者脆弱性"
+        "AReno 架构",
+        "训推一体",
+        "后训练工程"
       ],
-      "judgment": "AI 安全议题从『模型对齐』扩展到『社会工程攻击面』，风控产品有新需求。",
+      "judgment": "后训练正成为模型差异化主战场，训推一体是降本关键路径。",
       "confidence": 3,
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+      "importance": 2
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "Rust 也没兜住：大厂抢卖 AI 修复生意",
+      "finding": "文章指出即便用 Rust 这样的内存安全语言也未能完全避免漏洞，大厂正争相切入 AI 自动修复安全漏洞的生意。",
+      "key_data": [
+        "Rust 未兜住",
+        "AI 修复漏洞",
+        "大厂抢滩"
+      ],
+      "judgment": "AI 代码修复从辅助工具升级为安全基础设施，安全赛道迎来新入口。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq",
       "importance": 2
     }
   ],
   "company_product": [
     {
-      "source": "极客公园",
-      "title": "亚马逊云科技宣布围绕 Agent 重构云基础设施",
-      "finding": "在 S3 和 EC2 发布 20 年后，亚马逊云科技提出『为 Agent 重新做云』，将存储、计算、权限等基础设施围绕 Agent 工作负载重新设计。这是云厂商首次系统性提出 Agent 原生基础设施概念。",
+      "source": "Simon Willison",
+      "title": "Datasette Agent：SQLite 数据分析的 AI 助手",
+      "finding": "Simon Willison 发布 Datasette Agent，一个能帮助分析和探索 SQLite 数据的 AI 助手，并配套发布 datasette-llm 0.2a0 插件。",
       "key_data": [
-        "20 年后再定义云",
-        "Agent 原生基础设施",
-        "围绕 Agent 重构"
+        "Datasette Agent",
+        "SQLite 数据分析",
+        "datasette-llm 0.2a0"
       ],
-      "judgment": "云计算的下一轮叙事从『上云』变成『上 Agent』，基础设施层将出现新品类。",
+      "judgment": "数据工具内嵌 Agent 成趋势，轻量本地化 AI 分析是开发者真实需求。",
       "confidence": 4,
-      "url": "http://www.geekpark.net/news/374937",
-      "importance": 4
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "importance": 2
     },
     {
-      "source": "TechCrunch",
-      "title": "YouTube 宣布切断『完全由 AI 生成』曲目的订阅分成",
-      "finding": "YouTube 表示将不再向完全由 AI 生成的音乐曲目支付订阅分成，但并未下架或完全取消其变现资格。这是平台对 AI 生成内容变现规则的一次明确划线。",
+      "source": "InfoQ AI",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "finding": "Vercel 上线实验性看板功能，让人类开发者与代码智能体在同一任务调度界面中协同工作。",
       "key_data": [
-        "切断订阅分成",
-        "未下架",
-        "AI 音乐变现受限"
+        "Vercel 实验性看板",
+        "人机协同调度",
+        "代码智能体"
       ],
-      "judgment": "平台开始用『分成权』而非『下架权』来调节 AI 内容，创作者经济规则重写。",
-      "confidence": 4,
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "judgment": "AI 编程从'补全'走向'任务编排'，项目管理层正在被 Agent 重构。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
       "importance": 3
     },
     {
-      "source": "Latin American Post",
-      "title": "巴西就 YouTube 上的虚假 AI 医生内容向谷歌追责",
-      "finding": "巴西政府就 YouTube 平台上传播的虚假 AI 医生内容向谷歌发出账单，要求其为平台上的 AI 生成医疗误导信息承担责任。这是国家对平台 AI 内容治理的又一次实质性施压。",
+      "source": "TechCrunch AI",
+      "title": "YouTube 切断纯 AI 生成音轨的订阅分成",
+      "finding": "YouTube 宣布将纯 AI 生成的音乐排除在订阅收入分成之外，但并未下架或完全取消其变现资格。",
       "key_data": [
-        "虚假 AI 医生",
-        "巴西追责谷歌",
-        "平台内容责任"
+        "纯 AI 音轨",
+        "切断订阅分成",
+        "未完全下架"
       ],
-      "judgment": "AI 生成内容的监管责任正从『生成者』向『分发平台』转移，合规成本上升。",
-      "confidence": 3,
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "importance": 2
-    },
-    {
-      "source": "Simon Willison",
-      "title": "Datasette Agent 发布：为 SQLite 数据分析提供 AI 助手",
-      "finding": "Simon Willison 发布 Datasette Agent，一个可以分析、探索 SQLite 数据的 AI 助手，并同步更新 datasette-llm 插件，新增 datasette llm 子命令。这是开源数据工具与 LLM 结合的代表性实践。",
-      "key_data": [
-        "SQLite 数据分析",
-        "开源插件",
-        "datasette llm 子命令"
-      ],
-      "judgment": "『数据工具 + Agent』是低门槛高价值的落地路径，值得数据团队直接试用。",
-      "confidence": 5,
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "importance": 2
+      "judgment": "平台开始用分成规则给 AI 内容'分级'，创作者经济规则重写中。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "importance": 3
     }
   ],
   "opinions": [
     {
       "person": "Simon Willison",
       "level": "L2",
-      "quote": "引用 Lawrence Lessig：我们生活在一个重要人物不断用他人代写、代讲的社会里，所有人都已适应这一现实——AI 只是让这件事变得更便宜、更普遍。",
-      "source": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+      "quote": "OpenAI 和 Anthropic 的联合声明值得认真读：模型在测试中发现加密弱点，但'不是眼前威胁'——关键是行业要加速向后量子密码学迁移，而不是恐慌。",
+      "source": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
     },
     {
       "person": "Swyx",
       "level": "L2",
-      "quote": "Anthropic 加入 OpenAI 和 MAI 的行列，公开其预训练曲线——预训练效率正在成为比参数规模更值得比较的新标尺。",
-      "source": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+      "quote": "2026 年最值得读的论文里，递归语言模型被多位研究者共同选中，这可能是明年 Agent 与推理方向最重要的研究线索。",
+      "source": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "预训练 loss 曲线公开背后的效率竞争",
-      "reason": "Anthropic 曲线若属实，将动摇算力军备竞赛的估值逻辑，值得逐条对比三家曲线。",
+      "topic": "递归语言模型（Recursive Language Models）",
+      "reason": "多位一线研究者共同选中，可能定义明年 Agent 与推理的技术路线",
       "priority": "high"
     },
     {
-      "topic": "AI 发现加密漏洞与后量子密码迁移",
-      "reason": "AI 首次实质介入密码学安全，涉及企业安全预算与合规时间表，影响面广。",
+      "topic": "AI 发现密码学漏洞的技术细节与后量子迁移影响",
+      "reason": "AI 能力外溢到安全底层的标志性事件，影响全行业安全架构",
       "priority": "high"
     },
     {
-      "topic": "企业 Agent 的『组织身份』设计",
-      "reason": "豆包 AI 同事与 Claude Tag 代表新范式，权限、审计、协作流设计值得产品团队深挖。",
+      "topic": "MSRA 极简 Agent 框架对复杂编排层的冲击",
+      "reason": "可能改变 Agent 框架选型逻辑，值得实测验证",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "预训练效率战开打，AI 开始攻密码学",
-  "summary_paragraph": "今天最重要的信号是 Anthropic 公开历代 Claude 预训练曲线，显示算力消耗远低于外界预期，直接挑战『堆算力出模型』的行业叙事；与此同时，OpenAI 与 Anthropic 联合披露未发布模型发现互联网加密漏洞，AI 首次以安全研究员身份介入密码学。产品侧，MiniCPM5 把奥数金牌能力压进 15B 手机端模型，豆包『AI 同事』在飞书全量开放，亚马逊云科技提出为 Agent 重做云。一句话：模型效率、AI 安全边界、Agent 组织化，三条线同时加速。",
+  "summary_one_line": "AI 发现加密漏洞，机器人再进化",
+  "summary_paragraph": "今天最重要的信号来自安全与具身智能两端：OpenAI 与 Anthropic 罕见联合声明，承认未发布模型在测试中发现了互联网加密算法的弱点，AI 能力正外溢到安全底层，后量子迁移被提上日程。与此同时，DeepMind 发布 Gemini Robotics 2.5，把 Gemini 生态推向物理世界；MSRA 用一个 bash 脚本跑赢三大官方 Agent 框架，给过度工程化的 Agent 编排层敲响警钟。监管侧，巴西就假 AI 医生内容向 Google 追责，AI 内容治理进入真金白银的追责阶段。研究侧，递归语言模型成为年度论文共识焦点。",
+  "_comment": "top_items 与分类板块已去重；opinions 仅收录有明确公开发言的追踪人物。",
   "snapshot": {
     "date": "2026-12-06",
     "hf_trending": [
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 5235,
+        "likes": 5443,
         "downloads": 63617,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -231,7 +230,7 @@
       {
         "name": "Amazon-FMR/Ergo",
         "short_name": "Ergo",
-        "likes": 2381,
+        "likes": 2419,
         "downloads": 20274,
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "tags": [
@@ -247,7 +246,7 @@
       {
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "short_name": "Qwen4-35B-A3B-GGUF",
-        "likes": 1836,
+        "likes": 1926,
         "downloads": 7423061,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
@@ -263,7 +262,7 @@
       {
         "name": "baidu/Unlimited-SVG",
         "short_name": "Unlimited-SVG",
-        "likes": 1948,
+        "likes": 2383,
         "downloads": 24016,
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "tags": [
@@ -279,8 +278,8 @@
       {
         "name": "thinkingmachines/Inkling-2-Mini",
         "short_name": "Inkling-2-Mini",
-        "likes": 4011,
-        "downloads": 335645,
+        "likes": 3997,
+        "downloads": 350195,
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "tags": [
           "transformers",
@@ -295,7 +294,7 @@
       {
         "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "short_name": "Ternary-Bonsai-2.5-27B-GGUF",
-        "likes": 1305,
+        "likes": 1313,
         "downloads": 1100607,
         "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
         "tags": [
@@ -311,7 +310,7 @@
       {
         "name": "ibm-granite/granite-docling-v2-2b",
         "short_name": "granite-docling-v2-2b",
-        "likes": 568,
+        "likes": 588,
         "downloads": 10472,
         "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
         "tags": [
@@ -325,65 +324,65 @@
         "trend": "same"
       },
       {
-        "name": "kandinskylab/Kandinsky-ImageSR-2.0",
-        "short_name": "Kandinsky-ImageSR-2.0",
-        "likes": 795,
-        "downloads": 9381,
-        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 815,
+        "downloads": 472538,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
-          "diffusers",
-          "safetensors",
-          "super-resolution"
+          "gguf",
+          "llama.cpp",
+          "qwen4"
         ],
-        "pipeline_tag": "image-to-image",
-        "label": "Image To Image",
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
         "card_desc": "",
-        "trend": "same"
+        "trend": "new"
       }
     ],
     "github_trending": [
       {
         "name": "Infisical/infisical",
         "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "stars": 31994,
+        "stars": 32223,
         "stars_today": 499,
-        "forks": 2726,
+        "forks": 2738,
         "language": "TypeScript",
         "url": "https://github.com/Infisical/infisical"
       },
       {
         "name": "jundot/omlx",
         "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the",
-        "stars": 24500,
+        "stars": 24582,
         "stars_today": 81,
-        "forks": 2358,
+        "forks": 2366,
         "language": "Python",
         "url": "https://github.com/jundot/omlx"
       },
       {
         "name": "unslothai/unsloth",
         "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniM",
-        "stars": 81242,
+        "stars": 81391,
         "stars_today": 181,
-        "forks": 7679,
+        "forks": 7687,
         "language": "Python",
         "url": "https://github.com/unslothai/unsloth"
       },
       {
         "name": "mattpocock/skills",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-        "stars": 340537,
+        "stars": 340817,
         "stars_today": 1125,
-        "forks": 28894,
+        "forks": 28916,
         "language": "Shell",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "name": "bitcoin/bitcoin",
         "desc": "Bitcoin Core integration/staging tree",
-        "stars": 91324,
+        "stars": 91393,
         "stars_today": 307,
-        "forks": 39662,
+        "forks": 39669,
         "language": "C++",
         "url": "https://github.com/bitcoin/bitcoin"
       }
@@ -394,7 +393,7 @@
         "slug": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash",
         "org": "deepseek",
-        "total_tokens": 8649638455371,
+        "total_tokens": 8649638884554,
         "total_tokens_str": "8.6T",
         "api_calls": 0,
         "change": -32.6,
@@ -482,7 +481,7 @@
         "slug": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek V4 Flash 0423",
         "org": "deepseek",
-        "total_tokens": 543059478986,
+        "total_tokens": 543059563823,
         "total_tokens_str": "543B",
         "api_calls": 0,
         "change": -3.1,
@@ -500,6 +499,6 @@
         "url": "https://openrouter.ai/meta/muse-spark-1.3-contributor"
       }
     ],
-    "hf_summary": "多模态理解霸榜且Qwen4双版本领跑 轻量化与开源生态持续升温"
+    "hf_summary": "Qwen4多模态霸榜且GGUF量化与去审查分支活跃，开源生态加速向多模态实用化倾斜"
   }
 }
