@@ -3,145 +3,210 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "微软亚洲研究院开源 Agent 框架，单条 bash 命令跑赢三大厂商官方 Harness",
-      "finding": "MSRA 发布了一个全新的开源 Agent 框架，用最朴素的 bash 执行方式，在基准测试中超过了 OpenAI、Anthropic、Google 三家的官方 Agent 运行框架。这相当于用最简陋的工具打赢了精装修的对手，说明 Agent 效果的关键可能不在框架复杂度，而在任务抽象和工具设计。",
+      "title": "Vibe Coding 明星创业公司 Anything 关停应用构建器，用户被建议迁移至 Replit",
+      "finding": "曾估值 1 亿美元的 vibe coding 创业公司 Anything 宣布关停其 AI 应用构建器业务，并主动建议客户迁移到竞争对手 Replit。这是 AI 编程赛道第一起有知名度的产品退场案例。",
       "key_data": [
-        "MSRA 开源",
-        "单条 bash 跑赢御三家",
-        "Agent 框架苦涩教训"
-      ],
-      "judgment": "对 Agent 框架创业者是警钟：堆砌复杂编排层可能不如回归最简工具调用。开发者应重新评估自研 Agent 框架的必要性，把精力放在任务拆解和评测上，而不是框架本身。",
-      "confidence": 3,
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515599.html"
-    },
-    {
-      "rank": 2,
-      "title": "DeepMind 发布 Gemini Robotics 2.5：更安全、更灵巧、学得更快的机器人模型",
-      "finding": "Google DeepMind 推出 Gemini Robotics 2.5，主打安全性提升、操作灵巧度和学习速度。这是把大模型能力直接注入机器人本体的关键一步，意味着机器人从「演示视频」向「可部署产品」又靠近了一截。",
-      "key_data": [
-        "Gemini Robotics 2.5",
-        "更安全",
-        "学习速度更快"
-      ],
-      "judgment": "具身智能的竞争从「能不能动」转向「安不安全、学得快不快」。这对国内机器人公司是压力信号：基础模型层的差距可能比硬件差距更难追。",
-      "confidence": 4,
-      "source": "InfoQ AI",
-      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD"
-    },
-    {
-      "rank": 3,
-      "title": "Vibe-coding 明星 Anything 关停 AI 应用构建器，距 1 亿美元估值仅一年",
-      "finding": "曾估值 1 亿美元的 vibe-coding 创业公司 Anything 宣布关停其 AI 应用构建业务，并建议客户迁移到竞争对手 Replit。这是 AI 编程赛道第一起高估值公司实质性退出的案例。",
-      "key_data": [
-        "估值 1 亿美元",
+        "估值1亿美元",
         "关停应用构建器",
-        "建议迁移 Replit"
+        "用户迁移至Replit",
+        "距达估值仅一年"
       ],
-      "judgment": "Vibe-coding 赛道开始挤泡沫。通用型「一句话生成应用」产品护城河极浅，Cursor、Replit 等有工作流沉淀的平台会收割市场。创业者别再挤这个红海。",
+      "judgment": "Vibe coding 的窗口期正在关闭：通用大模型和头部 IDE 把「一句话生成应用」变成免费标配后，缺乏差异化护城河的中间层产品最先被挤压。对创业者而言，AI 编程的竞争已从「能不能生成」转向「能不能交付可维护的工程」，纯生成层不再值钱。",
       "confidence": 4,
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
     },
     {
-      "rank": 4,
-      "title": "苹果计划打造 AI 智能体商店，AI 应用分发格局或生变",
-      "finding": "据极客公园汇总，苹果正计划推出 AI 智能体商店，让用户像下载 App 一样获取 AI Agent。这意味着苹果想把 Agent 纳入自己的分发体系，而不是让第三方 AI 应用绕开 App Store。",
+      "rank": 2,
+      "title": "美国 NSA 考虑限制 AI 辅助密码学研究",
+      "finding": "路透社报道，美国国家安全局正在评估对 AI 驱动的密码学工作施加限制，担心强大的 AI 可能加速攻破现有加密体系。消息在 Hacker News 引发 345 条激烈讨论。",
       "key_data": [
-        "AI 智能体商店",
-        "苹果分发体系",
-        "Agent 应用商店"
+        "NSA评估限制",
+        "AI辅助密码学",
+        "345条HN讨论",
+        "加密安全红线"
       ],
-      "judgment": "对 AI 应用开发者是双刃剑：多了一个官方分发入口，但也意味着苹果要抽成、要审核、要规则。Agent 产品的「渠道红利期」可能提前结束。",
+      "judgment": "这是 AI 能力触及国家安全红线的标志性信号：当 AI 开始实质性威胁密码学基础，监管会先于产品落地。对做安全、区块链、隐私计算的公司，这既是合规风险也是机会窗口——谁能证明「AI 时代仍安全」，谁就拿到企业订单。",
+      "confidence": 4,
+      "source": "Reuters / Hacker News",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+      "rank": 3,
+      "title": "中国电信发布 285B 参数大模型，运营商正式入局基座模型竞赛",
+      "finding": "中国电信正式发布 2850 亿参数的大模型，量子位对其 7 个场景做了实测。这是三大运营商中首个以如此规模参数亮相的基座模型。",
+      "key_data": [
+        "285B参数",
+        "中国电信",
+        "7个场景实测",
+        "运营商基座模型"
+      ],
+      "judgment": "运营商做基座模型的逻辑不是拼榜单，而是绑定自有算力、政企客户和数据合规优势。285B 的规模说明「国家队」不再满足于调用第三方 API，而是要掌握模型主权。对 To B 的 AI 公司，政企市场的竞争将更卷——对手开始自带算力和牌照。",
       "confidence": 3,
-      "source": "极客公园",
-      "url": "http://www.geekpark.net/news/374949"
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515753.html"
+    },
+    {
+      "rank": 4,
+      "title": "Tidal 将清除 2900 万首 AI 生成歌曲并禁止后续上传",
+      "finding": "音乐流媒体平台 Tidal 宣布将下架平台上约 2900 万首 AI 生成歌曲，并禁止未来任何 AI 生成内容上传，以此安抚艺术家和听众。",
+      "key_data": [
+        "清除2900万首",
+        "禁止AI上传",
+        "安抚艺术家",
+        "平台首次大规模清洗"
+      ],
+      "judgment": "这是内容平台对 AI 生成内容第一次「大规模反向操作」。它揭示了一个残酷现实：AI 生成内容的边际成本趋零，但平台的价值恰恰来自稀缺性。对做 AIGC 工具的团队，这意味着分发渠道正在收紧——生成能力不再是壁垒，版权与授权关系才是。",
+      "confidence": 4,
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     },
     {
       "rank": 5,
-      "title": "Swyx 提出「AI 系统工程」：用系统思维而非模型思维做 AI 工程",
-      "finding": "Latent Space 作者 Swyx 发文《The Case for AI Systems Engineering》，主张 AI 工程应回归系统工程思维——关注数据流、反馈回路、可靠性，而不是只盯着模型能力。这是对当前「换模型解决一切」风气的直接反驳。",
+      "title": "Simon Willison 提出「LLM UI 味」概念：AI 生成界面正在暴露同质化破绽",
+      "finding": "Simon Willison 撰文总结「LLM UI smells」——就像 AI 生成文本有固定腔调，AI 生成的界面也开始出现可识别的套路化特征，并给出规避方法。该文在 Hacker News 获 982 分、316 条评论。",
       "key_data": [
-        "AI Systems Engineering",
-        "系统思维",
-        "反馈回路"
+        "982分HN热帖",
+        "316条评论",
+        "LLM UI套路化",
+        "可识别破绽"
       ],
-      "judgment": "这是给 AI 工程师的方法论纠偏。产品经理应意识到：模型只是系统的一个组件，评测、数据管道、失败恢复才是产品差异化的真正来源。",
+      "judgment": "「AI 味」从文本蔓延到界面，说明模型正在把审美也标准化。对产品经理这是警示：用 AI 生成 UI 能提效，但默认输出会让产品失去辨识度。下一阶段的差异化不在「能不能生成」，而在「能不能生成不像 AI 做的」。",
       "confidence": 4,
-      "source": "Latent Space",
-      "url": "https://latent.space/p/aisys/"
+      "source": "Simon Willison / Hacker News",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
     }
   ],
   "model_tech": [
     {
       "source": "Latent Space",
-      "title": "NeurIPS 2026 前瞻：alphaXiv 年度 Top 100 论文盘点",
-      "finding": "alphaXiv 团队梳理了 2026 年最值得读的 100 篇 AI 论文，主题集中在递归 Agent、自蒸馏和更快推理三个方向。这基本勾勒出今年研究界的注意力分布。",
+      "title": "Swyx 提出「AI 系统工程」：AI 工程需要系统思维而非模型调参",
+      "finding": "Latent Space 发文主张用系统工程的方法论看待 AI 工程，强调把模型、数据、评测、部署当作一个整体系统来设计，而不是孤立地优化模型。",
       "key_data": [
-        "Top 100 论文",
-        "递归 Agent",
-        "自蒸馏",
-        "更快推理"
+        "AI系统工程",
+        "系统思维",
+        "非模型调参"
       ],
-      "judgment": "递归 Agent 和自蒸馏成为年度主线，说明「模型自己训练自己」的路线正在被认真对待。",
-      "confidence": 4,
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "importance": 4
+      "judgment": "这是对「堆 prompt 调模型」路线的纠偏，AI 工程正在向传统软件工程收敛。",
+      "confidence": 3,
+      "url": "https://latent.space/p/aisys/",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "评测正成为端侧 AI 的「最后一公里」",
+      "finding": "文章指出评测已从研发流程末端的工序，变成与算力、模型并列的第三种产能，尤其在端侧 AI 场景中成为落地瓶颈。",
+      "key_data": [
+        "评测即产能",
+        "端侧AI",
+        "第三种产能"
+      ],
+      "judgment": "端侧 AI 的竞争将从模型参数转向评测体系，谁掌握评测标准谁定义体验。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/515814.html",
+      "importance": 3
     },
     {
       "source": "InfoQ AI",
-      "title": "大模型后训练：AReno 训推一体架构设计",
-      "finding": "AICon 北京站分享了 AReno 的训推一体架构，针对大模型后训练阶段训练与推理资源割裂的问题给出工程方案。后训练正成为模型能力竞争的主战场。",
+      "title": "Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证，瞄准智能体算力底座",
+      "finding": "Arm 的 AGI CPU 与国产操作系统 OpenCloudOS 9 完成兼容认证，定位为智能体（Agent）场景的算力底座。",
       "key_data": [
-        "AReno",
-        "训推一体",
-        "后训练"
+        "Arm AGI CPU",
+        "OpenCloudOS 9",
+        "兼容认证",
+        "Agent算力底座"
       ],
-      "judgment": "后训练基础设施的工程优化，正在成为模型团队拉开差距的隐性战场。",
+      "judgment": "Agent 负载正在倒逼芯片与操作系统层重新适配，国产软硬协同开始卡位。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
-      "importance": 3
+      "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE",
+      "importance": 2
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "M890 芯片与 ASpeed 集群协同优化真实 Agent 负载推理",
+      "finding": "AICon 北京分享介绍 M890 芯片针对真实 Agent 负载的优化，以及与 ASpeed 集群的协同推理方案。",
+      "key_data": [
+        "M890芯片",
+        "ASpeed集群",
+        "Agent负载",
+        "超节点推理"
+      ],
+      "judgment": "推理优化从单卡转向集群协同，Agent 场景的算力效率成为新战场。",
+      "confidence": 2,
+      "url": "https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp",
+      "importance": 2
     }
   ],
   "company_product": [
     {
-      "source": "InfoQ AI",
-      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
-      "finding": "Vercel 上线实验性看板产品，让人类开发者和代码 Agent 在同一任务板上协同调度。这是把「人机协作」从 IDE 内扩展到项目管理层的尝试。",
+      "source": "极客公园",
+      "title": "苹果计划打造 AI 智能体商店",
+      "finding": "据报道，苹果正计划推出 AI 智能体（Agent）商店，让第三方 Agent 能在苹果生态内分发和调用。",
       "key_data": [
-        "实验性看板",
-        "人机协同调度",
-        "代码智能体"
+        "苹果Agent商店",
+        "第三方Agent",
+        "生态分发"
       ],
-      "judgment": "AI 编程的竞争正从「补全代码」升级到「管理 Agent 劳动力」，项目管理层可能成为新入口。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+      "judgment": "若落地，苹果将把 App Store 的分发逻辑复制到 Agent 时代，开发者需提前布局。",
+      "confidence": 2,
+      "url": "http://www.geekpark.net/news/374949",
+      "importance": 4
+    },
+    {
+      "source": "量子位",
+      "title": "蚂蚁链开源零知识证明虚拟机 zkDTVM，一张显卡即可实时证明",
+      "finding": "蚂蚁数科旗下蚂蚁链开源自研零知识证明虚拟机 zkDTVM，单张显卡即可实现实时证明，降低隐私计算门槛。",
+      "key_data": [
+        "开源zkDTVM",
+        "一张显卡",
+        "实时证明",
+        "零知识证明"
+      ],
+      "judgment": "在 AI 冲击传统密码学的背景下，开源高性能 ZK 方案是抢占隐私计算生态的关键一步。",
+      "confidence": 4,
+      "url": "https://www.qbitai.com/2026/12/515845.html",
       "importance": 3
     },
     {
-      "source": "Wired AI",
-      "title": "Tidal 将清除 2900 万首 AI 生成歌曲并禁止后续上传",
-      "finding": "音乐平台 Tidal 宣布清理平台上 2900 万首 AI 生成歌曲，并禁止未来上传 AI 音乐。这是主流内容平台对 AI 生成内容最严厉的一次清退。",
+      "source": "InfoQ AI",
+      "title": "企业级 AI Coding 挑战赛揭示：从代码生成到工程交付仍有鸿沟",
+      "finding": "InfoQ 报道一场企业级 AI Coding 挑战赛的实践观察，指出 AI 编程的难点已从「生成代码」转向「工程化交付」。",
       "key_data": [
-        "2900 万首",
-        "全部清除",
-        "禁止上传"
+        "企业级AI Coding",
+        "工程交付",
+        "生成到交付鸿沟"
       ],
-      "judgment": "内容平台开始用「清退」而非「标注」应对 AI 内容，AI 音乐创业公司的分发渠道将被进一步压缩。",
-      "confidence": 4,
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "judgment": "与 Anything 关停相互印证：AI 编程的胜负手在工程交付，不在生成演示。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs",
       "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "无问芯穹提出算力基础设施下一站是「自进化」",
+      "finding": "无问芯穹在 2026 腾冲科学家论坛上提出，算力基础设施将迎来基于 RSI（递归自我改进）的第三次跃迁，方向是自进化。",
+      "key_data": [
+        "无问芯穹",
+        "自进化",
+        "RSI",
+        "算力第三次跃迁"
+      ],
+      "judgment": "「自进化算力」是概念先行，需观察是否有产品落地，暂作趋势信号看待。",
+      "confidence": 2,
+      "url": "https://www.qbitai.com/2026/12/515803.html",
+      "importance": 2
     },
     {
       "source": "TechCrunch AI",
-      "title": "AI 检测公司 Pangram CEO 承认检测工具并非「万无一失」",
-      "finding": "Pangram CEO Max Spero 公开表示，把 AI 检测工具当作绝对可靠是错误认知。这是 AI 检测赛道少见的自我降温表态。",
+      "title": "Pangram CEO 承认其 AI 检测工具并非「万无一失」",
+      "finding": "AI 内容检测公司 Pangram 的 CEO Max Spero 公开表示，把其检测工具当作「绝对可靠」是错误认知。",
       "key_data": [
-        "CEO 承认",
-        "并非万无一失",
-        "AI 检测"
+        "Pangram",
+        "AI检测",
+        "非万无一失",
+        "CEO表态"
       ],
-      "judgment": "AI 检测作为「判定工具」的可信度被自家 CEO 打折，教育、出版等场景不应将其作为唯一裁决依据。",
+      "judgment": "AI 检测的可靠性被自家 CEO 降级，教育、出版等依赖检测的场景需重新设计流程。",
       "confidence": 4,
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "importance": 2
@@ -149,44 +214,51 @@
   ],
   "opinions": [
     {
-      "person": "Swyx",
+      "person": "Simon Willison",
       "level": "L2",
-      "quote": "AI 工程应该用系统工程的方式来做：关注数据流、反馈回路和可靠性，而不是把一切希望寄托在换一个更强的模型上。",
+      "quote": "AI 生成文本有固定腔调，如今 AI 生成的界面也开始出现可识别的套路化特征——「LLM UI smells」正在成为产品同质化的新破绽，开发者应主动规避而非默认接受。",
+      "source": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    },
+    {
+      "person": "Swyx (Shawn Wang)",
+      "level": "L2",
+      "quote": "AI 工程不应停留在模型调参，而要用系统工程的方法把模型、数据、评测、部署当作一个整体来设计——这是 AI Systems Engineering 的核心主张。",
       "source": "https://latent.space/p/aisys/"
     },
     {
       "person": "Max Spero",
-      "level": "L1",
-      "quote": "我们不应该假装 AI 检测工具是万无一失的，把它当作绝对裁决依据是个错误。",
+      "level": "L3",
+      "quote": "不应假装我们的 AI 检测工具是万无一失的——把检测结果当作绝对真相是错误的使用方式。",
       "source": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "MSRA 开源 Agent 框架为何能用 bash 跑赢官方 Harness",
-      "reason": "可能揭示 Agent 效果的关键变量，影响框架选型与自研决策",
+      "topic": "Vibe Coding 赛道的退场潮与护城河重构",
+      "reason": "Anything 关停是首个标志性案例，需系统梳理哪些 AI 编程产品能活下来、壁垒在哪。",
       "priority": "high"
     },
     {
-      "topic": "Gemini Robotics 2.5 的技术路线与国内具身智能差距",
-      "reason": "判断基础模型层对机器人产品化的实际拉动作用",
+      "topic": "AI 对密码学的冲击与 NSA 监管动向",
+      "reason": "涉及国家安全与隐私计算基础设施，可能重塑安全与区块链行业格局。",
       "priority": "high"
     },
     {
-      "topic": "Vibe-coding 赛道退潮后的幸存者结构",
-      "reason": "Anything 关停是信号，需判断哪些 AI 编程产品有真护城河",
+      "topic": "苹果 AI 智能体商店的生态规则",
+      "reason": "若落地将定义 Agent 时代的分发与抽成模式，开发者需提前判断入场时机。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "Agent 框架回归极简，vibe-coding 开始退潮",
-  "summary_paragraph": "今天最值得注意的信号是「回归本质」：MSRA 用最朴素的 bash 跑赢三大厂商的官方 Agent 框架，Swyx 呼吁用系统工程而非模型崇拜做 AI 工程，两者指向同一个判断——Agent 的胜负手在任务抽象和系统设计，不在框架复杂度。另一边，vibe-coding 明星 Anything 在估值 1 亿美元一年后关停，赛道开始挤泡沫；DeepMind 的 Gemini Robotics 2.5 则把具身智能的竞争推向安全与学习效率。苹果筹划 AI 智能体商店，意味着 Agent 分发即将被平台收编。",
+  "summary_one_line": "AI 编程退潮，安全红线收紧",
+  "summary_paragraph": "今天最值得注意的不是新模型，而是两股反向力量。一边是 AI 编程赛道开始退潮：估值 1 亿美元的 Anything 关停应用构建器、用户被推向 Replit，企业级实践也显示「生成代码」到「工程交付」仍有鸿沟，纯生成层正在被免费标配挤压。另一边是安全与内容红线收紧：NSA 考虑限制 AI 辅助密码学研究，Tidal 一次性清除 2900 万首 AI 歌曲。与此同时，中国电信以 285B 参数入场基座模型，苹果传出要做 Agent 商店，说明大玩家仍在加码。Simon Willison 提出的「LLM UI 味」则提醒产品人：AI 能提效，但默认输出正在制造新的同质化。",
+  "_comment": "placeholder",
   "snapshot": {
     "date": "2026-12-07",
     "hf_trending": [
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 5871,
+        "likes": 6113,
         "downloads": 102783,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -202,7 +274,7 @@
       {
         "name": "Amazon-FMR/Ergo",
         "short_name": "Ergo",
-        "likes": 2493,
+        "likes": 2588,
         "downloads": 22534,
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "tags": [
@@ -218,7 +290,7 @@
       {
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "short_name": "Qwen4-35B-A3B-GGUF",
-        "likes": 2139,
+        "likes": 2264,
         "downloads": 11246009,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
@@ -234,7 +306,7 @@
       {
         "name": "baidu/Unlimited-SVG",
         "short_name": "Unlimited-SVG",
-        "likes": 2497,
+        "likes": 2611,
         "downloads": 25432,
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "tags": [
@@ -248,25 +320,9 @@
         "trend": "same"
       },
       {
-        "name": "thinkingmachines/Inkling-2-Mini",
-        "short_name": "Inkling-2-Mini",
-        "likes": 4028,
-        "downloads": 350195,
-        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "inkling2_loop"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "label": "多模态理解",
-        "card_desc": "",
-        "trend": "same"
-      },
-      {
         "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 1096,
+        "likes": 1249,
         "downloads": 1876298,
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
@@ -280,9 +336,25 @@
         "trend": "same"
       },
       {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 700,
+        "downloads": 0,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
         "name": "google/cellgemma-e4b",
         "short_name": "cellgemma-e4b",
-        "likes": 634,
+        "likes": 676,
         "downloads": 14517,
         "url": "https://huggingface.co/google/cellgemma-e4b",
         "tags": [
@@ -296,67 +368,67 @@
         "trend": "new"
       },
       {
-        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 550,
-        "downloads": 0,
-        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "name": "Qwen/Qwen4-35B-A3B-FP8",
+        "short_name": "Qwen4-35B-A3B-FP8",
+        "likes": 611,
+        "downloads": 62978,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
         "tags": [
-          "gguf",
-          "gsq",
-          "rco"
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
         ],
-        "pipeline_tag": "text-generation",
-        "label": "文本生成",
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
         "card_desc": "",
         "trend": "new"
       }
     ],
     "github_trending": [
       {
+        "name": "RinDig/icm-architect",
+        "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent a",
+        "stars": 7851,
+        "stars_today": 1292,
+        "forks": 724,
+        "language": "Python",
+        "url": "https://github.com/RinDig/icm-architect"
+      },
+      {
         "name": "Niko1221/Strata",
         "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inferenc",
-        "stars": 54047,
-        "stars_today": 1170,
-        "forks": 6222,
+        "stars": 55352,
+        "stars_today": 2847,
+        "forks": 6394,
         "language": "C++",
         "url": "https://github.com/Niko1221/Strata"
       },
       {
         "name": "bitcoin/bitcoin",
         "desc": "Bitcoin Core integration/staging tree",
-        "stars": 91721,
-        "stars_today": 276,
-        "forks": 39717,
+        "stars": 91955,
+        "stars_today": 573,
+        "forks": 39793,
         "language": "C++",
         "url": "https://github.com/bitcoin/bitcoin"
       },
       {
-        "name": "andrewyng/openworker",
-        "desc": "",
-        "stars": 21410,
-        "stars_today": 427,
-        "forks": 3133,
-        "language": "Python",
-        "url": "https://github.com/andrewyng/openworker"
+        "name": "thesysdev/openui",
+        "desc": "The Open Standard for Generative UI",
+        "stars": 19969,
+        "stars_today": 1306,
+        "forks": 1525,
+        "language": "TypeScript",
+        "url": "https://github.com/thesysdev/openui"
       },
       {
-        "name": "jundot/omlx",
-        "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the",
-        "stars": 24773,
-        "stars_today": 306,
-        "forks": 2426,
-        "language": "Python",
-        "url": "https://github.com/jundot/omlx"
-      },
-      {
-        "name": "jesdga95/basalt",
-        "desc": "Local inference engine optimized for NVIDIA Blackwell",
-        "stars": 3455,
-        "stars_today": 304,
-        "forks": 625,
-        "language": "C++",
-        "url": "https://github.com/jesdga95/basalt"
+        "name": "Infisical/infisical",
+        "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "stars": 32827,
+        "stars_today": 582,
+        "forks": 2860,
+        "language": "TypeScript",
+        "url": "https://github.com/Infisical/infisical"
       }
     ],
     "openrouter_ranking": [
@@ -471,6 +543,6 @@
         "url": "https://openrouter.ai/meta/muse-spark-1.3-contributor"
       }
     ],
-    "hf_summary": "Qwen4多模态衍生霸榜且GGUF量化与去审查变体成社区热点"
+    "hf_summary": "Qwen4-35B-A3B生态霸榜 多模态与量化微调成主流"
   }
 }
