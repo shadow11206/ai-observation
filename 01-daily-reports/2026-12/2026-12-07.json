@@ -1,0 +1,476 @@
+{
+  "date": "2026-12-07",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "微软亚洲研究院开源 Agent 框架，单条 bash 命令跑赢三大厂商官方 Harness",
+      "finding": "MSRA 发布了一个全新的开源 Agent 框架，用最朴素的 bash 执行方式，在基准测试中超过了 OpenAI、Anthropic、Google 三家的官方 Agent 运行框架。这相当于用最简陋的工具打赢了精装修的对手，说明 Agent 效果的关键可能不在框架复杂度，而在任务抽象和工具设计。",
+      "key_data": [
+        "MSRA 开源",
+        "单条 bash 跑赢御三家",
+        "Agent 框架苦涩教训"
+      ],
+      "judgment": "对 Agent 框架创业者是警钟：堆砌复杂编排层可能不如回归最简工具调用。开发者应重新评估自研 Agent 框架的必要性，把精力放在任务拆解和评测上，而不是框架本身。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515599.html"
+    },
+    {
+      "rank": 2,
+      "title": "DeepMind 发布 Gemini Robotics 2.5：更安全、更灵巧、学得更快的机器人模型",
+      "finding": "Google DeepMind 推出 Gemini Robotics 2.5，主打安全性提升、操作灵巧度和学习速度。这是把大模型能力直接注入机器人本体的关键一步，意味着机器人从「演示视频」向「可部署产品」又靠近了一截。",
+      "key_data": [
+        "Gemini Robotics 2.5",
+        "更安全",
+        "学习速度更快"
+      ],
+      "judgment": "具身智能的竞争从「能不能动」转向「安不安全、学得快不快」。这对国内机器人公司是压力信号：基础模型层的差距可能比硬件差距更难追。",
+      "confidence": 4,
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD"
+    },
+    {
+      "rank": 3,
+      "title": "Vibe-coding 明星 Anything 关停 AI 应用构建器，距 1 亿美元估值仅一年",
+      "finding": "曾估值 1 亿美元的 vibe-coding 创业公司 Anything 宣布关停其 AI 应用构建业务，并建议客户迁移到竞争对手 Replit。这是 AI 编程赛道第一起高估值公司实质性退出的案例。",
+      "key_data": [
+        "估值 1 亿美元",
+        "关停应用构建器",
+        "建议迁移 Replit"
+      ],
+      "judgment": "Vibe-coding 赛道开始挤泡沫。通用型「一句话生成应用」产品护城河极浅，Cursor、Replit 等有工作流沉淀的平台会收割市场。创业者别再挤这个红海。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "rank": 4,
+      "title": "苹果计划打造 AI 智能体商店，AI 应用分发格局或生变",
+      "finding": "据极客公园汇总，苹果正计划推出 AI 智能体商店，让用户像下载 App 一样获取 AI Agent。这意味着苹果想把 Agent 纳入自己的分发体系，而不是让第三方 AI 应用绕开 App Store。",
+      "key_data": [
+        "AI 智能体商店",
+        "苹果分发体系",
+        "Agent 应用商店"
+      ],
+      "judgment": "对 AI 应用开发者是双刃剑：多了一个官方分发入口，但也意味着苹果要抽成、要审核、要规则。Agent 产品的「渠道红利期」可能提前结束。",
+      "confidence": 3,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/374949"
+    },
+    {
+      "rank": 5,
+      "title": "Swyx 提出「AI 系统工程」：用系统思维而非模型思维做 AI 工程",
+      "finding": "Latent Space 作者 Swyx 发文《The Case for AI Systems Engineering》，主张 AI 工程应回归系统工程思维——关注数据流、反馈回路、可靠性，而不是只盯着模型能力。这是对当前「换模型解决一切」风气的直接反驳。",
+      "key_data": [
+        "AI Systems Engineering",
+        "系统思维",
+        "反馈回路"
+      ],
+      "judgment": "这是给 AI 工程师的方法论纠偏。产品经理应意识到：模型只是系统的一个组件，评测、数据管道、失败恢复才是产品差异化的真正来源。",
+      "confidence": 4,
+      "source": "Latent Space",
+      "url": "https://latent.space/p/aisys/"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "Latent Space",
+      "title": "NeurIPS 2026 前瞻：alphaXiv 年度 Top 100 论文盘点",
+      "finding": "alphaXiv 团队梳理了 2026 年最值得读的 100 篇 AI 论文，主题集中在递归 Agent、自蒸馏和更快推理三个方向。这基本勾勒出今年研究界的注意力分布。",
+      "key_data": [
+        "Top 100 论文",
+        "递归 Agent",
+        "自蒸馏",
+        "更快推理"
+      ],
+      "judgment": "递归 Agent 和自蒸馏成为年度主线，说明「模型自己训练自己」的路线正在被认真对待。",
+      "confidence": 4,
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "importance": 4
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "大模型后训练：AReno 训推一体架构设计",
+      "finding": "AICon 北京站分享了 AReno 的训推一体架构，针对大模型后训练阶段训练与推理资源割裂的问题给出工程方案。后训练正成为模型能力竞争的主战场。",
+      "key_data": [
+        "AReno",
+        "训推一体",
+        "后训练"
+      ],
+      "judgment": "后训练基础设施的工程优化，正在成为模型团队拉开差距的隐性战场。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "InfoQ AI",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "finding": "Vercel 上线实验性看板产品，让人类开发者和代码 Agent 在同一任务板上协同调度。这是把「人机协作」从 IDE 内扩展到项目管理层的尝试。",
+      "key_data": [
+        "实验性看板",
+        "人机协同调度",
+        "代码智能体"
+      ],
+      "judgment": "AI 编程的竞争正从「补全代码」升级到「管理 Agent 劳动力」，项目管理层可能成为新入口。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+      "importance": 3
+    },
+    {
+      "source": "Wired AI",
+      "title": "Tidal 将清除 2900 万首 AI 生成歌曲并禁止后续上传",
+      "finding": "音乐平台 Tidal 宣布清理平台上 2900 万首 AI 生成歌曲，并禁止未来上传 AI 音乐。这是主流内容平台对 AI 生成内容最严厉的一次清退。",
+      "key_data": [
+        "2900 万首",
+        "全部清除",
+        "禁止上传"
+      ],
+      "judgment": "内容平台开始用「清退」而非「标注」应对 AI 内容，AI 音乐创业公司的分发渠道将被进一步压缩。",
+      "confidence": 4,
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI 检测公司 Pangram CEO 承认检测工具并非「万无一失」",
+      "finding": "Pangram CEO Max Spero 公开表示，把 AI 检测工具当作绝对可靠是错误认知。这是 AI 检测赛道少见的自我降温表态。",
+      "key_data": [
+        "CEO 承认",
+        "并非万无一失",
+        "AI 检测"
+      ],
+      "judgment": "AI 检测作为「判定工具」的可信度被自家 CEO 打折，教育、出版等场景不应将其作为唯一裁决依据。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Swyx",
+      "level": "L2",
+      "quote": "AI 工程应该用系统工程的方式来做：关注数据流、反馈回路和可靠性，而不是把一切希望寄托在换一个更强的模型上。",
+      "source": "https://latent.space/p/aisys/"
+    },
+    {
+      "person": "Max Spero",
+      "level": "L1",
+      "quote": "我们不应该假装 AI 检测工具是万无一失的，把它当作绝对裁决依据是个错误。",
+      "source": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "MSRA 开源 Agent 框架为何能用 bash 跑赢官方 Harness",
+      "reason": "可能揭示 Agent 效果的关键变量，影响框架选型与自研决策",
+      "priority": "high"
+    },
+    {
+      "topic": "Gemini Robotics 2.5 的技术路线与国内具身智能差距",
+      "reason": "判断基础模型层对机器人产品化的实际拉动作用",
+      "priority": "high"
+    },
+    {
+      "topic": "Vibe-coding 赛道退潮后的幸存者结构",
+      "reason": "Anything 关停是信号，需判断哪些 AI 编程产品有真护城河",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "Agent 框架回归极简，vibe-coding 开始退潮",
+  "summary_paragraph": "今天最值得注意的信号是「回归本质」：MSRA 用最朴素的 bash 跑赢三大厂商的官方 Agent 框架，Swyx 呼吁用系统工程而非模型崇拜做 AI 工程，两者指向同一个判断——Agent 的胜负手在任务抽象和系统设计，不在框架复杂度。另一边，vibe-coding 明星 Anything 在估值 1 亿美元一年后关停，赛道开始挤泡沫；DeepMind 的 Gemini Robotics 2.5 则把具身智能的竞争推向安全与学习效率。苹果筹划 AI 智能体商店，意味着 Agent 分发即将被平台收编。",
+  "snapshot": {
+    "date": "2026-12-07",
+    "hf_trending": [
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 5871,
+        "downloads": 102783,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Amazon-FMR/Ergo",
+        "short_name": "Ergo",
+        "likes": 2493,
+        "downloads": 22534,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "ergo"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "short_name": "Qwen4-35B-A3B-GGUF",
+        "likes": 2139,
+        "downloads": 11246009,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "short_name": "Unlimited-SVG",
+        "likes": 2497,
+        "downloads": 25432,
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_vl_v2"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "thinkingmachines/Inkling-2-Mini",
+        "short_name": "Inkling-2-Mini",
+        "likes": 4028,
+        "downloads": 350195,
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "inkling2_loop"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 1096,
+        "downloads": 1876298,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "llama.cpp",
+          "qwen4"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "google/cellgemma-e4b",
+        "short_name": "cellgemma-e4b",
+        "likes": 634,
+        "downloads": 14517,
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4_text"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 550,
+        "downloads": 0,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "new"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "Niko1221/Strata",
+        "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inferenc",
+        "stars": 54047,
+        "stars_today": 1170,
+        "forks": 6222,
+        "language": "C++",
+        "url": "https://github.com/Niko1221/Strata"
+      },
+      {
+        "name": "bitcoin/bitcoin",
+        "desc": "Bitcoin Core integration/staging tree",
+        "stars": 91721,
+        "stars_today": 276,
+        "forks": 39717,
+        "language": "C++",
+        "url": "https://github.com/bitcoin/bitcoin"
+      },
+      {
+        "name": "andrewyng/openworker",
+        "desc": "",
+        "stars": 21410,
+        "stars_today": 427,
+        "forks": 3133,
+        "language": "Python",
+        "url": "https://github.com/andrewyng/openworker"
+      },
+      {
+        "name": "jundot/omlx",
+        "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the",
+        "stars": 24773,
+        "stars_today": 306,
+        "forks": 2426,
+        "language": "Python",
+        "url": "https://github.com/jundot/omlx"
+      },
+      {
+        "name": "jesdga95/basalt",
+        "desc": "Local inference engine optimized for NVIDIA Blackwell",
+        "stars": 3455,
+        "stars_today": 304,
+        "forks": 625,
+        "language": "C++",
+        "url": "https://github.com/jesdga95/basalt"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 8402314101371,
+        "total_tokens_str": "8.4T",
+        "api_calls": 0,
+        "change": -2.9,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1257102851952,
+        "total_tokens_str": "1.3T",
+        "api_calls": 0,
+        "change": 12.9,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 3,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1246905810895,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": -4.5,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 4,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 898877321631,
+        "total_tokens_str": "899B",
+        "api_calls": 0,
+        "change": 6.2,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 767762261167,
+        "total_tokens_str": "768B",
+        "api_calls": 0,
+        "change": -5.1,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 6,
+        "slug": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "Nemotron 3 Ultra (free)",
+        "org": "nvidia",
+        "total_tokens": 688699275518,
+        "total_tokens_str": "689B",
+        "api_calls": 0,
+        "change": -1.0,
+        "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      {
+        "rank": 7,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 685940993559,
+        "total_tokens_str": "686B",
+        "api_calls": 0,
+        "change": 20.9,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 8,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 502909746869,
+        "total_tokens_str": "503B",
+        "api_calls": 0,
+        "change": -29.2,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 9,
+        "slug": "z-ai/glm-5.3",
+        "name": "GLM 5.3",
+        "org": "z-ai",
+        "total_tokens": 500896005160,
+        "total_tokens_str": "501B",
+        "api_calls": 0,
+        "change": 16.9,
+        "url": "https://openrouter.ai/z-ai/glm-5.3"
+      },
+      {
+        "rank": 10,
+        "slug": "meta/muse-spark-1.3-contributor",
+        "name": "Muse Spark 1.3 Contributor",
+        "org": "meta",
+        "total_tokens": 495142294304,
+        "total_tokens_str": "495B",
+        "api_calls": 0,
+        "change": 3.9,
+        "url": "https://openrouter.ai/meta/muse-spark-1.3-contributor"
+      }
+    ],
+    "hf_summary": "Qwen4多模态衍生霸榜且GGUF量化与去审查变体成社区热点"
+  }
+}
