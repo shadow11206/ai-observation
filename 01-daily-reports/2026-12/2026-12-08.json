@@ -3,261 +3,265 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "MiniMax 发布 2.7T 参数开源模型 M4，KV Cache 成本暴降 99.4%",
-      "finding": "MiniMax 推出 2.7 万亿参数的开源大模型 M4，通过架构创新把推理时 KV Cache 的成本压低了 99.4%，并且不依赖高性能 HBM 显存。实测在前端和视觉编程等方向已接近国际一线闭源模型水平。",
+      "title": "MiniMax M4 发布：2.7T 参数开源模型，绕开 HBM 依赖刷新纪录",
+      "finding": "MiniMax 推出内部代号 M78 的 M4 模型，参数规模达 2.7 万亿，且不依赖高性能 HBM 显存即可训练和运行。实测在前端与视觉编程方向接近国产 SOTA，可与 GPT-6.2、Claude 最新版同台比较。",
       "key_data": [
         "2.7T 参数",
-        "KV Cache 降 99.4%",
-        "不依赖 HBM",
-        "开源"
+        "不依赖高性能 HBM",
+        "开源模型新纪录",
+        "前端/视觉编程准 SOTA"
       ],
-      "judgment": "这是国产开源模型第一次在参数规模和推理效率上同时对标国际头部，且绕开了 HBM 卡脖子问题。对开发者意味着可以用更低成本跑前沿级模型，对闭源厂商则是价格体系的直接冲击。",
-      "confidence": 4,
-      "source": "极客公园 / 量子位",
+      "judgment": "这是国产开源模型在「算力受限」约束下的一次架构级突围。绕开 HBM 意味着训练成本结构可能被重写，对受出口管制影响的团队价值极大；但 2.7T 参数的开源实际可用性取决于推理成本，需观察社区部署反馈。",
+      "confidence": 3,
+      "source": "极客公园",
       "url": "http://www.geekpark.net/news/375030"
     },
     {
       "rank": 2,
-      "title": "OpenAI 首席科学家警告：必须为 AI 发展设立停止点",
-      "finding": "OpenAI 首席科学家 Jakub Pachocki 在采访中表示，他最担心的场景是行业进入一场无法停下的军备竞赛，并明确呼吁业界必须建立一个可以主动刹车的机制。他每次受访都比上一次更焦虑。",
+      "title": "英伟达、微软、OpenAI 牵头成立智能体互通联盟",
+      "finding": "多家巨头联合组建智能体互操作联盟，目标是让不同厂商的 AI Agent 能够互相通信与协作。这是继 MCP 等协议之后，行业在 Agent 标准化上的又一次集体动作。",
       "key_data": [
-        "呼吁设立停止点",
-        "军备竞赛担忧",
-        "OpenAI 首席科学家"
+        "英伟达+微软+OpenAI",
+        "Agent 互通标准",
+        "跨厂商协作"
       ],
-      "judgment": "头部实验室首席科学家公开谈刹车机制，说明内部对失控风险的评估在升级。这会推动安全监管话语权上升，也可能成为各家在模型发布节奏上自我约束的伏笔。",
-      "confidence": 4,
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-    },
-    {
-      "rank": 3,
-      "title": "英伟达与北京监管机构的秘密协议曝光，助中国实验室追平前沿",
-      "finding": "报道称 DeepSeek 在 2024 年训练前沿大模型时，使用了英伟达与中国政府之间一项秘密协议所涵盖的技术。这一安排客观上帮助中国 AI 实验室缩小了与海外头部的差距。",
-      "key_data": [
-        "DeepSeek 2024 训练",
-        "英伟达秘密协议",
-        "追平前沿模型"
-      ],
-      "judgment": "如果属实，这会重塑外界对中国大模型能力来源的认知，也会让芯片出口管制的有效性受到质疑。对关注地缘政治的从业者，这是必须重新评估的变量。",
-      "confidence": 3,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
-    },
-    {
-      "rank": 4,
-      "title": "英伟达、微软、OpenAI 联合组建智能体互通联盟",
-      "finding": "三家巨头宣布共建智能体互通联盟，目标是让不同厂商的 AI Agent 之间能够互相通信和协作。这是继模型能力竞争之后，行业开始争夺 Agent 协议标准话语权的信号。",
-      "key_data": [
-        "三家联合",
-        "Agent 互通",
-        "协议标准"
-      ],
-      "judgment": "Agent 互操作标准一旦由这几家主导，后来者要么接入要么被孤立。对做 Agent 产品的团队，现在就要关注协议走向，避免押错技术栈。",
+      "judgment": "Agent 协议标准之争进入「抱团定标准」阶段。对开发者是好消息——减少重复适配；但联盟成员名单本身就是站队信号，未入局的厂商可能面临生态边缘化风险。",
       "confidence": 3,
       "source": "极客公园",
       "url": "http://www.geekpark.net/news/375031"
     },
     {
-      "rank": 5,
-      "title": "蚂蚁链开源零知识证明虚拟机，一张显卡即可实时证明",
-      "finding": "蚂蚁数科旗下蚂蚁链开源了自研的零知识证明虚拟机 zkDTVM，单张显卡就能实现实时证明生成。背景是传统密码算法正受到 AI 攻击能力的冲击，需要更高安全等级的方案。",
+      "rank": 3,
+      "title": "OpenAI 首席科学家提出「AI 减速计划」",
+      "finding": "OpenAI 首席科学家公开表示「我们必须建立一种减速机制」，主张在 AI 能力逼近危险阈值时具备主动放缓的能力。这是头部实验室高层少见的、明确谈论「主动刹车」的表态。",
       "key_data": [
-        "zkDTVM 开源",
-        "单卡实时证明",
-        "AI 冲击密码学"
+        "主动减速机制",
+        "OpenAI 首席科学家",
+        "安全阈值"
       ],
-      "judgment": "AI 削弱传统密码学假设的背景下，零知识证明从学术走向工程落地。开源意味着隐私计算和链上验证的门槛大幅降低，值得安全和区块链团队评估。",
+      "judgment": "从「对齐研究」转向「能力节奏控制」，说明头部实验室内部对失控风险的评估在升级。但「谁来定义阈值、谁来执行减速」仍是空白——这类表态若无第三方验证机制，容易沦为公关话术。",
       "confidence": 4,
-      "source": "量子位 / InfoQ",
-      "url": "https://www.qbitai.com/2026/12/515845.html"
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+    },
+    {
+      "rank": 4,
+      "title": "Cohere 开源 Transcribe 2 语音模型，Apache 2.0 协议",
+      "finding": "Cohere 发布 Transcribe 2 系列语音转文字模型，包含完整版和 nano 轻量版，均采用 Apache 2.0 开源协议。Simon Willison 当天即用它搭建了实时转录 Web 应用。",
+      "key_data": [
+        "Apache 2.0 开源",
+        "完整版+nano 双版本",
+        "发布当天即有落地 demo"
+      ],
+      "judgment": "语音转写这个赛道长期被闭源 API 占据，Cohere 用 Apache 2.0 直接开源是明确的抢地盘动作。对做会议记录、播客转写、客服质检的团队，这是可自托管的高性价比替代方案。",
+      "confidence": 4,
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    },
+    {
+      "rank": 5,
+      "title": "纽约市公立学校关闭 Google 搜索 AI 功能",
+      "finding": "纽约市教育部门下令在公立学校系统中关闭 Google 搜索的 AI 功能，官方表态「我们正在采取立场」。这是地方政府对校园 AI 应用少见的强硬限制动作。",
+      "key_data": [
+        "纽约公立学校",
+        "关闭 Google AI 搜索",
+        "官方强硬表态"
+      ],
+      "judgment": "教育场景正在成为 AI 监管的第一线试验场。对 AI 产品团队而言，这意味着 To B/To G 教育市场需要预留「可关闭 AI 功能」的合规开关，产品设计要提前考虑分级权限。",
+      "confidence": 3,
+      "source": "Hacker News / The City Reporter",
+      "url": "https://news.ycombinator.com/item?id=50798847"
     }
   ],
   "model_tech": [
     {
-      "source": "ArXiv cs.CL",
-      "title": "连续潜在推理为何失败：表征坍缩的受控研究",
-      "finding": "研究发现，用连续潜在向量替代显式思维链做推理时，模型容易出现表征坍缩，导致多步推理能力下降。这解释了为什么省 token 的隐式推理路线至今难以替代显式 CoT。",
+      "source": "量子位",
+      "title": "GPT-6.3 与 Sonnet 5.6 双双偷跑，基座模型竞争白热化",
+      "finding": "GPT-6.3 和 Claude Sonnet 5.6 均出现提前泄露或偷跑迹象，同时有案例显示用 87 美元成本即可生成复杂 3D 作品。基座模型的迭代节奏明显加快。",
       "key_data": [
-        "表征坍缩",
-        "连续潜在推理",
-        "对比显式 CoT"
+        "GPT-6.3 偷跑",
+        "Sonnet 5.6 偷跑",
+        "87 美元生成 3D"
       ],
-      "judgment": "给押注隐式推理降本路线的团队泼了冷水，显式思维链短期仍是可靠性首选。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.06444",
+      "judgment": "版本号密集迭代说明竞争进入贴身肉搏，但「偷跑」信息需谨慎对待，实际能力提升幅度待官方验证。",
+      "confidence": 2,
+      "url": "https://www.qbitai.com/2026/12/515954.html",
       "importance": 3
     },
     {
-      "source": "ArXiv cs.LG",
-      "title": "细节层级注意力：用分辨率分配替代稀疏化",
-      "finding": "提出一种新的注意力机制，不再简单丢弃部分 key，而是按重要性分配不同分辨率，避免稀疏注意力放大错误的问题。",
+      "source": "极客公园",
+      "title": "国产大模型应对反蒸馏防线，被迫寻找替代方案",
+      "finding": "Anthropic 升级防护将外部提取推理数据压低九成以上，OpenAI 新政策禁止用其输出训练竞品。国内部分团队研发成本抬升，被迫转向替代方案。",
       "key_data": [
-        "分辨率分配",
-        "替代稀疏注意力",
-        "减少错误放大"
+        "推理数据压低 90%+",
+        "OpenAI 禁令 11/20 生效",
+        "研发成本抬升"
       ],
-      "judgment": "长上下文效率优化的一条新思路，若可工程化将影响推理成本结构。",
+      "judgment": "反蒸馏收紧正在重塑中美模型能力差距的传导路径，依赖蒸馏的团队必须转向自研数据飞轮。",
       "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.06330",
+      "url": "http://www.geekpark.net/news/375027",
       "importance": 3
     },
     {
-      "source": "ArXiv cs.AI",
-      "title": "结构化工作流优化：让 AI Agent 自我改进",
-      "finding": "针对 Agent 部署仍需大量人工排查失败的问题，提出 SWO 方法，让 Agent 自动定位根因并修改自身工作流配置，减少人工介入。",
+      "source": "量子位",
+      "title": "阿里 HappyWan 视频模型实测接近 SOTA，45 秒直出",
+      "finding": "阿里视频生成模型 HappyWan 首作实测，支持 45 秒直出、70 个全模态参考，表现接近准 SOTA 水平，由 LibTV 联合首发。",
       "key_data": [
-        "自动根因定位",
-        "工作流自优化",
-        "减少人工排查"
+        "45 秒直出",
+        "70 个全模态参考",
+        "准 SOTA"
       ],
-      "judgment": "Agent 运维自动化的关键一步，直接关系到企业级 Agent 的部署成本。",
+      "judgment": "国产视频生成在时长和参考控制上追近头部，视频模型竞争从「能生成」转向「可控生成」。",
       "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.06334",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
       "importance": 3
     },
     {
-      "source": "ArXiv cs.AI",
-      "title": "个性化 LLM Agent 为何在隐式偏好更新上失败",
-      "finding": "研究指出，用户偏好会随时间变化，但个性化助手往往无法捕捉这种隐式转变，导致对齐是静态的、过时的。",
+      "source": "Hugging Face",
+      "title": "Hugging Face Hub 上线抗量子 SSH",
+      "finding": "Hugging Face 在 Hub 平台部署抗量子 SSH 加密，提前应对未来量子计算对现有加密体系的威胁。",
       "key_data": [
-        "隐式偏好漂移",
-        "静态对齐失效",
-        "个性化 Agent"
+        "抗量子 SSH",
+        "Hub 全平台部署"
       ],
-      "judgment": "做个人助手产品的团队需要把偏好更新机制当作核心能力而非附属功能。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.06323",
+      "judgment": "基础设施层开始为「后量子时代」做前瞻布局，模型托管平台的安全标准将被抬高。",
+      "confidence": 4,
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
       "importance": 2
     },
     {
-      "source": "ArXiv cs.CL",
-      "title": "跨源在线策略蒸馏到底迁移了什么",
-      "finding": "研究在线策略蒸馏中，学生模型在自身样本上学习教师分布时，域外提示带来的能力迁移边界在哪里，揭示了蒸馏效果的来源与局限。",
+      "source": "InfoQ",
+      "title": "讯飞语音大模型支持 202 种方言、99 种语言",
+      "finding": "讯飞语音大模型公布能力数据，覆盖 202 种方言和 99 种语言，语音识别广度成为差异化卖点。",
       "key_data": [
-        "在线策略蒸馏",
-        "域外迁移",
-        "能力边界"
+        "202 种方言",
+        "99 种语言"
       ],
-      "judgment": "对依赖蒸馏追赶的团队是重要参考，盲目蒸馏未必带来泛化提升。",
+      "judgment": "语音赛道拼的是长尾覆盖，方言能力对下沉市场和政务场景是硬门槛。",
       "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.06556",
+      "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp",
       "importance": 2
     }
   ],
   "company_product": [
     {
-      "source": "Simon Willison",
-      "title": "Cohere 发布 Transcribe 2 语音转文字模型，Apache 2.0 开源",
-      "finding": "Cohere 推出 Transcribe 2 系列语音转文字模型，包含完整版和 nano 轻量版，均采用 Apache 2.0 许可。Simon Willison 当天就用 Claude 搭了一个实时转写 Web 应用做实测。",
+      "source": "TechCrunch",
+      "title": "英伟达与北京监管机构的秘密协议助中国 AI 实验室追赶",
+      "finding": "DeepSeek 称其在 2024 年训练前沿大模型时使用了受英伟达与中国政府秘密协议约束的技术。该协议细节此前未公开。",
       "key_data": [
-        "Apache 2.0",
-        "两个版本",
-        "实时转写实测"
+        "DeepSeek 2024 训练",
+        "英伟达-北京秘密协议",
+        "前沿 LLM"
       ],
-      "judgment": "开源语音转写再添强力选项，对闭源语音 API 形成价格压力。",
-      "confidence": 4,
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "importance": 3
-    },
-    {
-      "source": "量子位",
-      "title": "讯飞医疗影像大模型登顶哈佛 ReXrank 盲测榜首",
-      "finding": "科大讯飞医疗影像大模型在 1 万例未公开病例的盲测中排名第一，登顶哈佛 ReXrank 榜单，并探索影像云平台加大模型的长期运营模式。",
-      "key_data": [
-        "1 万例盲测第一",
-        "哈佛 ReXrank",
-        "影像云平台"
-      ],
-      "judgment": "医疗影像大模型进入真实盲测比拼阶段，商业化路径开始清晰。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "judgment": "若属实，说明算力供应链存在灰色通道，出口管制的实际效果比表面更复杂，值得持续追踪。",
+      "confidence": 2,
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "importance": 3
     },
     {
       "source": "TechCrunch",
-      "title": "Instinct 与 DoorDash 合作，用 AI Agent 完成外卖下单",
-      "finding": "Instinct 与 DoorDash 达成合作，让 AI Agent 代替用户完成点餐和配送流程，把自动化推进到日常消费场景。",
+      "title": "Inco AI 融资 4500 万美元，用 AI Agent 加速 AI 推理",
+      "finding": "成立仅六个月的 Inco 融资 4500 万美元，用 AI Agent 调度来让其他 AI 模型跑得更快更便宜，研究成果对所有人免费开放。",
+      "key_data": [
+        "4500 万美元融资",
+        "成立 6 个月",
+        "研究免费开放"
+      ],
+      "judgment": "「用 Agent 优化推理」是新叙事，但芯片成本高企，商业模式能否成立要看实际降本数据。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Instinct 与 DoorDash 合作推出 Agent 主导的外卖配送",
+      "finding": "Instinct 与 DoorDash 联手，让 AI Agent 直接替用户下单点外卖，把自动化推进到消费级日常场景。",
       "key_data": [
         "Agent 代下单",
         "DoorDash 合作",
-        "消费场景自动化"
+        "消费级落地"
       ],
-      "judgment": "Agent 从办公场景走向生活服务，平台入口之争将延伸到 Agent 层。",
+      "judgment": "Agent 从「信息助手」走向「代为执行交易」，支付授权与责任归属将成为下一个产品难题。",
       "confidence": 3,
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "importance": 2
     },
     {
       "source": "TechCrunch",
-      "title": "Suno 推出新标签，重新定义何为 AI 生成音乐",
-      "finding": "Suno 推出新的内容标签体系，试图重新界定什么算 AI 生成音乐。值得注意的是，该标签并不表示创作过程中没有或极少使用 AI。",
+      "title": "Suno 推出新标签，重新定义「AI 生成音乐」",
+      "finding": "Suno 发布新的内容标签体系，试图重新界定什么算 AI 生成音乐——该标签并不代表创作过程未使用或极少使用 AI。",
       "key_data": [
         "新标签体系",
         "重新定义 AI 音乐",
         "非零 AI 使用"
       ],
-      "judgment": "AI 音乐版权与标注标准之争开始，创作者和平台都需要关注合规口径。",
+      "judgment": "AI 音乐进入「标注合规」阶段，标签定义权之争将影响版权与平台分成规则。",
       "confidence": 3,
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "importance": 2
     },
     {
-      "source": "InfoQ",
-      "title": "Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证，瞄准智能体算力底座",
-      "finding": "Arm 的 AGI CPU 与国产操作系统 OpenCloudOS 9 完成兼容认证，定位为智能体时代的算力底座，推动 ARM 架构在 Agent 推理场景的落地。",
+      "source": "TechCrunch",
+      "title": "OpenAI 请求驳回校园枪击案诉讼，法官拒绝封存 ChatGPT 对话",
+      "finding": "OpenAI 请求驳回 Tumbler Ridge 校园枪击相关诉讼，否认法律责任；此前联邦法官已拒绝其封存 ChatGPT 对话摘录的请求。",
       "key_data": [
-        "Arm AGI CPU",
-        "OpenCloudOS 9",
-        "Agent 算力底座"
+        "请求驳回诉讼",
+        "对话摘录不予封存",
+        "法律责任争议"
       ],
-      "judgment": "Agent 推理算力开始多元化，ARM 生态在国产化场景找到切入点。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE",
-      "importance": 2
+      "judgment": "AI 产品责任的法律边界正在被真实案件定义，对话记录的可披露性将影响产品隐私设计。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "importance": 3
     }
   ],
   "opinions": [
     {
-      "person": "Simon Willison",
+      "person": "Jack Clark",
       "level": "L2",
-      "quote": "LLM 生成的界面也有明显的「味道」——就像文字里的套话一样，UI 层面正在出现可识别的模式化痕迹，开发者应该有意识地避免这些 LLM UI 味道。",
-      "source": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+      "quote": "半自主 AI 研究正在成形：AI 开始参与自身研究流程的部分环节，这既是效率跃升也是治理难题——谁来决定研究方向和边界，将成为下一个核心问题。",
+      "source": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
     },
     {
-      "person": "Jakub Pachocki",
-      "level": "L3",
-      "quote": "我最担心的场景是我们进入一场无法停下的军备竞赛。行业必须建立一个可以主动刹车的停止点，而不是等到失控后再补救。",
-      "source": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      "person": "Denis Shilov（前 Anthropic 研究员）",
+      "level": "L1",
+      "quote": "前沿实验室做的是「安全剧场」而非真正的安全测试，我因此另建了一套替代方案来做实质性的安全验证。",
+      "source": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+    },
+    {
+      "person": "Hacker News 社区",
+      "level": "L2",
+      "quote": "「AI 技能是否无关紧要」引发热议：随着模型能力泛化，具体提示技巧的边际价值在下降，真正的差异回到领域判断力和问题定义能力上。",
+      "source": "https://news.ycombinator.com/item?id=50796504"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "MiniMax M4 的 KV Cache 降本架构",
-      "reason": "99.4% 成本下降且绕开 HBM，可能改变开源模型推理经济学，值得拆解技术细节。",
+      "topic": "不依赖 HBM 的大模型训练架构",
+      "reason": "若 MiniMax M4 方案可复现，将改写算力受限地区的训练成本模型，值得研究其架构细节。",
       "priority": "high"
     },
     {
-      "topic": "智能体互通联盟的协议标准走向",
-      "reason": "英伟达微软 OpenAI 主导的 Agent 互操作标准，直接决定 Agent 产品的技术栈选择。",
+      "topic": "Agent 互操作标准联盟的协议细节与成员名单",
+      "reason": "标准之争决定未来 Agent 生态的接入成本与站队格局，需弄清协议范围与排他性。",
       "priority": "high"
     },
     {
-      "topic": "AI 对传统密码学的实际冲击与零知识证明落地",
-      "reason": "蚂蚁链开源 zkDTVM 背后是安全假设的重构，安全与隐私计算团队需重新评估。",
+      "topic": "反蒸馏防线收紧后的国产模型数据策略",
+      "reason": "直接影响国内团队研发成本与能力追赶路径，是中期竞争格局的关键变量。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "国产开源模型效率突围，Agent 标准战开打",
-  "summary_paragraph": "今天最值得关注的是两条主线。一是效率与开源：MiniMax 用 2.7T 参数的 M4 把 KV Cache 成本压低 99.4% 且不依赖 HBM，国产开源模型第一次在规模和效率上同时对标国际头部；Cohere 也开源了语音转写模型。二是标准与安全：英伟达、微软、OpenAI 组建智能体互通联盟，争夺 Agent 协议话语权；与此同时 OpenAI 首席科学家公开呼吁为 AI 发展设立停止点，安全焦虑从内部浮上台面。此外，英伟达与北京监管机构秘密协议的报道，让中国大模型能力来源和芯片管制的有效性重新成为焦点。",
+  "summary_one_line": "开源模型突围、Agent 标准抱团、安全刹车表态同台",
+  "summary_paragraph": "今天三条主线交织：一是国产开源模型在算力约束下找到新解法，MiniMax M4 以 2.7T 参数绕开 HBM 依赖，同时反蒸馏防线收紧正倒逼国内团队重构数据策略；二是 Agent 生态从单打独斗走向抱团定标准，英伟达、微软、OpenAI 牵头成立互通联盟，DoorDash 等消费场景开始出现 Agent 代执行；三是安全与合规压力显性化，OpenAI 首席科学家罕见谈「主动减速」，纽约学校关闭 AI 搜索，AI 产品责任案件进入司法实质阶段。整体看，行业正从「能力竞赛」转向「能力+标准+合规」的三线博弈。",
   "snapshot": {
     "date": "2026-12-08",
     "hf_trending": [
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 6501,
-        "downloads": 133411,
+        "likes": 6695,
+        "downloads": 155467,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -272,8 +276,8 @@
       {
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "short_name": "Qwen4-35B-A3B-GGUF",
-        "likes": 2485,
-        "downloads": 14430809,
+        "likes": 2561,
+        "downloads": 17046819,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
           "gguf",
@@ -288,8 +292,8 @@
       {
         "name": "Amazon-FMR/Ergo",
         "short_name": "Ergo",
-        "likes": 2669,
-        "downloads": 27306,
+        "likes": 2668,
+        "downloads": 31798,
         "url": "https://huggingface.co/Amazon-FMR/Ergo",
         "tags": [
           "transformers",
@@ -304,8 +308,8 @@
       {
         "name": "baidu/Unlimited-SVG",
         "short_name": "Unlimited-SVG",
-        "likes": 2734,
-        "downloads": 28491,
+        "likes": 2747,
+        "downloads": 30993,
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "tags": [
           "transformers",
@@ -320,8 +324,8 @@
       {
         "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 1444,
-        "downloads": 3389710,
+        "likes": 1520,
+        "downloads": 4287411,
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
           "gguf",
@@ -336,8 +340,8 @@
       {
         "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 859,
-        "downloads": 491350,
+        "likes": 913,
+        "downloads": 951905,
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "tags": [
           "gguf",
@@ -350,26 +354,10 @@
         "trend": "same"
       },
       {
-        "name": "google/cellgemma-e4b",
-        "short_name": "cellgemma-e4b",
-        "likes": 716,
-        "downloads": 16530,
-        "url": "https://huggingface.co/google/cellgemma-e4b",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "gemma4_text"
-        ],
-        "pipeline_tag": "text-generation",
-        "label": "文本生成",
-        "card_desc": "",
-        "trend": "same"
-      },
-      {
         "name": "thinkingmachines/Inkling-2-Mini",
         "short_name": "Inkling-2-Mini",
-        "likes": 4607,
-        "downloads": 368402,
+        "likes": 4067,
+        "downloads": 382728,
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
         "tags": [
           "transformers",
@@ -380,53 +368,69 @@
         "label": "多模态理解",
         "card_desc": "",
         "trend": "new"
+      },
+      {
+        "name": "google/cellgemma-e4b",
+        "short_name": "cellgemma-e4b",
+        "likes": 699,
+        "downloads": 18170,
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "gemma4_text"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
       }
     ],
     "github_trending": [
       {
+        "name": "ChromeDevTools/chrome-devtools-mcp",
+        "desc": "Chrome DevTools for coding agents",
+        "stars": 62020,
+        "stars_today": 400,
+        "forks": 5254,
+        "language": "TypeScript",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      {
+        "name": "helm/helm",
+        "desc": "The Kubernetes Package Manager",
+        "stars": 30653,
+        "stars_today": 17,
+        "forks": 7977,
+        "language": "Go",
+        "url": "https://github.com/helm/helm"
+      },
+      {
         "name": "RinDig/icm-architect",
         "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent a",
-        "stars": 8917,
-        "stars_today": 1293,
-        "forks": 826,
+        "stars": 9623,
+        "stars_today": 1704,
+        "forks": 924,
         "language": "Python",
         "url": "https://github.com/RinDig/icm-architect"
       },
       {
-        "name": "Niko1221/Strata",
-        "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inferenc",
-        "stars": 56324,
-        "stars_today": 2852,
-        "forks": 6533,
-        "language": "C++",
-        "url": "https://github.com/Niko1221/Strata"
-      },
-      {
-        "name": "bitcoin/bitcoin",
-        "desc": "Bitcoin Core integration/staging tree",
-        "stars": 92081,
-        "stars_today": 573,
-        "forks": 39853,
-        "language": "C++",
-        "url": "https://github.com/bitcoin/bitcoin"
-      },
-      {
-        "name": "thesysdev/openui",
-        "desc": "The Open Standard for Generative UI",
-        "stars": 20678,
-        "stars_today": 1306,
-        "forks": 1606,
+        "name": "ruvnet/ruflo",
+        "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflow",
+        "stars": 83202,
+        "stars_today": 135,
+        "forks": 9835,
         "language": "TypeScript",
-        "url": "https://github.com/thesysdev/openui"
+        "url": "https://github.com/ruvnet/ruflo"
       },
       {
-        "name": "Infisical/infisical",
-        "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "stars": 33102,
-        "stars_today": 582,
-        "forks": 2921,
-        "language": "TypeScript",
-        "url": "https://github.com/Infisical/infisical"
+        "name": "prettier/prettier",
+        "desc": "Prettier is an opinionated code formatter.",
+        "stars": 52546,
+        "stars_today": 17,
+        "forks": 5094,
+        "language": "JavaScript",
+        "url": "https://github.com/prettier/prettier"
       }
     ],
     "openrouter_ranking": [
@@ -541,6 +545,6 @@
         "url": "https://openrouter.ai/anthropic/claude-haiku-5.5"
       }
     ],
-    "hf_summary": "Qwen4多模态衍生霸榜开源生态加速碎片化"
+    "hf_summary": "Qwen4多模态衍生霸榜开源生态加速走向量化与去审查"
   }
 }
