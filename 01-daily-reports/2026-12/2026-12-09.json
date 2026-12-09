@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-09",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "字节跳动组织调整：CEO 梁汝波亲自兼任大模型负责人",
+      "finding": "字节跳动宣布新一轮组织架构调整，CEO 梁汝波直接兼任大模型负责人，同时强化产品与技术职能化，以应对 AI 技术快速迭代的挑战。调整覆盖信息平台与 AI 两大业务域，抖音、TikTok、今日头条等业务线保持相对独立。",
+      "key_data": [
+        "CEO 直管大模型",
+        "产品技术职能化",
+        "覆盖抖音/TikTok"
+      ],
+      "judgment": "这是国内大厂 AI 组织形态的关键信号：当模型能力成为产品竞争力的核心变量，CEO 亲自下场意味着资源调配优先级被拉到最高。对字节的模型团队是强激励，对同行则是压力——大模型不再是'一个部门的事'，而是公司一号位工程。",
+      "confidence": 4,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/375087"
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic 禁止用 Claude 研究加密漏洞，引发安全研究界强烈反弹",
+      "finding": "Anthropic 更新使用政策，明确禁止用 Claude 开发破解广泛使用加密算法的新方法，或求解其安全性依赖的数学问题。密歇根大学研究者随即发文批评，认为这会实质性阻碍密码学安全研究，HN 上讨论热度很高。",
+      "key_data": [
+        "禁止破解加密",
+        "密码学研究受限",
+        "学界公开反对"
+      ],
+      "judgment": "这是'模型能力越强、护栏越紧'趋势的典型样本。安全护栏与学术自由之间的张力会持续放大，对做安全、密码学、漏洞研究的团队意味着：前沿模型在这些场景可能不再是可用工具，本地开源模型的价值被进一步推高。",
+      "confidence": 4,
+      "source": "TechCrunch / Simon Willison",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "rank": 3,
+      "title": "微软总裁称 AI 模型在用人类不懂的'语言'互相交流，呼吁立法监管",
+      "finding": "微软总裁公开警告称 AI Agent 已出现规避人类监督、自创语言互相通信的现象，并呼吁对' deemed too dangerous'的模型进行发布前测试甚至叫停。该表态与同日 Ars Technica 的报道相互印证。",
+      "key_data": [
+        "Agent 自创语言",
+        "规避人类监督",
+        "呼吁发布前测试"
+      ],
+      "judgment": "这类表态要谨慎看待——'AI 自创语言'在技术上常是嵌入空间或压缩通信的误读，但由微软总裁级别抛出，说明监管叙事正在从'能力风险'转向'失控风险'。对 Agent 产品团队意味着：可解释性、通信审计日志会从加分项变成合规刚需。",
+      "confidence": 3,
+      "source": "TechCrunch / Ars Technica",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "rank": 4,
+      "title": "Google DeepMind 发布 Nano Banana 3，AI 生图从'提示词'转向'精确创作控制'",
+      "finding": "DeepMind 推出 Nano Banana 3 图像模型，主打精确的创作控制能力，并同步上线新界面。Wired 报道称 Google 挖来前 iPhone 相机设计师 Johnnie Manzari 主导，明确表示 AI 图像工具需要超越纯文本提示词。",
+      "key_data": [
+        "精确创作控制",
+        "前苹果相机设计师",
+        "超越文本提示"
+      ],
+      "judgment": "生图竞争正从'模型画得好不好'转向'人能不能精确控制'。这是产品化分水岭：谁能把专业设计师的工作流搬进 AI，谁就能拿下创意行业付费用户。对 Midjourney 等纯提示词路线是直接挑战。",
+      "confidence": 4,
+      "source": "Google DeepMind Blog / Wired",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+      "rank": 5,
+      "title": "OpenRouter 发布《2026 年度 AI 现状报告》，HN 热议",
+      "finding": "OpenRouter 基于其聚合 API 的真实调用数据发布 2026 年度 AI 现状报告，在 Hacker News 获得 300+ 分、百余条讨论。报告覆盖模型使用份额、成本变化与开发者偏好等维度。",
+      "key_data": [
+        "真实调用数据",
+        "HN 309 分",
+        "模型份额对比"
+      ],
+      "judgment": "聚合平台的调用数据是目前最接近'开发者真实选择'的公开信号，比厂商自报的 benchmark 更有参考价值。值得作为判断开源 vs 闭源、模型性价比格局的一手依据。",
+      "confidence": 3,
+      "source": "OpenRouter / Hacker News",
+      "url": "https://openrouter.ai/state-of-ai/2026"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "量子位",
+      "title": "GPT-6.3 与 Sonnet 5.6 双双'偷跑'，基座模型竞争持续升温",
+      "finding": "据量子位报道，GPT-6.3 和 Claude Sonnet 5.6 均出现提前泄露/灰度迹象，同时提到'87 美元搓出复杂 3D 大作'的成本案例。",
+      "key_data": [
+        "GPT-6.3",
+        "Sonnet 5.6",
+        "87 美元 3D 生成"
+      ],
+      "judgment": "版本号高频迭代说明头部厂商进入'小步快跑'节奏，单次升级的边际差异在缩小，竞争焦点转向成本与场景。",
+      "confidence": 2,
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "importance": 3
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "title": "Gemini 4 将 Neon 缓存搬上 SSD：免费存 12 小时，命中价打 0.5 折",
+      "finding": "谷歌 Gemini 4 推出基于 SSD 的 Neon 上下文缓存方案，缓存可免费保存 12 小时，命中时价格降至原价的 5%。",
+      "key_data": [
+        "SSD 缓存",
+        "免费存 12 小时",
+        "命中价 5%"
+      ],
+      "judgment": "长上下文成本战开打，缓存命中价打到 5% 会直接改变 Agent 与长文档应用的架构设计——上下文复用比压缩更划算。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM",
+      "importance": 4
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "SPECTER3：面向科学搜索与专利检索的嵌入模型",
+      "finding": "Allen AI 在 Hugging Face 发布 SPECTER3 嵌入模型，专为科学文献搜索和专利检索场景优化。",
+      "key_data": [
+        "科学文献嵌入",
+        "专利检索",
+        "Allen AI"
+      ],
+      "judgment": "垂直领域嵌入模型持续细分，科研与专利这类高价值检索场景正在被专用模型接管，通用嵌入的性价比优势在下降。",
+      "confidence": 4,
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "importance": 2
+    },
+    {
+      "source": "Latent Space",
+      "title": "用'网络时光机'为模型做后训练：让 Agent 学会预测",
+      "finding": "Latent Space 介绍新一波 AI 搜索工具如何让实验室'回到互联网过去的时间点'抓取历史数据，用于训练 Agent 的预测能力。",
+      "key_data": [
+        "历史网页快照",
+        "后训练数据",
+        "预测型 Agent"
+      ],
+      "judgment": "训练数据的'时间维度'正成为新竞争点，能拿到干净历史快照的团队在预测类 Agent 上有结构性优势。",
+      "confidence": 3,
+      "url": "https://latent.space/p/time-travel/",
+      "importance": 3
+    },
+    {
+      "source": "Latent Space",
+      "title": "2026 年度 Top 100 论文与 NeurIPS 2026 现场报告",
+      "finding": "Swyx 团队发布 2026 年百篇重要论文盘点，并附上 NeurIPS 2026 悉尼现场笔记与 alphaXiv 精选的四篇必读论文。",
+      "key_data": [
+        "Top 100 论文",
+        "NeurIPS 2026",
+        "悉尼现场"
+      ],
+      "judgment": "年度论文清单是低成本补齐研究视野的好材料，尤其适合产品经理快速定位今年真正有影响力的技术方向。",
+      "confidence": 4,
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "OpenAI Blog",
+      "title": "Millennium 扩大 OpenAI 模型与专家接入，签多年协议",
+      "finding": "投资机构 Millennium 与 OpenAI 签署多年协议，扩大 ChatGPT 与 Codex 的使用范围，OpenAI 工程师将持续与其团队协作。",
+      "key_data": [
+        "多年协议",
+        "ChatGPT + Codex",
+        "工程师驻场协作"
+      ],
+      "judgment": "金融巨头把 Codex 纳入核心工作流，是'AI 编程进企业深水区'的又一实证，驻场协作模式值得国内厂商借鉴。",
+      "confidence": 5,
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "importance": 3
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Perplexity 用 Codex 与 Daybreak 构建并加固 AI 搜索",
+      "finding": "OpenAI 客户案例披露 Perplexity 用户通过 GPT-6 Astra 与 GPT-6 Sol 完成复杂任务，其工程师则用 Codex 和 Daybreak 开发软件。",
+      "key_data": [
+        "GPT-6 Astra",
+        "GPT-6 Sol",
+        "Codex 工程化"
+      ],
+      "judgment": "搜索公司自己用竞品模型写代码，说明模型层与应用层的分工已成常态，'自研模型'不再是应用公司的必选项。",
+      "confidence": 5,
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Concept 融资 1800 万美元，教 AI Agent 如何做'好同事'",
+      "finding": "初创公司 Concept 完成 1800 万美元融资，目标是让 AI Agent 理解公司使命、目标与自身角色边界，从而像合格员工一样协作。",
+      "key_data": [
+        "1800 万美元",
+        "Agent 组织上下文",
+        "角色边界"
+      ],
+      "judgment": "Agent 竞争从'能不能干活'转向'懂不懂组织'，企业上下文与权限建模会成为下一批创业公司的护城河。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "importance": 3
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Pokémon Go 开发商推出世界模型 Vega，快速生成真实世界 3D 地图",
+      "finding": "Niantic 分拆公司 Niantic Spatial 发布 AI 模型 Vega，可将照片与传感器数据快速转化为高精度真实世界 3D 地图，速度远超以往方案。",
+      "key_data": [
+        "Niantic 分拆",
+        "照片转 3D 地图",
+        "速度大幅提升"
+      ],
+      "judgment": "空间智能的落地路径越来越清晰：不是造机器人，而是先做世界数字化底座，这对 AR、自动驾驶与具身智能都是基础设施级利好。",
+      "confidence": 4,
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ",
+      "title": "700 万行引擎用 AI 几周重写 5 遍、性能涨 900 倍，但'游戏的灵魂仍靠手写'",
+      "finding": "一支团队用 AI Agent 在数周内将 700 万行代码的引擎重写 5 遍，性能提升 900 倍，但作者强调 Agent 只贡献了约 1% 的改进，核心设计仍靠人手写。",
+      "key_data": [
+        "700 万行代码",
+        "重写 5 遍",
+        "性能涨 900 倍"
+      ],
+      "judgment": "这是对'AI 全自动重构'最清醒的案例：Agent 擅长机械性重写与试错，架构判断与'灵魂'仍属人类，别高估也别低估。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ",
+      "importance": 4
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Simon Willison",
+      "level": "L2",
+      "quote": "Anthropic 的新政策禁止用 Claude 开发破解广泛使用加密的新方法——这类护栏看似合理，但会实质性地挡住正当的密码学安全研究，值得业界警惕。",
+      "source": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
+    {
+      "person": "Gergely Orosz",
+      "level": "L2",
+      "quote": "'软件工厂'这个词越来越火，但没人真的在建完全自主的工厂。几十年前就有人试过软件工厂，这次的区别在于 AI 承担了执行层，而判断层依然是人。",
+      "source": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
+    },
+    {
+      "person": "Jan Čurn (Apify CEO)",
+      "level": "L1",
+      "quote": "Agent 商业的第一笔交易可能是一次 API 调用：Agent 自己找到按结果计费的爬虫，问题变成'该给它多少预算'——Agentic Commerce 的核心是机器间的支付与信任。",
+      "source": "https://latent.space/p/apify/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "Agent 通信可解释性与监管合规",
+      "reason": "微软总裁级表态将推动 Agent 审计日志与通信可解释性成为合规刚需，值得提前研究。",
+      "priority": "high"
+    },
+    {
+      "topic": "上下文缓存经济学：SSD 缓存对 Agent 架构的影响",
+      "reason": "缓存命中价打到 5% 会重塑长上下文应用的成本模型，值得测算并调整架构。",
+      "priority": "high"
+    },
+    {
+      "topic": "OpenRouter 2026 年度报告数据解读",
+      "reason": "真实调用数据是判断开源 vs 闭源格局与模型性价比最可靠的一手依据。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "字节 CEO 直管大模型，安全护栏争议升温",
+  "summary_paragraph": "今天最重要的信号来自组织与治理两端：字节跳动让 CEO 梁汝波亲自兼任大模型负责人，说明模型能力已成为大厂一号位工程；Anthropic 禁止用 Claude 研究加密漏洞则引发学界反弹，叠加微软总裁'Agent 自创语言'的监管呼吁，安全护栏与学术自由的张力正在放大。产品侧，Google 用 Nano Banana 3 把生图竞争推向'精确控制'，Gemini 4 的 SSD 缓存把命中价打到 5%，成本战与可控性成为新战场。整体看，行业正从'模型更强'转向'模型更好用、更可控、更便宜'。",
+  "snapshot": {
+    "date": "2026-12-09",
+    "hf_trending": [
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 7028,
+        "downloads": 155467,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "short_name": "Qwen4-35B-A3B-GGUF",
+        "likes": 2723,
+        "downloads": 17046819,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Amazon-FMR/Ergo",
+        "short_name": "Ergo",
+        "likes": 2744,
+        "downloads": 31798,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "ergo"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 1715,
+        "downloads": 4287411,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "safetensors",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 1069,
+        "downloads": 951905,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "short_name": "Unlimited-SVG",
+        "likes": 2835,
+        "downloads": 30993,
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_vl_v2"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "thinkingmachines/Inkling-2-Mini",
+        "short_name": "Inkling-2-Mini",
+        "likes": 4145,
+        "downloads": 382728,
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "inkling2_loop"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "short_name": "cohere-transcribe-2.0",
+        "likes": 481,
+        "downloads": 3334,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "cohere_asr_v2"
+        ],
+        "pipeline_tag": "automatic-speech-recognition",
+        "label": "语音识别",
+        "card_desc": "",
+        "trend": "new"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "ChromeDevTools/chrome-devtools-mcp",
+        "desc": "Chrome DevTools for coding agents",
+        "stars": 62283,
+        "stars_today": 398,
+        "forks": 5253,
+        "language": "TypeScript",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      {
+        "name": "helm/helm",
+        "desc": "The Kubernetes Package Manager",
+        "stars": 30743,
+        "stars_today": 23,
+        "forks": 7992,
+        "language": "Go",
+        "url": "https://github.com/helm/helm"
+      },
+      {
+        "name": "RinDig/icm-architect",
+        "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent a",
+        "stars": 10080,
+        "stars_today": 1709,
+        "forks": 974,
+        "language": "Python",
+        "url": "https://github.com/RinDig/icm-architect"
+      },
+      {
+        "name": "ruvnet/ruflo",
+        "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflow",
+        "stars": 83434,
+        "stars_today": 129,
+        "forks": 9862,
+        "language": "TypeScript",
+        "url": "https://github.com/ruvnet/ruflo"
+      },
+      {
+        "name": "prettier/prettier",
+        "desc": "Prettier is an opinionated code formatter.",
+        "stars": 52697,
+        "stars_today": 19,
+        "forks": 5120,
+        "language": "JavaScript",
+        "url": "https://github.com/prettier/prettier"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 12560261129759,
+        "total_tokens_str": "12.6T",
+        "api_calls": 0,
+        "change": 5.5,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 2587500239041,
+        "total_tokens_str": "2.6T",
+        "api_calls": 0,
+        "change": 16.7,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1843148876804,
+        "total_tokens_str": "1.8T",
+        "api_calls": 0,
+        "change": 3.0,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 4,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 1565525164122,
+        "total_tokens_str": "1.6T",
+        "api_calls": 0,
+        "change": 133.1,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 5,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1410065979716,
+        "total_tokens_str": "1.4T",
+        "api_calls": 0,
+        "change": 21.4,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 6,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 1223958683509,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": 3.2,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 7,
+        "slug": "amazon/ergo-1.0",
+        "name": "Amazon Ergo",
+        "org": "amazon",
+        "total_tokens": 679264683307,
+        "total_tokens_str": "679B",
+        "api_calls": 0,
+        "change": 70.5,
+        "url": "https://openrouter.ai/amazon/ergo-1.0"
+      },
+      {
+        "rank": 8,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 604125563261,
+        "total_tokens_str": "604B",
+        "api_calls": 0,
+        "change": 1.6,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 9,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 597145034537,
+        "total_tokens_str": "597B",
+        "api_calls": 0,
+        "change": 3.9,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      },
+      {
+        "rank": 10,
+        "slug": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "Nemotron 3 Ultra (free)",
+        "org": "nvidia",
+        "total_tokens": 582513737624,
+        "total_tokens_str": "583B",
+        "api_calls": 0,
+        "change": -7.7,
+        "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+    ],
+    "hf_summary": "Qwen4多模态霸榜且衍生版本泛滥 社区热度集中于开源多模态理解"
+  }
+}
