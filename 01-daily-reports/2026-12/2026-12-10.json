@@ -1,0 +1,545 @@
+{
+  "date": "2026-12-10",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文协议，Anthropic 缺席",
+      "finding": "三家巨头联合推动 Agent 上下文互通标准，让不同平台的 AI Agent 能共享记忆与任务状态。值得注意的是，Agent 领域的重要玩家 Anthropic 没有加入。",
+      "key_data": [
+        "三家结盟",
+        "Agent 上下文互通",
+        "Anthropic 缺席"
+      ],
+      "judgment": "这是 Agent 生态标准之争的开端。谁定义上下文协议，谁就掌握 Agent 互操作的话语权。Anthropic 缺席要么是战略自信（Claude 生态自成一体），要么是被边缘化的信号，未来半年见分晓。",
+      "confidence": 4,
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&utm_medium=article"
+    },
+    {
+      "rank": 2,
+      "title": "明星 Vibe Coding 平台突然停服，150 万用户留下一堆跑不通的 AI 代码",
+      "finding": "一个主打 Vibe Coding 的明星平台突然关停，用户发现自己依赖 AI 生成的代码无法独立运行和维护，大量项目陷入瘫痪。",
+      "key_data": [
+        "150 万用户受影响",
+        "平台突然停服",
+        "代码无法独立运行"
+      ],
+      "judgment": "这是 Vibe Coding 泡沫的第一个实质性破裂信号。AI 生成代码的「可维护性」和「平台依赖性」风险被严重低估。对开发者的教训很直接：AI 写的代码，你得自己能读懂、能接手。",
+      "confidence": 4,
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&utm_medium=article"
+    },
+    {
+      "rank": 3,
+      "title": "谷歌发布 Nano Banana 3 图像模型，编辑能力逼近 Photoshop",
+      "finding": "谷歌年度更新的 SOTA 图像生成模型 Nano Banana 3 主打「可编辑性」，在图像局部修改、风格保持等编辑场景上大幅进步，越来越接近专业修图工具的能力。",
+      "key_data": [
+        "Nano Banana 3",
+        "主打可编辑性",
+        "逼近 Photoshop"
+      ],
+      "judgment": "图像生成的竞争焦点已从「生成质量」转向「编辑可控性」。这对设计工具赛道是直接威胁——当 AI 能精准局部编辑，Photoshop 的核心护城河正在被侵蚀。",
+      "confidence": 4,
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/"
+    },
+    {
+      "rank": 4,
+      "title": "OpenAI 首次披露单次查询的水电消耗数据",
+      "finding": "OpenAI 发布研究，估算回答 ChatGPT 和 Codex 每次查询所消耗的能源、水和碳排放，但公司仍未披露整体水电使用总量。重度用户的资源消耗显著高于普通用户。",
+      "key_data": [
+        "单次查询能耗披露",
+        "重度用户消耗更高",
+        "未披露总量"
+      ],
+      "judgment": "AI 能耗透明化压力正在从舆论变成监管议题。OpenAI 主动披露单次数据是聪明的公关动作，但「不披露总量」说明它还没准备好面对真正的审视。这将成为 AI 公司 ESG 报告的新标配。",
+      "confidence": 5,
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "rank": 5,
+      "title": "港大团队让机器人自己改代码，任务成功率提升近 40%",
+      "finding": "香港大学罗平团队提出让机器人自主修改自身控制代码的方法，在任务成功率上比 GPT-6 Astra 高出近 40%，展示了具身智能自我进化的新路径。",
+      "key_data": [
+        "成功率提升近 40%",
+        "机器人自改代码",
+        "超越 GPT-6 Astra"
+      ],
+      "judgment": "机器人「自我编程」是具身智能的关键跃迁——从被动执行到主动优化。如果可复现，这会改变机器人部署的成本结构：不再需要工程师逐场景调参。值得深挖其泛化能力边界。",
+      "confidence": 3,
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "量子位",
+      "title": "浙大校友三年两夺 NeurIPS 最佳论文，英伟达开源模型获最高认可",
+      "finding": "英伟达开源模型相关工作获得 NeurIPS 最佳论文，作者为浙大校友，这是其三年内第二次获此殊荣。在英伟达 11 月焦头烂额之际，学术界的最高认可来得正是时候。",
+      "key_data": [
+        "三年两夺最佳论文",
+        "英伟达开源模型",
+        "NeurIPS 最高认可"
+      ],
+      "judgment": "英伟达的护城河不只是硬件，开源研究生态同样是壁垒。",
+      "confidence": 4,
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "importance": 3
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "IBM 发布 CUGA：能「醒来」主动行动的 Agent 框架",
+      "finding": "IBM Research 推出 CUGA Agent 框架，强调 Agent 不只是被动响应，而是能主动「醒来」监听、行动并回报结果，面向持续运行的任务场景。",
+      "key_data": [
+        "主动唤醒机制",
+        "IBM Research",
+        "持续运行 Agent"
+      ],
+      "judgment": "Agent 从「请求-响应」走向「常驻监听」是架构级变化，对事件驱动型应用影响大。",
+      "confidence": 3,
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.CL",
+      "title": "IMPACT：量化有状态 Agent 中单点模型替换的连锁影响",
+      "finding": "研究提出 IMPACT 方法，测量在状态化 LLM Agent 中把某一次模型调用换成小模型后，对整个工作流产生的连锁影响，揭示 Agent 调用并非独立可替换。",
+      "key_data": [
+        "单点替换连锁效应",
+        "Agent 成本优化",
+        "工作流鲁棒性"
+      ],
+      "judgment": "为 Agent 降本提供了方法论：不能盲目混用小模型，需评估工作流耦合度。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.11747",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "医疗 LLM 可信度基准：临床安全、共情与谄媚性评测",
+      "finding": "研究构建医疗场景 LLM 基准，同时评估临床准确性、共情表达和「谄媚性」（迎合用户而非坚持正确判断），指出医疗部署需在三者间取得平衡。",
+      "key_data": [
+        "谄媚性评测",
+        "临床安全基准",
+        "共情能力"
+      ],
+      "judgment": "「谄媚性」进入医疗评测是重要信号，安全对齐正从通用走向垂直场景。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.11759",
+      "importance": 2
+    },
+    {
+      "source": "Simon Willison",
+      "title": "在 Datasette 中运行 Qwen 等本地 LLM 分析数据并构建应用",
+      "finding": "Simon Willison 发布 datasette-llama-server 插件，通过 llama-server 子进程在 Datasette 内运行本地 GGUF 模型，用一行 uvx 命令即可在本地用 Qwen 分析数据、构建自定义应用。",
+      "key_data": [
+        "本地 GGUF 模型",
+        "一行命令启动",
+        "OpenAI 兼容 API"
+      ],
+      "judgment": "本地小模型 + 数据工具的组合正在降低 AI 分析门槛，隐私敏感场景受益明显。",
+      "confidence": 4,
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "importance": 2
+    }
+  ],
+  "company_product": [
+    {
+      "source": "TechCrunch",
+      "title": "英伟达 CEO 黄仁勋年薪降至 1 美元，公司连发多项业务警告",
+      "finding": "英伟达在 8-K 文件中宣布将黄仁勋基本工资降至 1 美元，2028 财年前无奖金和股权激励。同时 10-Q 文件披露出口合规、中国销售、neocloud 客户问题等多项风险，并提及政府调查与白宫介入其复职事宜。",
+      "key_data": [
+        "年薪降至 1 美元",
+        "多项业务风险警告",
+        "政府调查披露"
+      ],
+      "judgment": "1 美元年薪是姿态，10-Q 里的风险披露才是真信号——英伟达的增长叙事正面临多重压力测试。",
+      "confidence": 5,
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "importance": 4
+    },
+    {
+      "source": "TechCrunch",
+      "title": "AI 药物发现公司 Valkai 估值达 15 亿美元，红杉、a16z 参投",
+      "finding": "由 29 岁创始人 Vignesh Rajendran 领导的 AI 药物发现公司 Valkai 完成 B 轮融资，成立不到两年估值达 15 亿美元，投资方包括 Sequoia、Index、a16z。",
+      "key_data": [
+        "估值 15 亿美元",
+        "成立不到两年",
+        "三大顶级 VC 参投"
+      ],
+      "judgment": "AI4S 融资热度不减，但药物发现的长周期验证才是真正考验，估值先行风险高。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch",
+      "title": "World Mechanics 获 3000 万美元，专攻机器人 AI 的「可解释性」",
+      "finding": "新实验室 World Mechanics 融资 3000 万美元，目标是深入神经网络内部，理解生成式 AI 如何理解物理世界，为机器人 AI 提供可解释性基础。",
+      "key_data": [
+        "融资 3000 万美元",
+        "机器人 AI 可解释性",
+        "物理世界理解"
+      ],
+      "judgment": "具身智能的「黑箱」问题是落地瓶颈，专攻可解释性的 neolab 切中了真实痛点。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "秘塔把 AI 视频价格打到 1 分钱每秒，15 秒 2K 大片仅需 2 毛",
+      "finding": "秘塔基于 MiniMax H3 模型推出极低价 AI 视频生成服务，15 秒 2K 视频仅需约 0.2 元，折合每秒约 1 分钱，大幅拉低视频生成成本门槛。",
+      "key_data": [
+        "1 分钱/秒",
+        "15 秒 2K 仅 2 毛",
+        "基于 MiniMax H3"
+      ],
+      "judgment": "视频生成进入价格战阶段，成本不再是壁垒，差异化和工作流整合才是。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "importance": 3
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "马自达与 OpenAI 合作，用 Astra Agent 重塑汽车设计流程",
+      "finding": "马自达与 OpenAI 合作，使用 Astra Agent 通过仿真测试碰撞部件、优化空气动力学，将 AI Agent 引入汽车设计研发环节。",
+      "key_data": [
+        "马自达合作",
+        "Astra Agent",
+        "碰撞与气动仿真"
+      ],
+      "judgment": "Agent 进入工业设计仿真，是「AI 改造传统研发流程」的典型样本，值得关注 ROI。",
+      "confidence": 5,
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Satya Nadella",
+      "level": "L3",
+      "quote": "光往数据中心塞天才，建不起前沿经济体。构建智能的前沿，以及用智能去构建的前沿，是两件不同的事——后者才是价值扩散的关键。",
+      "source": "https://www.qbitai.com/2026/12/516185.html"
+    },
+    {
+      "person": "Simon Willison",
+      "level": "L2",
+      "quote": "llama-server 是个宝藏：它能用 OpenAI 兼容 API 服务任何 Hugging Face 上的 GGUF 模型。本地 LLM 与数据工具的结合，让隐私敏感场景的 AI 分析变得触手可及。",
+      "source": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "Agent 上下文互操作协议标准之争",
+      "reason": "英伟达/微软/OpenAI 结盟而 Anthropic 缺席，标准归属将决定 Agent 生态格局。",
+      "priority": "high"
+    },
+    {
+      "topic": "Vibe Coding 平台的可持续性与代码可维护性风险",
+      "reason": "150 万用户平台停服事件暴露 AI 生成代码的平台依赖与接手难题，需系统性评估。",
+      "priority": "high"
+    },
+    {
+      "topic": "机器人自我编程与具身智能自我进化路径",
+      "reason": "港大团队成功率提升 40%，若可泛化将重构机器人部署成本结构。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "Agent 标准结盟、Vibe Coding 泡沫破裂、图像编辑逼近专业工具",
+  "summary_paragraph": "今天的核心信号是「生态与风险同时显形」。英伟达、微软、OpenAI 结盟推动 Agent 上下文互通而 Anthropic 缺席，Agent 标准之争正式开场；与此同时，一个明星 Vibe Coding 平台停服让 150 万用户面对跑不通的 AI 代码，给「AI 写代码」的乐观叙事泼了冷水。产品侧，谷歌 Nano Banana 3 把图像生成竞争推向编辑可控性，秘塔则把视频生成打到 1 分钱每秒。英伟达一边降薪一边在财报里连发风险警告，AI 能耗透明化压力也在上升。热闹之下，可维护性、标准归属与真实 ROI 正在成为新的分水岭。",
+  "snapshot": {
+    "date": "2026-12-10",
+    "hf_trending": [
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 7551,
+        "downloads": 185717,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "short_name": "Qwen4-35B-A3B-GGUF",
+        "likes": 3031,
+        "downloads": 19657794,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 2093,
+        "downloads": 5282855,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "safetensors",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 1313,
+        "downloads": 1597387,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "short_name": "Unlimited-SVG",
+        "likes": 2994,
+        "downloads": 33180,
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_vl_v2"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Amazon-FMR/Ergo",
+        "short_name": "Ergo",
+        "likes": 2892,
+        "downloads": 35188,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "ergo"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "openbmb/MiniCPM5-15B-A2.5B",
+        "short_name": "MiniCPM5-15B-A2.5B",
+        "likes": 1180,
+        "downloads": 28078,
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "minicpm5_moe"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "short_name": "cohere-transcribe-2.0",
+        "likes": 686,
+        "downloads": 10709,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "cohere_asr_v2"
+        ],
+        "pipeline_tag": "automatic-speech-recognition",
+        "label": "语音识别",
+        "card_desc": "",
+        "trend": "same"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "magnitudedev/magnitude",
+        "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyd",
+        "stars": 14915,
+        "stars_today": 1598,
+        "forks": 1253,
+        "language": "Rust",
+        "url": "https://github.com/magnitudedev/magnitude"
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "desc": "Autonomous Hacking Agent for Red Team",
+        "stars": 9999,
+        "stars_today": 601,
+        "forks": 1891,
+        "language": "Python",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      {
+        "name": "unslothai/unsloth",
+        "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniM",
+        "stars": 82898,
+        "stars_today": 344,
+        "forks": 7971,
+        "language": "Python",
+        "url": "https://github.com/unslothai/unsloth"
+      },
+      {
+        "name": "hindsightai/hindsight",
+        "desc": "Hindsight: Agent Memory That Learns",
+        "stars": 68412,
+        "stars_today": 1573,
+        "forks": 8224,
+        "language": "Python",
+        "url": "https://github.com/hindsightai/hindsight"
+      },
+      {
+        "name": "ruvnet/ruflo",
+        "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflow",
+        "stars": 83824,
+        "stars_today": 465,
+        "forks": 9887,
+        "language": "TypeScript",
+        "url": "https://github.com/ruvnet/ruflo"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 14009453760615,
+        "total_tokens_str": "14.0T",
+        "api_calls": 0,
+        "change": 11.5,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 2729005495369,
+        "total_tokens_str": "2.7T",
+        "api_calls": 0,
+        "change": 5.5,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1975293188972,
+        "total_tokens_str": "2.0T",
+        "api_calls": 0,
+        "change": 7.2,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 4,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 1601593262166,
+        "total_tokens_str": "1.6T",
+        "api_calls": 0,
+        "change": 2.3,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 5,
+        "slug": "meta/muse-ember-1.1:free",
+        "name": "Muse Ember 1.1 (free)",
+        "org": "meta",
+        "total_tokens": 1551675554198,
+        "total_tokens_str": "1.6T",
+        "api_calls": 0,
+        "change": 1102.2,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
+      },
+      {
+        "rank": 6,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1294371291289,
+        "total_tokens_str": "1.3T",
+        "api_calls": 0,
+        "change": -8.2,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 7,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 1113148157039,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": -9.1,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 8,
+        "slug": "amazon/ergo-1.0",
+        "name": "Amazon Ergo",
+        "org": "amazon",
+        "total_tokens": 678686564629,
+        "total_tokens_str": "679B",
+        "api_calls": 0,
+        "change": -0.1,
+        "url": "https://openrouter.ai/amazon/ergo-1.0"
+      },
+      {
+        "rank": 9,
+        "slug": "google/gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "org": "google",
+        "total_tokens": 643577662474,
+        "total_tokens_str": "644B",
+        "api_calls": 0,
+        "change": 23.8,
+        "url": "https://openrouter.ai/google/gemini-4-neon"
+      },
+      {
+        "rank": 10,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 626445039502,
+        "total_tokens_str": "626B",
+        "api_calls": 0,
+        "change": 3.7,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      }
+    ],
+    "hf_summary": "Qwen4多模态生态霸榜且衍生量化版本泛滥 小模型与语音识别开始冒头"
+  }
+}
