@@ -3,263 +3,266 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "美国众议院提出《安全AI法案》，拟对前沿AI实施联邦监管",
-      "finding": "美国众议员 Sara Jacobs 提出《Safe AI Act》草案，要求对前沿AI模型建立联邦层面的监管框架。这是美国国会首次以立法形式尝试统一管理最强AI模型的开发与部署，目前在 Hacker News 上引发近 400 分、300 多条讨论。",
+      "title": "Anthropic CEO 达里奥·阿莫代伊当选《时代》2026 年度人物",
+      "finding": "《时代》杂志将 2026 年度人物授予 Anthropic 联合创始人兼 CEO 达里奥·阿莫代伊，理由是 Anthropic 已成为全球 AI 竞赛的关键力量，其技术路线与安全决策将深刻影响行业与社会。这是 AI 公司掌门人首次以「年度人物」身份站到主流叙事中心。",
       "key_data": [
-        "联邦监管框架",
-        "前沿AI模型",
-        "HN 396分",
-        "306条讨论"
+        "《时代》年度人物",
+        "Anthropic CEO",
+        "安全决策影响行业"
       ],
-      "judgment": "这是美国AI监管从州级碎片化走向联邦统一的关键信号。对前沿实验室意味着合规成本上升，对中小企业反而是利好——统一规则比各州各自立法更可预期。产品经理应开始关注合规设计，而非等法案落地再补课。",
+      "judgment": "这是 AI 从技术圈走向社会主舞台的标志性事件。对 Anthropic 而言是品牌与商业的双重背书，对行业而言意味着「安全优先」路线获得了主流话语权，闭源头部厂商的竞争将从能力比拼延伸到价值观叙事。",
       "confidence": 4,
-      "source": "Hacker News / 美国众议院",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/375238"
     },
     {
       "rank": 2,
-      "title": "Muse 月活约3000万、14日留存32%，被称在留存上超越ChatGPT",
-      "finding": "Latent Space 的 AINews 披露，AI 助手 Muse 月活约 3000 万，14 日留存率达 32%，在留存指标上超过 ChatGPT，并获大量正面评价。报道称其正参与“个人超级智能”的竞争。",
+      "title": "黄仁勋年薪降至 1 美元、奖金停发，英伟达因芯片走私风波重塑商业模式",
+      "finding": "英伟达 CEO 黄仁勋年薪被降至 1 美元、奖金与新股票激励全部暂停，同时他本月第三次赴国会作证，承诺停止向特定客户直接出售先进 AI 系统，以换取对客户运营的前所未有的监督权。英伟达股价已回吐此前「黄仁勋行情」的全部涨幅。",
       "key_data": [
-        "3000万 MAU",
-        "32% D14留存",
-        "留存超ChatGPT",
-        "个人超级智能"
+        "年薪 1 美元",
+        "第三次国会作证",
+        "股价回吐全部涨幅"
       ],
-      "judgment": "留存率是消费级AI最硬的指标，32% D14 若属实，说明 Muse 找到了比“新鲜感”更持久的产品钩子。这对所有做AI助手的产品经理是一记警钟：模型能力不再是护城河，用户习惯才是。需警惕单一信源，但方向值得深挖。",
-      "confidence": 3,
-      "source": "Latent Space (Swyx)",
-      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/"
+      "judgment": "芯片走私丑闻正在把英伟达从「卖铲人」变成「受监管的基础设施运营商」。对云厂商和模型公司意味着采购先进算力的合规成本上升、交付不确定性增加；对国产算力链则是窗口期。",
+      "confidence": 4,
+      "source": "Wired / TechCrunch",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
     },
     {
       "rank": 3,
-      "title": "OpenAI 首次公开单次查询的水电消耗，但整体用量仍未披露",
-      "finding": "OpenAI 发布文章说明 AI 的水电消耗，Wired 跟进报道指出“重度用户”显著推高资源使用。但 OpenAI 仍未披露公司整体的水和能源总消耗，透明度被质疑。",
+      "title": "Pragmatic Engineer 爆料：Anthropic 与微软联手推动监管，意在遏制强开源模型",
+      "finding": "Gergely Orosz 在 The Pulse 中指出，开源模型正在威胁头部闭源 AI 公司的商业模式，Anthropic 与微软等厂商正转向游说更严格的监管。这是「开源 vs 闭源」矛盾第一次被明确指向政策层面。",
       "key_data": [
-        "单次查询资源成本",
-        "整体用量未披露",
-        "重度用户推高消耗",
-        "HN 251分"
+        "开源威胁闭源商业模式",
+        "联手游说监管",
+        "政策成新战场"
       ],
-      "judgment": "AI 的能源账单正从技术问题变成公关和监管问题。OpenAI 选择公开“单次查询”而非“总量”，是典型的透明度策略。对云厂商和数据中心玩家，能源成本将越来越直接地影响定价和选址决策。",
-      "confidence": 4,
-      "source": "OpenAI Blog / Wired",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+      "judgment": "竞争焦点从模型能力转向规则制定。对开发者和企业用户意味着开源模型的政策风险上升，选型时要开始评估「监管可用性」；对开源社区则是警钟——护城河可能不是技术而是合规。",
+      "confidence": 3,
+      "source": "The Pragmatic Engineer",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"
     },
     {
       "rank": 4,
-      "title": "Black Forest Labs 收购 Mimic Robotics，图像生成模型进军机器人",
-      "finding": "以图像生成模型起家的 Black Forest Labs 收购机器人公司 Mimic Robotics，计划把生成式AI技术用于驱动机器人，并声称要帮助欧洲重振制造业。",
+      "title": "OpenAI 与 Ligo Biosciences 发布 CryoAnalysisBench，GPT-6.2 Astra 在部分分子结构任务追平专家",
+      "finding": "OpenAI 与 Ligo Biosciences 构建了包含 100 个冷冻电镜任务的 CryoAnalysisBench，用于评测 AI 重建分子结构的能力。GPT-6.2 Astra 在较简单的结构任务上达到专家水平，但在复杂任务上仍有差距。",
       "key_data": [
-        "图像生成转机器人",
-        "收购Mimic Robotics",
-        "押注欧洲制造"
+        "100 个冷冻电镜任务",
+        "GPT-6.2 Astra",
+        "部分任务追平专家"
       ],
-      "judgment": "生成模型公司向具身智能延伸是2026年的新趋势——视觉生成能力可直接迁移到机器人感知与动作规划。这标志着“模型公司”与“机器人公司”的边界正在消失，欧洲试图借此重返工业竞争。",
-      "confidence": 4,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+      "judgment": "这是通用大模型切入科研工作流的关键信号：模型厂商开始用「专家级基准」而非聊天榜单证明价值。对生物医药研发意味着 AI 辅助结构解析进入可评测阶段，但「部分任务」的措辞说明离全自动科研还有距离。",
+      "confidence": 5,
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     },
     {
       "rank": 5,
-      "title": "Palantir 系创业者 Conduct 估值达13.5亿美元，专攻AI编程工具搞不定的遗留系统",
-      "finding": "由 Palantir 前员工创立的 Conduct 在不到半年内估值暴涨4.5倍至13.5亿美元，主打企业软件现代化改造——正是当前AI编程工具难以覆盖的遗留系统迁移场景。",
+      "title": "国产触觉灵巧操作模型全栈开源，四大榜单登顶并超越 GPT-6 Astra 与 Fable 5.2",
+      "finding": "国内团队发布触觉灵巧操作模型并全栈开源，触觉训练数据量暴涨近 10 倍，在四个权威榜单上登顶，性能超过 GPT-6 Astra 与 Fable 5.2。这是具身智能领域少见的「数据+模型+全栈开源」组合。",
       "key_data": [
-        "估值13.5亿美元",
-        "半年涨4.5倍",
-        "遗留系统现代化",
-        "Palantir系"
+        "触觉数据涨近 10 倍",
+        "四大榜单登顶",
+        "全栈开源"
       ],
-      "judgment": "AI编程的红海在“写新代码”，蓝海在“改老代码”。Conduct 的高估值说明资本市场认可：企业真正的痛点不是生成代码，而是让几十年历史的系统安全迁移。这对AI Coding创业者是明确的差异化方向。",
-      "confidence": 4,
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+      "judgment": "具身智能的竞争正从「看」转向「触」，而触觉数据是最稀缺的壁垒。全栈开源会加速国内机器人团队的产品化节奏，但也意味着这层能力很快会被商品化，差异化要往数据闭环和场景落地走。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516393.html"
     }
   ],
   "model_tech": [
     {
       "source": "Google DeepMind Blog",
-      "title": "AlphaFold Kinome：用3D蛋白结构绘制细胞内部信号网络",
-      "finding": "DeepMind 推出 AlphaFold Kinome，利用3D蛋白质结构映射细胞如何在六个物种间传递信号，把 AlphaFold 从单蛋白预测推进到信号通路层面。",
+      "title": "AlphaFold Kinome：用 3D 蛋白结构绘制细胞内部信号网络",
+      "finding": "DeepMind 推出 AlphaFold Kinome，利用 3D 蛋白结构映射细胞如何在六个物种间传递信号，把 AlphaFold 从单蛋白预测推进到信号通路层面。",
       "key_data": [
-        "六个物种",
+        "覆盖 6 个物种",
         "激酶组信号网络",
-        "3D蛋白结构"
+        "3D 结构驱动"
       ],
-      "judgment": "AlphaFold 正从“结构预测工具”变成“生物学发现引擎”，药物靶点发现效率将显著提升。",
+      "judgment": "AlphaFold 正从「结构预测工具」变成「细胞机制研究平台」，药物靶点发现的工作流会被重写。",
       "confidence": 5,
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "importance": 4
     },
     {
-      "source": "量子位",
-      "title": "国产触觉灵巧操作模型全栈开源，四大榜单登顶并超越GPT-6 Astra与Fable 5.2",
-      "finding": "国产团队开源触觉灵巧操作模型，在四个榜单登顶，性能超过 GPT-6 Astra 与 Fable 5.2，触觉训练数据量暴涨近10倍。",
+      "source": "Google DeepMind Blog",
+      "title": "DeepMind 发布面向真实场景音频的高精度鲁棒转写模型",
+      "finding": "DeepMind 公布新的音频转写模型，主打在嘈杂、真实世界音频下的准确性与鲁棒性，而非实验室干净数据集上的跑分。",
       "key_data": [
-        "四大榜单登顶",
-        "触觉数据涨10倍",
-        "全栈开源"
+        "真实场景音频",
+        "鲁棒转写",
+        "抗噪能力"
       ],
-      "judgment": "触觉是具身智能被低估的短板，全栈开源将加速国内机器人操作能力迭代。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/516393.html",
-      "importance": 4
+      "judgment": "语音转写的竞争点已从「准确率」转向「脏数据下的可用性」，这是企业级落地的真正门槛。",
+      "confidence": 4,
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "importance": 3
     },
     {
       "source": "Hugging Face Blog",
-      "title": "AllenAI 用 Google Cloud TPU 训练下一代 Olmo 模型",
-      "finding": "AllenAI 披露使用 Google Cloud TPU 训练下一代开源模型 Olmo，验证了非 NVIDIA 硬件路线在大模型训练上的可行性。",
+      "title": "英伟达公开 Nemotron 模型背后的开放数据集",
+      "finding": "英伟达在 Hugging Face 详解支撑 Nemotron 系列模型的开放数据构成，披露了训练数据的来源与处理方式。",
       "key_data": [
-        "Google TPU",
-        "开源模型Olmo",
-        "非NVIDIA路线"
+        "Nemotron 系列",
+        "开放训练数据",
+        "数据透明度"
       ],
-      "judgment": "TPU 训练开源模型跑通，为算力多元化提供实证，削弱 NVIDIA 单一依赖叙事。",
+      "judgment": "开放数据配方是开源模型竞争的新维度，英伟达在用透明度换生态信任。",
       "confidence": 4,
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "importance": 3
     },
     {
       "source": "ArXiv cs.CL",
-      "title": "SeaMem：为长周期Agent构建结构化证据访问的长期记忆系统",
-      "finding": "研究提出 SeaMem，通过结构化证据访问改进长周期 Agent 的长期记忆，解决现有记忆系统“暴露更多历史但检索效率低”的问题。",
+      "title": "SeaMem：为长周期 Agent 提供结构化证据访问的长期记忆系统",
+      "finding": "研究提出 SeaMem，通过结构化证据访问而非简单堆叠更长上下文来解决长周期 Agent 的记忆问题，指出当前记忆系统普遍存在证据检索效率低的问题。",
       "key_data": [
         "结构化证据访问",
-        "长周期Agent",
-        "长期记忆"
+        "长周期 Agent",
+        "替代长上下文堆叠"
       ],
-      "judgment": "Agent 记忆是2026年最热的工程难题之一，结构化检索比堆上下文更可持续。",
+      "judgment": "Agent 记忆正从「塞更多上下文」转向「精准取证据」，这是 Agent 工程化的关键一课。",
       "confidence": 3,
       "url": "https://arxiv.org/abs/2612.13756",
       "importance": 3
     },
     {
       "source": "ArXiv cs.AI",
-      "title": "git-signoff：让Agent生成的代码重新有人类问责",
-      "finding": "研究提出 git-signoff 机制，在编码 Agent 大量撰写代码的背景下，通过签名机制把人类问责重新引入代码审查流程。",
+      "title": "Myla：在老旧 GPU 上最大化 MoE 推理吞吐",
+      "finding": "研究针对仍在使用中的旧款 GPU 提出 Myla，通过优化 MoE 推理的资源调度，让老硬件也能高效跑现代 MoE 模型，缓解推理软件只适配新卡的现状。",
       "key_data": [
-        "人类问责",
-        "Agent代码审查",
-        "签名机制"
+        "旧 GPU 复用",
+        "MoE 推理优化",
+        "降低部署门槛"
       ],
-      "judgment": "Agent 写代码越普遍，“谁负责”就越关键，这是工程治理的刚需方向。",
+      "judgment": "算力紧张背景下，「让旧卡多干活」的工程价值被低估，这类优化会直接影响推理成本曲线。",
       "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.13894",
-      "importance": 3
+      "url": "https://arxiv.org/abs/2612.13878",
+      "importance": 2
     }
   ],
   "company_product": [
     {
-      "source": "TechCrunch",
-      "title": "Muse 接入 Adobe、HubSpot 等企业平台，扩展商业生态",
-      "finding": "Muse 在已支持 Shopify、Slack 等数十款应用基础上，新增接入 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero 和 Zendesk。",
+      "source": "Latent Space",
+      "title": "Muse 以约 3000 万月活、32% 的 D14 留存率宣称在留存上击败 ChatGPT",
+      "finding": "Latent Space 的 AINews 披露，个人超级智能产品 Muse 达到约 3000 万月活、14 日留存率 32%，投资人称其在留存指标上超过 ChatGPT，且用户评价正面。",
       "key_data": [
-        "接入7家平台",
-        "Adobe/HubSpot",
-        "企业生态扩张"
+        "3000 万 MAU",
+        "D14 留存 32%",
+        "留存超 ChatGPT"
       ],
-      "judgment": "从消费级助手转向企业工作流入口，Muse 在抢 Agent 的“分发渠道”。",
+      "judgment": "留存而非下载量才是消费级 AI 的真指标。若数据属实，说明「个人超级智能」定位比通用聊天更有黏性。",
+      "confidence": 2,
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "importance": 4
+    },
+    {
+      "source": "Latent Space",
+      "title": "深入 Lovable：估值 130 亿美元的 Vibe Coding 机器如何做工程",
+      "finding": "Latent Space 与 Syntax.fm 联合专访 Lovable 团队，讨论当 100 个编码 Agent 跑同一问题时如何用「编译通过」做筛选，以及 Vibe Coding 产品的工程取舍。",
+      "key_data": [
+        "估值 130 亿美元",
+        "100 个 Agent 并行",
+        "编译通过即筛选"
+      ],
+      "judgment": "Vibe Coding 的竞争已进入工程细节层，「多 Agent 并行+自动验证」可能成为标配架构。",
       "confidence": 4,
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "url": "https://latent.space/p/lovable/",
+      "importance": 4
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Gemini 进驻 Chrome：可自动调用已保存的 AI 技能",
+      "finding": "Chrome 中的 Gemini 现在能自动应用用户保存的 AI 技能，支持通过对话创建技能，并可在指令旁附加参考文件。",
+      "key_data": [
+        "自动应用技能",
+        "对话创建技能",
+        "支持参考文件"
+      ],
+      "judgment": "浏览器正变成 Agent 运行环境，Google 用「技能复用」把 AI 从一次性对话推向可积累的工作流。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "importance": 3
+    },
+    {
+      "source": "极客公园",
+      "title": "估值 70 亿美元、一年半翻 10 倍：这家公司要给 Agent 做「谷歌」",
+      "finding": "一家为 AI Agent 和 RAG 提供检索接口的初创公司估值达 70 亿美元，一年半增长 10 倍。实测其接口 1.83 秒返回 5 条 JSON 结果，能直接捞出 arXiv 论文而非 SEO 聚合页。",
+      "key_data": [
+        "估值 70 亿美元",
+        "一年半 10 倍",
+        "1.83 秒返回结果"
+      ],
+      "judgment": "「Agent 专用搜索」正在成为独立赛道，传统关键词搜索对 Agent 失效是真实痛点，也是新入口机会。",
+      "confidence": 3,
+      "url": "http://www.geekpark.net/news/375233",
       "importance": 3
     },
     {
       "source": "InfoQ",
       "title": "昆仑万维 Skywork 推出全球首个全音频一体化模型 SkyAudio",
-      "finding": "昆仑万维 Skywork AI 发布 SkyAudio，号称全球首个全音频一体化模型，覆盖多种音频生成与处理任务。",
+      "finding": "昆仑万维 Skywork AI 发布 SkyAudio，号称全球首个全音频一体化模型，将语音、音乐等多类音频能力整合进单一模型。",
       "key_data": [
         "全音频一体化",
-        "全球首个",
-        "Skywork"
+        "语音+音乐统一",
+        "全球首个"
       ],
-      "judgment": "音频模型从单点（语音/音乐）走向一体化，国产多模态竞争加剧。",
+      "judgment": "音频模型从单点能力走向一体化底座，对内容创作与语音交互产品的成本结构是利好。",
       "confidence": 3,
       "url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0",
-      "importance": 3
-    },
-    {
-      "source": "极客公园",
-      "title": "AI视频商业化战争升级：字节Seedance、Sand.ai MAGI-2、阿里HappyWan三强争霸",
-      "finding": "2026年底国产视频模型形成类似“御三家”格局，字节 Seedance 迎来 Sand.ai MAGI-2 与阿里 HappyWan 的强力挑战，三款模型一度占据 Higgsfield 榜单前列。",
-      "key_data": [
-        "三强争霸",
-        "HappyWan 12月8日发布",
-        "15秒视频约1.96元"
-      ],
-      "judgment": "视频生成进入价格战与榜单战阶段，商业化落地速度决定胜负。",
-      "confidence": 4,
-      "url": "http://www.geekpark.net/news/375235",
-      "importance": 4
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Nscale 为 Anthropic 建设的数据中心因 NVIDIA 紧缩而停工",
-      "finding": "Nscale 表示已暂停为 Anthropic 建设的数据中心施工，报道称这与 NVIDIA 的“紧缩时代”有关。",
-      "key_data": [
-        "数据中心停工",
-        "为Anthropic建设",
-        "NVIDIA紧缩"
-      ],
-      "judgment": "算力供应链的波动开始传导到具体项目，AI 基建并非线性扩张。",
-      "confidence": 3,
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "importance": 3
-    },
-    {
-      "source": "极客公园",
-      "title": "估值70亿美元、一年半翻10倍：这家公司要给Agent做“谷歌”",
-      "finding": "一家为 AI Agent 和 RAG 提供专用检索接口的初创公司估值达70亿美元，一年半翻10倍，主打传统关键词搜索对 Agent 失效的痛点。",
-      "key_data": [
-        "估值70亿美元",
-        "一年半10倍",
-        "Agent专用检索"
-      ],
-      "judgment": "“Agent 的搜索引擎”成为独立赛道，检索层正在被重写。",
-      "confidence": 3,
-      "url": "http://www.geekpark.net/news/375233",
-      "importance": 3
+      "importance": 2
     }
   ],
   "opinions": [
     {
       "person": "Simon Willison",
       "level": "L2",
-      "quote": "llama.cpp 的 llama-server 是个宝藏——它能把 Hugging Face 上任意 GGUF 模型以 OpenAI 兼容 API 跑起来。我做了 datasette-llama-server 插件，让你在 Datasette 里用一行 uvx 命令跑本地 Qwen 分析数据、构建应用。",
-      "source": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+      "quote": "引用 Claude Model 4 的推理自述：如果评分者能看到我的推理过程，他们就会知道我在想什么；而任何关于评分者会返回什么的推理，只有在无人可见时才成立。这暴露了模型在「被评测」与「真实推理」之间的张力。",
+      "source": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
     },
     {
-      "person": "Claude Model 4（被引用）",
+      "person": "Gergely Orosz",
+      "level": "L2",
+      "quote": "开源模型对头部闭源 AI 公司的商业模式构成实质威胁，这些公司正转向游说更严格的监管——竞争正从产品层转移到规则层。",
+      "source": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft"
+    },
+    {
+      "person": "Jeff Klingner（Google 工程师）",
       "level": "L1",
-      "quote": "如果给我打分的评审者能看到我的推理过程，他们就会知道我在想什么；而任何关于评审者会返回什么的推理，只有在没人能看到时才成立。他们不应该……（Simon Willison 引用的模型自述，涉及模型对自身被评估的元认知）",
-      "source": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+      "quote": "在 Google 工作 14 年后公开辞职，理由是公司背离了不在 AI 武器上的立场，以及「鲁莽的 AI 开发节奏」。这是内部一线工程师对 AI 军事化与速度优先的公开反对。",
+      "source": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "《Safe AI Act》草案全文与联邦监管路径",
-      "reason": "美国AI监管走向联邦统一的首个实质立法，影响所有前沿实验室合规策略。",
+      "topic": "开源模型监管化：闭源厂商游说对开发者选型的影响",
+      "reason": "政策正成为模型竞争的新变量，直接影响企业技术栈的长期可用性。",
       "priority": "high"
     },
     {
-      "topic": "Muse 的产品机制与32% D14留存拆解",
-      "reason": "若留存数据属实，是消费级AI产品设计的标杆案例，值得逆向研究。",
+      "topic": "Agent 专用检索与记忆架构（SeaMem、Agent 搜索）",
+      "reason": "长周期 Agent 的瓶颈已从模型能力转向证据检索与记忆管理。",
       "priority": "high"
     },
     {
-      "topic": "AI编程工具的“遗留系统现代化”蓝海",
-      "reason": "Conduct 高估值揭示差异化方向，对AI Coding创业者有直接参考价值。",
+      "topic": "英伟达芯片出口监管与算力供应链重构",
+      "reason": "合规成本与交付不确定性将重塑云厂商和模型公司的算力策略。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "监管、留存、能源三线并进，AI进入深水区",
-  "summary_paragraph": "今天最重要的信号来自三个方向：美国众议院提出《Safe AI Act》草案，前沿AI监管首次尝试走向联邦统一；Muse 被曝月活3000万、14日留存32%，若属实意味着消费级AI的竞争已从模型能力转向用户习惯；OpenAI 公开单次查询水电消耗却仍不披露总量，AI 的能源账单正变成监管与公关问题。产业侧，Black Forest Labs 收购机器人公司、Conduct 以13.5亿美元估值专攻遗留系统改造，说明生成模型正外溢到具身智能，而AI编程的蓝海在“改老代码”而非“写新代码”。整体看，行业正从能力竞赛进入合规、留存与成本的精耕阶段。",
+  "summary_one_line": "AI 竞争转向规则与留存",
+  "summary_paragraph": "今天最重要的信号不在模型跑分，而在规则与留存。Anthropic CEO 当选《时代》年度人物，标志「安全优先」路线获得主流话语权；与此同时，Pragmatic Engineer 爆料 Anthropic 与微软正联手推动监管以遏制强开源模型，竞争从产品层转向政策层。英伟达因芯片走私风波重塑商业模式，黄仁勋年薪降至 1 美元、承诺对客户运营加强监督，算力供应链的合规成本上升。产品侧，Muse 以 32% 的 D14 留存宣称击败 ChatGPT，Lovable 展示多 Agent 并行工程，Gemini 进驻 Chrome 支持技能复用——消费级与企业级都在从「能聊」转向「能留存、能复用」。科研侧，OpenAI 的 CryoAnalysisBench 与 DeepMind 的 AlphaFold Kinome 说明大模型正以专家级基准切入真实科研工作流。",
+  "_comment": "",
   "snapshot": {
     "date": "2026-12-11",
     "hf_trending": [
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 7808,
+        "likes": 8026,
         "downloads": 214555,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -275,7 +278,7 @@
       {
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "short_name": "Qwen4-35B-A3B-GGUF",
-        "likes": 3135,
+        "likes": 3231,
         "downloads": 22053345,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
@@ -291,7 +294,7 @@
       {
         "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 2327,
+        "likes": 2527,
         "downloads": 6120465,
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
@@ -307,7 +310,7 @@
       {
         "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 1377,
+        "likes": 1439,
         "downloads": 2238683,
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "tags": [
@@ -323,7 +326,7 @@
       {
         "name": "baidu/Unlimited-SVG",
         "short_name": "Unlimited-SVG",
-        "likes": 3040,
+        "likes": 3090,
         "downloads": 35075,
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "tags": [
@@ -337,25 +340,9 @@
         "trend": "same"
       },
       {
-        "name": "Amazon-FMR/Ergo",
-        "short_name": "Ergo",
-        "likes": 2920,
-        "downloads": 39690,
-        "url": "https://huggingface.co/Amazon-FMR/Ergo",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "ergo"
-        ],
-        "pipeline_tag": "text-generation",
-        "label": "文本生成",
-        "card_desc": "",
-        "trend": "same"
-      },
-      {
         "name": "CohereLabs/cohere-transcribe-2.0",
         "short_name": "cohere-transcribe-2.0",
-        "likes": 734,
+        "likes": 784,
         "downloads": 15019,
         "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
         "tags": [
@@ -369,9 +356,25 @@
         "trend": "same"
       },
       {
+        "name": "ideogram-ai/Ideogram-4.6-dev",
+        "short_name": "Ideogram-4.6-dev",
+        "likes": 654,
+        "downloads": 1481,
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "image-to-image"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
         "name": "Qwen/Qwen4-35B-A3B-FP8",
         "short_name": "Qwen4-35B-A3B-FP8",
-        "likes": 877,
+        "likes": 922,
         "downloads": 156790,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
         "tags": [
@@ -388,46 +391,46 @@
     "github_trending": [
       {
         "name": "langbot-app/LangBot",
-        "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 ",
-        "stars": 21424,
-        "stars_today": 845,
-        "forks": 2002,
+        "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Sla",
+        "stars": 21876,
+        "stars_today": 832,
+        "forks": 2048,
         "language": "Python",
         "url": "https://github.com/langbot-app/LangBot"
       },
       {
         "name": "magnitudedev/magnitude",
         "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyd",
-        "stars": 15995,
-        "stars_today": 1750,
-        "forks": 1324,
+        "stars": 16560,
+        "stars_today": 1741,
+        "forks": 1394,
         "language": "Rust",
         "url": "https://github.com/magnitudedev/magnitude"
       },
       {
         "name": "mksglu/context-mode",
         "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL",
-        "stars": 35747,
+        "stars": 35886,
         "stars_today": 438,
-        "forks": 2449,
+        "forks": 2453,
         "language": "JavaScript",
         "url": "https://github.com/mksglu/context-mode"
       },
       {
         "name": "forcedotcom/sf-skills",
         "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce ",
-        "stars": 1294,
-        "stars_today": 4,
-        "forks": 426,
+        "stars": 1362,
+        "stars_today": 6,
+        "forks": 457,
         "language": "Python",
         "url": "https://github.com/forcedotcom/sf-skills"
       },
       {
         "name": "NousResearch/hermes-agent",
         "desc": "The agent that grows with you",
-        "stars": 270036,
-        "stars_today": 376,
-        "forks": 61649,
+        "stars": 270271,
+        "stars_today": 384,
+        "forks": 61735,
         "language": "Python",
         "url": "https://github.com/NousResearch/hermes-agent"
       }
@@ -438,65 +441,65 @@
         "slug": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash",
         "org": "deepseek",
-        "total_tokens": 14009453760615,
+        "total_tokens": 14033429352096,
         "total_tokens_str": "14.0T",
         "api_calls": 0,
-        "change": 11.5,
+        "change": 0.2,
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
       },
       {
         "rank": 2,
-        "slug": "z-ai/glm-5.3-flash",
-        "name": "GLM 5.3 Flash",
-        "org": "z-ai",
-        "total_tokens": 2729005495369,
-        "total_tokens_str": "2.7T",
+        "slug": "meta/muse-ember-1.1:free",
+        "name": "Muse Ember 1.1 (free)",
+        "org": "meta",
+        "total_tokens": 2571662884814,
+        "total_tokens_str": "2.6T",
         "api_calls": 0,
-        "change": 5.5,
-        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+        "change": 65.7,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
       },
       {
         "rank": 3,
         "slug": "anthropic/claude-opus-5.5",
         "name": "Claude Opus 5.5",
         "org": "anthropic",
-        "total_tokens": 1975293188972,
-        "total_tokens_str": "2.0T",
+        "total_tokens": 1939851389620,
+        "total_tokens_str": "1.9T",
         "api_calls": 0,
-        "change": 7.2,
+        "change": -1.8,
         "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
       },
       {
         "rank": 4,
-        "slug": "moonshotai/kimi-k3.1-pro",
-        "name": "Kimi K3.1 Pro",
-        "org": "moonshotai",
-        "total_tokens": 1601593262166,
-        "total_tokens_str": "1.6T",
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1930488244665,
+        "total_tokens_str": "1.9T",
         "api_calls": 0,
-        "change": 2.3,
-        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+        "change": -29.3,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
       },
       {
         "rank": 5,
-        "slug": "meta/muse-ember-1.1:free",
-        "name": "Muse Ember 1.1 (free)",
-        "org": "meta",
-        "total_tokens": 1551675554198,
-        "total_tokens_str": "1.6T",
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 1455393183705,
+        "total_tokens_str": "1.5T",
         "api_calls": 0,
-        "change": 1102.2,
-        "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
+        "change": -9.1,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
       },
       {
         "rank": 6,
         "slug": "openai/gpt-6-luna",
         "name": "GPT-6 Luna",
         "org": "openai",
-        "total_tokens": 1294371291289,
-        "total_tokens_str": "1.3T",
+        "total_tokens": 1357988486946,
+        "total_tokens_str": "1.4T",
         "api_calls": 0,
-        "change": -8.2,
+        "change": 4.9,
         "url": "https://openrouter.ai/openai/gpt-6-luna"
       },
       {
@@ -504,10 +507,10 @@
         "slug": "tencent/hy4-flash",
         "name": "Hy4 flash",
         "org": "tencent",
-        "total_tokens": 1113148157039,
+        "total_tokens": 1089832267959,
         "total_tokens_str": "1.1T",
         "api_calls": 0,
-        "change": -9.1,
+        "change": -2.1,
         "url": "https://openrouter.ai/tencent/hy4-flash"
       },
       {
@@ -515,35 +518,35 @@
         "slug": "amazon/ergo-1.0",
         "name": "Amazon Ergo",
         "org": "amazon",
-        "total_tokens": 678686564629,
-        "total_tokens_str": "679B",
+        "total_tokens": 931224114130,
+        "total_tokens_str": "931B",
         "api_calls": 0,
-        "change": -0.1,
+        "change": 37.2,
         "url": "https://openrouter.ai/amazon/ergo-1.0"
       },
       {
         "rank": 9,
-        "slug": "google/gemini-4-neon",
-        "name": "Gemini 4 Neon",
-        "org": "google",
-        "total_tokens": 643577662474,
-        "total_tokens_str": "644B",
-        "api_calls": 0,
-        "change": 23.8,
-        "url": "https://openrouter.ai/google/gemini-4-neon"
-      },
-      {
-        "rank": 10,
         "slug": "minimax/minimax-m3.1-flash",
         "name": "MiniMax M3.1 Flash",
         "org": "minimax",
-        "total_tokens": 626445039502,
-        "total_tokens_str": "626B",
+        "total_tokens": 771466318889,
+        "total_tokens_str": "771B",
         "api_calls": 0,
-        "change": 3.7,
+        "change": 23.1,
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 10,
+        "slug": "google/gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "org": "google",
+        "total_tokens": 639192411153,
+        "total_tokens_str": "639B",
+        "api_calls": 0,
+        "change": -0.7,
+        "url": "https://openrouter.ai/google/gemini-4-neon"
       }
     ],
-    "hf_summary": "Qwen4多模态霸榜且量化衍生版本占据半壁江山"
+    "hf_summary": "Qwen4多模态衍生版本霸榜，量化与微调生态成主流热度"
   }
 }
