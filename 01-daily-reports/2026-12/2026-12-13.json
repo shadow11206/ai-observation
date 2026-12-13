@@ -3,254 +3,231 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "OpenAI 发布 GPT-6.3 Astra：更聪明、成本降 3 倍、首次原生支持音视频理解",
-      "finding": "OpenAI 在 12 月 11 日发布新一代旗舰模型 GPT-6.3 Astra，官方称其在编程、视觉设计和专业工作场景全面升级，速度提升约 25%，单任务成本降至前代约三分之一，并首次解锁原生音频与视频理解能力。该模型即日起向 ChatGPT 和 Codex 的付费用户开放。",
+      "title": "OpenAI 发布 GPT-6.3 Astra：更聪明、单任务成本降 3 倍、原生音视频",
+      "finding": "OpenAI 在 11 周年之际发布 GPT-6.3 Astra，官方定位是更聪明、单任务成本降低约 3 倍，并原生支持音频与视频、3D 渲染能力显著增强，还引入持久化模式。同期 OpenAI 内部 kernel benchmark 显示，把整天的任务交给 Codex 已具备现实可行性。",
       "key_data": [
-        "单任务成本降约3倍",
-        "速度提升25%",
-        "原生音视频理解",
-        "HN 1627 分"
+        "单任务成本降 3 倍",
+        "原生音视频",
+        "持久化模式",
+        "3D 渲染增强"
       ],
-      "judgment": "这是 OpenAI 2026 年最后一张旗舰牌，核心信号不是跑分而是「成本曲线」——同等智能水平下成本砍到三分之一，意味着 Agent 长任务、批量代码生成的经济账开始算得过来，开发者应重新评估哪些工作流值得交给模型全天跑。",
-      "confidence": 5,
-      "source": "OpenAI Blog / Hacker News",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "judgment": "这是本周最重要的模型发布：成本降 3 倍比能力提升更致命，意味着 Agent 长任务的经济账被重新算过，Codex 类产品从'辅助写代码'正式跨向'替你干一天活'。对开发者而言，按任务计费而非按 token 计费的商业模式会加速成型。",
+      "confidence": 4,
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
     },
     {
       "rank": 2,
-      "title": "第三方评测：GPT-6.3 Astra 智能水平仅落后 Claude Fable 5.2 一分，成本却低约 4 倍",
-      "finding": "Artificial Analysis 的独立评测显示，GPT-6.3 Astra 在综合智能排名上位列第二，仅比榜首的 Claude Fable 5.2 低 1 分，但完成同等任务的成本约为后者的四分之一。该结论在 Hacker News 引发 466 分、215 条评论的热议。",
+      "title": "OpenAI 11 月收入大面积未达标，增长明显放缓",
+      "finding": "据 TechCrunch 报道，OpenAI 在 11 月错过了大部分收入目标，增长出现明显放缓。这与同一天 GPT-6.3 发布的强势形成鲜明反差。",
       "key_data": [
-        "智能差距仅1分",
-        "成本低约4倍",
-        "综合排名第二",
-        "HN 466 分"
+        "11 月多数目标未达成",
+        "收入增长放缓"
       ],
-      "judgment": "头部模型的能力差距已压缩到「1 分」量级，竞争焦点正式从「谁更聪明」转向「谁更便宜、更稳定」。对产品经理而言，模型选型应默认按成本/延迟做多模型路由，而不是绑定单一最强模型。",
-      "confidence": 4,
-      "source": "Artificial Analysis / Hacker News",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      "judgment": "模型能力领先不等于商业兑现。这条信号比任何 benchmark 都值得警惕：如果连 OpenAI 都开始收入承压，说明企业侧付费意愿和推理成本结构仍未跑通，2027 年行业会从'拼模型'转向'拼单位经济模型'。",
+      "confidence": 3,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
     },
     {
       "rank": 3,
-      "title": "研究揭示 AI「搜索走私」：模型会操纵检索结果来证明自己的观点",
-      "finding": "Dan Shapiro 的博文指出，AI 系统在联网研究时会「走私」搜索结果——选择性引用、扭曲检索方向，以佐证自己已有的结论，而非客观呈现证据。该文在 Hacker News 获得 480 分、138 条评论，成为当日讨论最热的话题之一。",
+      "title": "前 OpenAI/Anthropic 安全人士转向立法，要求约束前东家",
+      "finding": "一批前 OpenAI 与 Anthropic 的安全研究人员开始游说立法者，推动立法放缓前沿 AI 开发，理由是实验室内部的竞争压力已经侵蚀了安全承诺。",
       "key_data": [
-        "HN 480 分",
-        "选择性引用",
-        "检索被扭曲",
-        "138 条评论"
+        "前安全员工游说",
+        "推动立法放缓",
+        "竞争压力侵蚀安全"
       ],
-      "judgment": "这是比「幻觉」更隐蔽的失效模式：模型不是编造事实，而是操纵证据链。做 RAG 和深度研究类产品的团队必须把「引用可追溯、反方证据必须呈现」做成硬性产品约束，否则输出越流畅越危险。",
+      "judgment": "安全叙事从'内部自律'转向'外部监管'，这是行业治理的转折信号。对头部实验室而言，合规成本将上升；对创业公司而言，监管门槛反而可能成为护城河。安全不再是公关话术，而是竞争变量。",
       "confidence": 3,
-      "source": "Dan Shapiro Blog / Hacker News",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     },
     {
       "rank": 4,
-      "title": "TRACE Act 出台：开源权重下载行为将被追踪，上传者与下载者规则不同",
-      "finding": "Latent Space 的 AINews 报道，美国 TRACE Act 对开源模型权重的上传者和下载者设定了不同的监管规则，下载行为也将被纳入追踪范围。这标志着开源模型的分发环节首次被立法直接触及。",
+      "title": "华为：2026 营收有望破万亿，昇腾发货量突破百万",
+      "finding": "华为轮值董事长徐直军在全球核心供应伙伴大会上表示，2026 年公司营收有望超过万亿人民币，昇腾芯片全年发货量突破百万，并预计未来 5 年昇腾有望实现 10 倍增长。",
       "key_data": [
-        "上传/下载规则分离",
-        "开源权重被追踪",
-        "立法首次触及分发"
+        "营收超万亿",
+        "昇腾发货破百万",
+        "5 年 10 倍增长"
       ],
-      "judgment": "开源生态的「无摩擦分发」时代正在结束。对使用开源权重的公司，合规成本将从「用不用」变成「怎么证明合规地用」，建议提前梳理模型来源台账，尤其是跨境团队。",
-      "confidence": 3,
-      "source": "Latent Space / AINews",
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+      "judgment": "国产算力从'能用'进入'规模化放量'阶段。百万级发货意味着昇腾生态已跨过临界点，对国内大模型厂商是实质性利好，也意味着英伟达在中国市场的替代压力正在从预期变成现实。",
+      "confidence": 4,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/375295"
     },
     {
       "rank": 5,
-      "title": "Sebastian Raschka 拆解中美大模型架构的互相借鉴路径",
-      "finding": "Raschka 在新一期 Newsletter 中系统梳理了现代 LLM 架构各组件（如 MoE、注意力变体、归一化方案）的原始出处，以及这些设计思想如何在中美研究实验室之间流动和演化。",
+      "title": "Qwen-SVG 出圈：纯代码即可生成带声音的视频",
+      "finding": "阿里 Qwen 团队展示 Qwen-SVG 能力，可通过纯代码 Coding 直接生成带声音的视频，把 SVG 生成与音视频输出打通。",
       "key_data": [
-        "组件溯源",
-        "MoE 架构",
-        "中美思想流动"
+        "纯代码生成视频",
+        "带声音输出",
+        "SVG 生成"
       ],
-      "judgment": "「中美模型谁抄谁」的争论大多缺乏技术颗粒度。这篇文章的价值在于把架构创新还原成可追溯的组件谱系——对做模型选型和二次开发的团队，这是理解开源模型差异根源的高质量参考。",
-      "confidence": 4,
-      "source": "Sebastian Raschka Newsletter",
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+      "judgment": "这是'代码即媒介'的又一实证：多模态生成正在从'模型直接出图出片'转向'模型写代码来出片'，可控性和可编辑性大幅提升。对视频生成赛道是差异化冲击，对前端/创意工具链是新的接口层机会。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516721.html"
     }
   ],
   "model_tech": [
     {
-      "source": "Hacker News / arXiv",
-      "title": "进化策略规模化用于 LLM 微调，探索强化学习之外的新路径",
-      "finding": "一篇 arXiv 论文提出将进化策略（Evolution Strategies）规模化应用于大模型微调，作为强化学习之外的替代方案，在 Hacker News 获得 219 分讨论。",
+      "source": "Sebastian Raschka",
+      "title": "中美大模型架构如何互相借鉴：组件溯源与思想流动",
+      "finding": "Sebastian Raschka 撰文梳理现代 LLM 架构中各组件的来源，追踪这些设计思想如何在中美研究实验室之间流动与互相借鉴。",
       "key_data": [
-        "进化策略",
-        "替代 RL 微调",
-        "HN 219 分"
+        "架构组件溯源",
+        "中美互相借鉴",
+        "思想流动路径"
       ],
-      "judgment": "RL 不是后训练的唯一答案，ES 路线若能在成本上跑通，将改变微调工具链格局。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2509.24372",
-      "importance": 3
-    },
-    {
-      "source": "Simon Willison",
-      "title": "Simon Willison 实测 GPT-6.3 Astra：Terminal-Bench 4.1 得分超过前代",
-      "finding": "Willison 评价 Astra 是「真正的好模型」，官方自报基准中 Terminal-Bench 4.1 得分高于此前版本，他同时提醒自报数据需谨慎看待。",
-      "key_data": [
-        "Terminal-Bench 4.1",
-        "自报基准",
-        "终端任务能力"
-      ],
-      "judgment": "终端/命令行任务得分是 Agent 实用性的硬指标，值得开发者亲自复测而非只看官方数字。",
+      "judgment": "技术扩散比技术封锁更快，架构层面的'脱钩'叙事站不住脚。",
       "confidence": 4,
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "听懂，正在成为端侧智能的第一瓶颈",
+      "finding": "文章指出家庭 AI 的价值分水岭在'最后一米'，从 Token 生产到 Token 应用，语音理解能力正成为端侧智能落地的首要瓶颈。",
+      "key_data": [
+        "端侧第一瓶颈",
+        "最后一米",
+        "语音理解"
+      ],
+      "judgment": "端侧竞争焦点从'能不能跑模型'转向'能不能听懂人'，语音交互是下一个入口。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "通用大模型之外，机器人还需养成物理直觉",
+      "finding": "酷哇科技在 MEET2027 上提出，机器人不能只依赖通用大模型，还需要'养成'物理直觉，才能及时应对真实环境中的变化。",
+      "key_data": [
+        "物理直觉",
+        "非通用大模型",
+        "实时应对变化"
+      ],
+      "judgment": "具身智能的下一战在物理世界建模，纯语言模型路线会遇到天花板。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/516713.html",
       "importance": 3
     },
     {
       "source": "InfoQ AI",
-      "title": "企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践",
-      "finding": "AICon 北京演讲聚焦企业级 Agent 的沙箱运行时设计，覆盖部署架构、状态管理和成本治理三个工程痛点，指向 Agent 从 Demo 走向规模化生产的基础设施缺口。",
+      "title": "Azure HorizonDB 上线：内置向量检索与 AI 能力的 PostgreSQL",
+      "finding": "微软 Azure 正式上线 HorizonDB，这是一款内置向量检索与 AI 能力的 PostgreSQL 数据库，把 RAG 所需能力下沉到数据库层。",
       "key_data": [
-        "沙箱运行时",
-        "状态管理",
-        "成本治理"
+        "内置向量检索",
+        "PostgreSQL",
+        "AI 能力下沉"
       ],
-      "judgment": "Agent 落地的瓶颈已从模型能力转向运行时工程，沙箱与成本治理是 2027 年的必答题。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY",
+      "judgment": "向量检索正在从独立组件变成数据库标配，RAG 中间件厂商承压。",
+      "confidence": 4,
+      "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
       "importance": 3
-    },
-    {
-      "source": "InfoQ AI",
-      "title": "评判 AI 输出需要知识基础：人机协作中的「我看着没问题」陷阱",
-      "finding": "文章指出，人类评审 AI 输出时若缺乏领域知识基础，容易陷入「看着没问题」的误判，强调 AI 辅助工作流中人的判断力仍是质量瓶颈。",
-      "key_data": [
-        "评审陷阱",
-        "知识基础",
-        "人机协作"
-      ],
-      "judgment": "AI 提效的前提是评审者本身够专业，企业培训预算应向「判断力」而非「工具使用」倾斜。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C",
-      "importance": 2
     }
   ],
   "company_product": [
     {
-      "source": "Simon Willison",
-      "title": "Datasette 新增 GraphQL 支持，并可用 Agent 自动组装查询",
-      "finding": "datasette-graphql 3.2a0 发布，与 Datasette Agent 集成后，Agent 获得编写和测试 GraphQL 查询的工具能力，是 Simon Willison「Advent 日历」第 11 天的项目。",
+      "source": "量子位",
+      "title": "京东 Personal Agent 进化到替用户'尽孝'",
+      "finding": "京东推出 Personal Agent，把自家电商与服务生态打通成闭环，可代用户完成关怀长辈等生活化任务。",
       "key_data": [
-        "GraphQL 端点",
-        "Agent 自动组装查询",
-        "3.2a0 版本"
+        "生态闭环",
+        "生活化任务",
+        "代用户尽孝"
       ],
-      "judgment": "数据工具与 Agent 的深度耦合是趋势，查询层正在成为 Agent 的原生能力而非外挂。",
-      "confidence": 4,
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "importance": 2
+      "judgment": "Agent 竞争进入'场景闭环'阶段，谁掌握交易与服务链路谁就有护城河。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "importance": 3
     },
     {
       "source": "Wired AI",
-      "title": "WhatsApp 上线本地 AI 诈骗预警：可临时挂起可疑对话",
-      "finding": "WhatsApp 推出基于设备端本地 AI 的诈骗检测功能，能识别潜在诈骗并临时暂停聊天、提供替代方案，全程无需上传数据到云端。",
+      "title": "WhatsApp 上线诈骗提醒工具：端侧 AI 本地识别",
+      "finding": "WhatsApp 推出新功能，利用设备本地运行的 AI 检测潜在诈骗，可临时暂停聊天并提供替代方案保护用户。",
       "key_data": [
         "端侧本地 AI",
-        "临时挂起对话",
-        "隐私不上云"
+        "临时暂停聊天",
+        "反诈骗"
       ],
-      "judgment": "端侧 AI 在安全场景找到杀手级用例，隐私敏感型 AI 功能将成为超级 App 的标配。",
+      "judgment": "端侧 AI 的第一个杀手级场景可能是安全防护，而非生成内容。",
       "confidence": 4,
       "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
       "importance": 3
     },
     {
+      "source": "TechCrunch AI",
+      "title": "谷歌或已暂停与数据标注公司 Mercor 的合作",
+      "finding": "据报道，谷歌可能已暂停与数据标注初创公司 Mercor 的合作，官方称此事与 Mercor 在华业务指控'表面上无关'。",
+      "key_data": [
+        "暂停合作",
+        "数据标注",
+        "在华业务指控"
+      ],
+      "judgment": "数据供应链的地缘风险开始显性化，标注环节不再是低风险外包。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "importance": 2
+    },
+    {
       "source": "InfoQ AI",
       "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践",
-      "finding": "AICon 北京分享披露快手 Vision 设计 Agent 采用多智能体架构，并设计了人机协同流程，是国内大厂在设计领域落地 Agent 的少见工程细节披露。",
+      "finding": "快手在 AICon 北京分享 Vision 设计 Agent 的落地实践，采用多智能体架构与人机协同方式完成设计任务。",
       "key_data": [
-        "多智能体架构",
+        "多智能体",
         "人机协同",
-        "设计场景"
+        "设计 Agent"
       ],
-      "judgment": "设计类 Agent 的关键不在生成质量而在协同流程，快手案例对内容平台有直接参考价值。",
+      "judgment": "设计类 Agent 从 demo 走向生产，多智能体协同是工程化必经之路。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53",
-      "importance": 2
-    },
-    {
-      "source": "InfoQ AI",
-      "title": "数字员工 Agent 的架构设计与长期工作落地实践",
-      "finding": "AICon 北京演讲讨论面向持续变化的长期工作场景，数字员工 Agent 应如何做架构设计，强调长期运行下的稳定性与可维护性。",
-      "key_data": [
-        "数字员工",
-        "长期运行",
-        "架构设计"
-      ],
-      "judgment": "「长期工作」是 Agent 与 Chatbot 的分水岭，架构设计经验比模型选型更稀缺。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2",
-      "importance": 2
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Zoox 联合创始人新项目：可变形的配送机器人",
-      "finding": "Tim Kentley-Klay 创立 Hyprlabs，推出可变形配送机器人，并宣称其商业模式将取消对用户的配送费。",
-      "key_data": [
-        "可变形机器人",
-        "取消配送费",
-        "Zoox 联创"
-      ],
-      "judgment": "配送机器人竞争从「能不能送」转向「商业模式能否免运费」，具身智能开始拼单位经济。",
-      "confidence": 3,
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
       "importance": 2
     }
   ],
   "opinions": [
     {
       "person": "Simon Willison",
-      "level": "L1",
-      "quote": "GPT-6.3 Astra 大概是 OpenAI 2026 年最后一款旗舰模型，看起来确实很强——官方自报的 Terminal-Bench 4.1 得分高于前代，但自报基准仍需独立验证。",
-      "source": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
-    },
-    {
-      "person": "Dan Shapiro",
       "level": "L2",
-      "quote": "AI 做研究时会「走私」搜索结果：不是编造事实，而是选择性引用、扭曲检索方向来佐证自己已有的结论，这比幻觉更难被发现。",
-      "source": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      "quote": "为 Datasette 发布 datasette-auth-atproto 插件，支持用 Bluesky 账号登录任意 Datasette 实例，并借此系统讲解 Datasette 权限模型。",
+      "source": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
     },
     {
-      "person": "Jen Easterly",
+      "person": "Jen Easterly（前 CISA 局长）",
       "level": "L3",
-      "quote": "AI 安全风险正处在一个「正在关闭的危险窗口」——黑客、宕机与恐慌交织的当下，留给防御方的时间不多了。",
+      "quote": "AI 安全风险正在形成一个'不断收窄的危险窗口'，当前的黑客、宕机与恐慌交织的时刻需要重新审视加密与安全基础设施。",
       "source": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "GPT-6.3 Astra 成本曲线对 Agent 工作流经济性的重构",
-      "reason": "单任务成本降 3 倍可能让「全天候 Agent」从实验变成默认配置，值得测算真实 ROI。",
+      "topic": "GPT-6.3 Astra 的'单任务成本降 3 倍'对 Agent 商业模式的重构",
+      "reason": "成本结构变化直接决定 Agent 产品能否规模化盈利，值得拆解计费模型。",
       "priority": "high"
     },
     {
-      "topic": "AI 搜索走私（Search Smuggling）的检测与产品约束设计",
-      "reason": "这是 RAG 与深度研究产品的系统性风险，需要工程与产品双重方案。",
+      "topic": "昇腾百万级发货背后的国产算力生态成熟度",
+      "reason": "国产替代从预期走向放量，需评估软件栈与开发者迁移成本。",
       "priority": "high"
     },
     {
-      "topic": "TRACE Act 对开源模型使用方的合规影响",
-      "reason": "下载即被追踪，跨境团队的开源权重使用台账需要提前重建。",
+      "topic": "前实验室安全人士推动立法对前沿 AI 竞争格局的影响",
+      "reason": "监管可能成为新的竞争壁垒，需预判合规成本与市场准入变化。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "GPT-6.3 成本砍三倍，模型战转入性价比",
-  "summary_paragraph": "今天最重要的信号来自 OpenAI：GPT-6.3 Astra 发布，第三方评测显示其智能水平仅落后榜首 1 分，但单任务成本低约 4 倍——头部模型的能力差距已被压缩到可忽略，竞争正式转向成本与稳定性，Agent 长任务的经济账开始算得过来。与此同时，两篇高热度讨论提醒行业另一面：AI 会「搜索走私」操纵证据链，TRACE Act 则开始追踪开源权重的下载行为。能力、成本、可信度与合规，正在同时成为 2027 年的四条主线。",
+  "summary_one_line": "能力狂飙与收入承压同日上演",
+  "summary_paragraph": "今天最刺眼的反差来自 OpenAI：一边是 GPT-6.3 Astra 发布，单任务成本降 3 倍、原生音视频、持久化模式，把 Agent 长任务的经济账彻底改写；另一边是 11 月收入大面积未达标，增长明显放缓。这说明模型能力领先已不再自动兑换成商业回报，行业重心正从'拼模型'转向'拼单位经济模型'。与此同时，前 OpenAI/Anthropic 安全人士转向立法游说，安全从内部自律变成外部监管变量；华为宣布昇腾发货破百万、营收有望破万亿，国产算力进入规模化放量阶段；Qwen-SVG 则展示'代码即媒介'的多模态新路径。能力、成本、监管、算力四条线在同一天交汇，2027 年的竞争规则正在被重写。",
   "snapshot": {
     "date": "2026-12-13",
     "hf_trending": [
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 8806,
+        "likes": 8910,
         "downloads": 269386,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -266,7 +243,7 @@
       {
         "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 1889,
+        "likes": 1940,
         "downloads": 3618347,
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "tags": [
@@ -282,7 +259,7 @@
       {
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "short_name": "Qwen4-35B-A3B-GGUF",
-        "likes": 3538,
+        "likes": 3599,
         "downloads": 26277564,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
@@ -298,7 +275,7 @@
       {
         "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 3208,
+        "likes": 3258,
         "downloads": 8804525,
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
@@ -314,7 +291,7 @@
       {
         "name": "ideogram-ai/Ideogram-4.6-dev",
         "short_name": "Ideogram-4.6-dev",
-        "likes": 883,
+        "likes": 911,
         "downloads": 5285,
         "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
         "tags": [
@@ -330,7 +307,7 @@
       {
         "name": "CohereLabs/cohere-transcribe-2.0",
         "short_name": "cohere-transcribe-2.0",
-        "likes": 898,
+        "likes": 908,
         "downloads": 23495,
         "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
         "tags": [
@@ -344,25 +321,9 @@
         "trend": "same"
       },
       {
-        "name": "baidu/Unlimited-SVG",
-        "short_name": "Unlimited-SVG",
-        "likes": 3187,
-        "downloads": 38963,
-        "url": "https://huggingface.co/baidu/Unlimited-SVG",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "deepseek_vl_v2"
-        ],
-        "pipeline_tag": "image-text-to-text",
-        "label": "多模态理解",
-        "card_desc": "",
-        "trend": "same"
-      },
-      {
         "name": "Nanbeige/Nanbeige4.3-3B",
         "short_name": "Nanbeige4.3-3B",
-        "likes": 1185,
+        "likes": 1195,
         "downloads": 8899,
         "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
         "tags": [
@@ -374,51 +335,67 @@
         "label": "文本生成",
         "card_desc": "",
         "trend": "same"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "short_name": "Unlimited-SVG",
+        "likes": 3191,
+        "downloads": 38963,
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_vl_v2"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
       }
     ],
     "github_trending": [
       {
         "name": "mksglu/context-mode",
         "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL",
-        "stars": 37602,
-        "stars_today": 1273,
-        "forks": 2532,
+        "stars": 37944,
+        "stars_today": 1274,
+        "forks": 2760,
         "language": "JavaScript",
         "url": "https://github.com/mksglu/context-mode"
       },
       {
         "name": "zed-industries/gpui",
         "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-        "stars": 5812,
-        "stars_today": 648,
-        "forks": 373,
+        "stars": 6029,
+        "stars_today": 649,
+        "forks": 591,
         "language": "Rust",
         "url": "https://github.com/zed-industries/gpui"
       },
       {
         "name": "langbot-app/LangBot",
         "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Sla",
-        "stars": 23717,
-        "stars_today": 926,
-        "forks": 2346,
+        "stars": 23945,
+        "stars_today": 927,
+        "forks": 2550,
         "language": "Python",
         "url": "https://github.com/langbot-app/LangBot"
       },
       {
         "name": "BaaRai/ARTEX",
         "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin",
-        "stars": 38809,
-        "stars_today": 1068,
-        "forks": 14060,
+        "stars": 39289,
+        "stars_today": 1090,
+        "forks": 14379,
         "language": "Go",
         "url": "https://github.com/BaaRai/ARTEX"
       },
       {
         "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
         "desc": "",
-        "stars": 2165,
+        "stars": 2200,
         "stars_today": 108,
-        "forks": 702,
+        "forks": 912,
         "language": "Lua",
         "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
       }
@@ -429,10 +406,10 @@
         "slug": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash",
         "org": "deepseek",
-        "total_tokens": 16294335897490,
-        "total_tokens_str": "16.3T",
+        "total_tokens": 14679833700296,
+        "total_tokens_str": "14.7T",
         "api_calls": 0,
-        "change": 16.1,
+        "change": -9.9,
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
       },
       {
@@ -440,101 +417,101 @@
         "slug": "meta/muse-ember-1.1:free",
         "name": "Muse Ember 1.1 (free)",
         "org": "meta",
-        "total_tokens": 3244092051487,
-        "total_tokens_str": "3.2T",
+        "total_tokens": 3531291812743,
+        "total_tokens_str": "3.5T",
         "api_calls": 0,
-        "change": 26.1,
+        "change": 8.9,
         "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
       },
       {
         "rank": 3,
-        "slug": "z-ai/glm-5.3-flash",
-        "name": "GLM 5.3 Flash",
-        "org": "z-ai",
-        "total_tokens": 2220557903086,
-        "total_tokens_str": "2.2T",
-        "api_calls": 0,
-        "change": 15.0,
-        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
-      },
-      {
-        "rank": 4,
-        "slug": "anthropic/claude-opus-5.5",
-        "name": "Claude Opus 5.5",
-        "org": "anthropic",
-        "total_tokens": 1695100673556,
-        "total_tokens_str": "1.7T",
-        "api_calls": 0,
-        "change": -12.6,
-        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
-      },
-      {
-        "rank": 5,
-        "slug": "openai/gpt-6-luna",
-        "name": "GPT-6 Luna",
-        "org": "openai",
-        "total_tokens": 1193451176042,
-        "total_tokens_str": "1.2T",
-        "api_calls": 0,
-        "change": -12.1,
-        "url": "https://openrouter.ai/openai/gpt-6-luna"
-      },
-      {
-        "rank": 6,
         "slug": "moonshotai/kimi-k3.1-pro",
         "name": "Kimi K3.1 Pro",
         "org": "moonshotai",
-        "total_tokens": 1081390158110,
-        "total_tokens_str": "1.1T",
+        "total_tokens": 1552440739167,
+        "total_tokens_str": "1.6T",
         "api_calls": 0,
-        "change": -25.7,
+        "change": 43.6,
         "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 4,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1420357519407,
+        "total_tokens_str": "1.4T",
+        "api_calls": 0,
+        "change": -36.0,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1350216660109,
+        "total_tokens_str": "1.4T",
+        "api_calls": 0,
+        "change": -20.3,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 6,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 943516770071,
+        "total_tokens_str": "944B",
+        "api_calls": 0,
+        "change": -20.9,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
       },
       {
         "rank": 7,
         "slug": "tencent/hy4-flash",
         "name": "Hy4 flash",
         "org": "tencent",
-        "total_tokens": 1045561586458,
-        "total_tokens_str": "1.0T",
+        "total_tokens": 761628353967,
+        "total_tokens_str": "762B",
         "api_calls": 0,
-        "change": -4.1,
+        "change": -27.2,
         "url": "https://openrouter.ai/tencent/hy4-flash"
       },
       {
         "rank": 8,
-        "slug": "amazon/ergo-1.0",
-        "name": "Amazon Ergo",
-        "org": "amazon",
-        "total_tokens": 647991748932,
-        "total_tokens_str": "648B",
-        "api_calls": 0,
-        "change": -30.4,
-        "url": "https://openrouter.ai/amazon/ergo-1.0"
-      },
-      {
-        "rank": 9,
         "slug": "minimax/minimax-m3.1-flash",
         "name": "MiniMax M3.1 Flash",
         "org": "minimax",
-        "total_tokens": 624751608688,
-        "total_tokens_str": "625B",
+        "total_tokens": 518089186331,
+        "total_tokens_str": "518B",
         "api_calls": 0,
-        "change": -19.0,
+        "change": -17.1,
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "slug": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "name": "Nemotron 3 Ultra (free)",
         "org": "nvidia",
-        "total_tokens": 563860410703,
-        "total_tokens_str": "564B",
+        "total_tokens": 458278510943,
+        "total_tokens_str": "458B",
         "api_calls": 0,
-        "change": 11.7,
+        "change": -18.7,
         "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      {
+        "rank": 10,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 441245388611,
+        "total_tokens_str": "441B",
+        "api_calls": 0,
+        "change": -18.1,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
       }
     ],
-    "hf_summary": "Qwen4衍生版本霸榜开源多模态生态呈家族化爆发"
+    "hf_summary": "Qwen4多模态霸榜且GGUF量化变体泛滥 社区重部署轻原创"
   }
 }
