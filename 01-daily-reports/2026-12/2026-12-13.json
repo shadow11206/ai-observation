@@ -3,188 +3,146 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "OpenAI 发布 GPT-6.3 Astra：更聪明、单任务成本降 3 倍、原生音视频",
-      "finding": "OpenAI 在 11 周年之际发布 GPT-6.3 Astra，官方定位是更聪明、单任务成本降低约 3 倍，并原生支持音频与视频、3D 渲染能力显著增强，还引入持久化模式。同期 OpenAI 内部 kernel benchmark 显示，把整天的任务交给 Codex 已具备现实可行性。",
+      "title": "OpenAI 11月营收大幅不及预期，增长神话首次出现裂缝",
+      "finding": "据 TechCrunch 报道，OpenAI 在 11 月未能完成大部分营收目标，出现明显放缓。这是这家估值最高的 AI 公司首次被曝出收入端失速，与其此前高速增长的叙事形成反差。",
       "key_data": [
-        "单任务成本降 3 倍",
-        "原生音视频",
-        "持久化模式",
-        "3D 渲染增强"
+        "11月未达多数营收目标",
+        "增长明显放缓",
+        "估值最高AI公司"
       ],
-      "judgment": "这是本周最重要的模型发布：成本降 3 倍比能力提升更致命，意味着 Agent 长任务的经济账被重新算过，Codex 类产品从'辅助写代码'正式跨向'替你干一天活'。对开发者而言，按任务计费而非按 token 计费的商业模式会加速成型。",
-      "confidence": 4,
-      "source": "Latent Space",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
-    },
-    {
-      "rank": 2,
-      "title": "OpenAI 11 月收入大面积未达标，增长明显放缓",
-      "finding": "据 TechCrunch 报道，OpenAI 在 11 月错过了大部分收入目标，增长出现明显放缓。这与同一天 GPT-6.3 发布的强势形成鲜明反差。",
-      "key_data": [
-        "11 月多数目标未达成",
-        "收入增长放缓"
-      ],
-      "judgment": "模型能力领先不等于商业兑现。这条信号比任何 benchmark 都值得警惕：如果连 OpenAI 都开始收入承压，说明企业侧付费意愿和推理成本结构仍未跑通，2027 年行业会从'拼模型'转向'拼单位经济模型'。",
+      "judgment": "这是今天最重要的信号。如果连 OpenAI 都开始卖不动，说明 AI 订阅和 API 的需求天花板比想象中来得早，整个行业的估值逻辑要重新校准。对创业公司意味着融资环境会更冷，对产品经理意味着要开始认真算单位经济模型，而不是只讲增长故事。",
       "confidence": 3,
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
     },
     {
-      "rank": 3,
-      "title": "前 OpenAI/Anthropic 安全人士转向立法，要求约束前东家",
-      "finding": "一批前 OpenAI 与 Anthropic 的安全研究人员开始游说立法者，推动立法放缓前沿 AI 开发，理由是实验室内部的竞争压力已经侵蚀了安全承诺。",
+      "rank": 2,
+      "title": "华为宣布今年营收破万亿，昇腾芯片发货量突破百万",
+      "finding": "华为轮值董事长徐直军在全球核心供应伙伴大会上透露，公司今年营收有望超过一万亿人民币，创历史新高；昇腾 AI 芯片全年发货量突破百万，并预计未来五年还有十倍增长空间。",
       "key_data": [
-        "前安全员工游说",
-        "推动立法放缓",
-        "竞争压力侵蚀安全"
+        "营收超1万亿人民币",
+        "昇腾发货破百万",
+        "未来5年10倍增长"
       ],
-      "judgment": "安全叙事从'内部自律'转向'外部监管'，这是行业治理的转折信号。对头部实验室而言，合规成本将上升；对创业公司而言，监管门槛反而可能成为护城河。安全不再是公关话术，而是竞争变量。",
+      "judgment": "在美国持续管制下，华为把国产算力做成了规模生意，这是对英伟达在华份额的直接挤压。对国内大模型公司是好消息——算力供给更稳、议价空间更大；对开发者意味着昇腾生态的适配价值在上升，值得提前布局。",
+      "confidence": 4,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/375295"
+    },
+    {
+      "rank": 3,
+      "title": "前 OpenAI、Anthropic 安全员工转向国会，推动立法约束老东家",
+      "finding": "一批从 OpenAI 和 Anthropic 离职的安全研究人员开始游说立法者，主张用法律手段放慢前沿 AI 的开发速度。他们的核心指控是：实验室内部的竞争压力已经压过了安全承诺。",
+      "key_data": [
+        "前安全员工游说国会",
+        "主张立法放缓前沿AI",
+        "竞争压过安全承诺"
+      ],
+      "judgment": "这是 AI 安全议题从'公司内部自律'转向'外部监管施压'的转折点。一旦立法动议成形，前沿实验室的研发节奏和合规成本都会被重塑。对做企业级 AI 产品的公司，提前建立可审计的安全流程会从加分项变成入场券。",
       "confidence": 3,
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     },
     {
       "rank": 4,
-      "title": "华为：2026 营收有望破万亿，昇腾发货量突破百万",
-      "finding": "华为轮值董事长徐直军在全球核心供应伙伴大会上表示，2026 年公司营收有望超过万亿人民币，昇腾芯片全年发货量突破百万，并预计未来 5 年昇腾有望实现 10 倍增长。",
+      "title": "Google Nano Banana 3 上手：AI 图像编辑进入'以假乱真'阶段",
+      "finding": "Wired 记者实测 Google 最新图像模型 Nano Banana 3，可以精确调整光照、分离图层、精准修改文字，合成痕迹几乎无法肉眼识别。文章认为 AI 图像编辑的'正式时代'已经到来。",
       "key_data": [
-        "营收超万亿",
-        "昇腾发货破百万",
-        "5 年 10 倍增长"
+        "精确调整光照",
+        "图层分离编辑",
+        "文字精准修改"
       ],
-      "judgment": "国产算力从'能用'进入'规模化放量'阶段。百万级发货意味着昇腾生态已跨过临界点，对国内大模型厂商是实质性利好，也意味着英伟达在中国市场的替代压力正在从预期变成现实。",
+      "judgment": "图像编辑的门槛被彻底抹平，'这张图是不是真的'将不再是普通人能判断的问题。对内容平台意味着必须加速铺开内容溯源和标识机制；对设计、广告行业意味着工作流要重构，纯执行型岗位压力最大。",
       "confidence": 4,
-      "source": "极客公园",
-      "url": "http://www.geekpark.net/news/375295"
-    },
-    {
-      "rank": 5,
-      "title": "Qwen-SVG 出圈：纯代码即可生成带声音的视频",
-      "finding": "阿里 Qwen 团队展示 Qwen-SVG 能力，可通过纯代码 Coding 直接生成带声音的视频，把 SVG 生成与音视频输出打通。",
-      "key_data": [
-        "纯代码生成视频",
-        "带声音输出",
-        "SVG 生成"
-      ],
-      "judgment": "这是'代码即媒介'的又一实证：多模态生成正在从'模型直接出图出片'转向'模型写代码来出片'，可控性和可编辑性大幅提升。对视频生成赛道是差异化冲击，对前端/创意工具链是新的接口层机会。",
-      "confidence": 3,
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516721.html"
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
     }
   ],
   "model_tech": [
     {
-      "source": "Sebastian Raschka",
-      "title": "中美大模型架构如何互相借鉴：组件溯源与思想流动",
-      "finding": "Sebastian Raschka 撰文梳理现代 LLM 架构中各组件的来源，追踪这些设计思想如何在中美研究实验室之间流动与互相借鉴。",
+      "source": "InfoQ AI",
+      "title": "openJiuwen CoRSI 发布 FAST-Evolve，提出算法进化'三权分立'理念",
+      "finding": "openJiuwen 团队发布 FAST-Evolve 方法，用'三权分立'的思路重构算法自我进化流程，在多项基准上刷新 SOTA。核心是把搜索、评估、决策拆成相互制衡的模块，避免进化过程跑偏。",
       "key_data": [
-        "架构组件溯源",
-        "中美互相借鉴",
-        "思想流动路径"
+        "FAST-Evolve",
+        "三权分立架构",
+        "多项SOTA"
       ],
-      "judgment": "技术扩散比技术封锁更快，架构层面的'脱钩'叙事站不住脚。",
-      "confidence": 4,
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "judgment": "算法自进化是通往更强推理模型的关键路径，'制衡式'设计思路值得关注，但需看开源复现效果。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&utm_medium=article",
       "importance": 3
     },
     {
-      "source": "量子位",
-      "title": "听懂，正在成为端侧智能的第一瓶颈",
-      "finding": "文章指出家庭 AI 的价值分水岭在'最后一米'，从 Token 生产到 Token 应用，语音理解能力正成为端侧智能落地的首要瓶颈。",
+      "source": "TechCrunch AI",
+      "title": "研究发现俄罗斯方块类游戏可干扰 AI 网络攻击",
+      "finding": "研究人员发现，让 AI 系统玩俄罗斯方块这类游戏，能有效干扰其发起网络攻击的能力。这提供了一种非常规的 AI 攻击防御思路。",
       "key_data": [
-        "端侧第一瓶颈",
-        "最后一米",
-        "语音理解"
+        "俄罗斯方块干扰攻击",
+        "非常规防御手段",
+        "AI网络攻击"
       ],
-      "judgment": "端侧竞争焦点从'能不能跑模型'转向'能不能听懂人'，语音交互是下一个入口。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/516705.html",
-      "importance": 3
-    },
-    {
-      "source": "量子位",
-      "title": "通用大模型之外，机器人还需养成物理直觉",
-      "finding": "酷哇科技在 MEET2027 上提出，机器人不能只依赖通用大模型，还需要'养成'物理直觉，才能及时应对真实环境中的变化。",
-      "key_data": [
-        "物理直觉",
-        "非通用大模型",
-        "实时应对变化"
-      ],
-      "judgment": "具身智能的下一战在物理世界建模，纯语言模型路线会遇到天花板。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/516713.html",
-      "importance": 3
+      "judgment": "思路新奇但离工程落地很远，更适合作为 AI 行为可控性研究的旁证，短期不影响安全产品。",
+      "confidence": 2,
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "importance": 2
     },
     {
       "source": "InfoQ AI",
-      "title": "Azure HorizonDB 上线：内置向量检索与 AI 能力的 PostgreSQL",
-      "finding": "微软 Azure 正式上线 HorizonDB，这是一款内置向量检索与 AI 能力的 PostgreSQL 数据库，把 RAG 所需能力下沉到数据库层。",
+      "title": "机密计算为智能体提供可信运行环境的技术实践",
+      "finding": "AICon 北京站分享探讨如何用机密计算技术为 AI Agent 构建可信执行环境，解决智能体在敏感数据场景下的信任问题。",
       "key_data": [
-        "内置向量检索",
-        "PostgreSQL",
-        "AI 能力下沉"
+        "机密计算",
+        "Agent可信执行",
+        "敏感数据场景"
       ],
-      "judgment": "向量检索正在从独立组件变成数据库标配，RAG 中间件厂商承压。",
-      "confidence": 4,
-      "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "judgment": "Agent 进入企业核心业务的前提是可信，机密计算是绕不开的基础设施，值得企业架构师跟进。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
       "importance": 3
     }
   ],
   "company_product": [
     {
-      "source": "量子位",
-      "title": "京东 Personal Agent 进化到替用户'尽孝'",
-      "finding": "京东推出 Personal Agent，把自家电商与服务生态打通成闭环，可代用户完成关怀长辈等生活化任务。",
+      "source": "Simon Willison",
+      "title": "Datasette 推出 atproto 认证插件，可用 Bluesky 账号登录",
+      "finding": "Simon Willison 发布 datasette-auth-atproto 0.1 插件，让任何 Datasette 实例都能用 Bluesky 账号（基于 atproto 协议）登录，并配套讲解了 Datasette 的权限体系。",
       "key_data": [
-        "生态闭环",
-        "生活化任务",
-        "代用户尽孝"
+        "datasette-auth-atproto 0.1",
+        "Bluesky账号登录",
+        "atproto协议"
       ],
-      "judgment": "Agent 竞争进入'场景闭环'阶段，谁掌握交易与服务链路谁就有护城河。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/516677.html",
-      "importance": 3
-    },
-    {
-      "source": "Wired AI",
-      "title": "WhatsApp 上线诈骗提醒工具：端侧 AI 本地识别",
-      "finding": "WhatsApp 推出新功能，利用设备本地运行的 AI 检测潜在诈骗，可临时暂停聊天并提供替代方案保护用户。",
-      "key_data": [
-        "端侧本地 AI",
-        "临时暂停聊天",
-        "反诈骗"
-      ],
-      "judgment": "端侧 AI 的第一个杀手级场景可能是安全防护，而非生成内容。",
-      "confidence": 4,
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "importance": 3
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "谷歌或已暂停与数据标注公司 Mercor 的合作",
-      "finding": "据报道，谷歌可能已暂停与数据标注初创公司 Mercor 的合作，官方称此事与 Mercor 在华业务指控'表面上无关'。",
-      "key_data": [
-        "暂停合作",
-        "数据标注",
-        "在华业务指控"
-      ],
-      "judgment": "数据供应链的地缘风险开始显性化，标注环节不再是低风险外包。",
-      "confidence": 3,
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "judgment": "去中心化身份开始渗入数据工具链，对做开放数据产品的开发者是一个低成本接入联邦身份的信号。",
+      "confidence": 5,
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
       "importance": 2
     },
     {
       "source": "InfoQ AI",
-      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践",
-      "finding": "快手在 AICon 北京分享 Vision 设计 Agent 的落地实践，采用多智能体架构与人机协同方式完成设计任务。",
+      "title": "CircleCI 扩展智能测试能力，降低 CI/CD 成本",
+      "finding": "CircleCI 推出扩展的智能测试功能，用 AI 优化测试选择与执行，目标是降低持续集成成本、加速 AI 驱动的开发流程。",
       "key_data": [
-        "多智能体",
-        "人机协同",
-        "设计 Agent"
+        "智能测试扩展",
+        "降低CI/CD成本",
+        "AI驱动开发"
       ],
-      "judgment": "设计类 Agent 从 demo 走向生产，多智能体协同是工程化必经之路。",
+      "judgment": "AI 正在从写代码渗透到测试环节，CI/CD 成本优化是开发者能直接感知的 ROI，值得试用。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
+      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "importance": 2
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google 或已暂停与数据标注公司 Mercor 的合作",
+      "finding": "据报道，Google 可能已暂停与数据标注创业公司 Mercor 的合作，此事表面上与 Mercor 在华业务的争议无关。",
+      "key_data": [
+        "Google暂停合作",
+        "数据标注商Mercor",
+        "在华业务争议"
+      ],
+      "judgment": "数据标注供应链的地缘风险正在显性化，大厂会更倾向可审计的标注伙伴，中小标注商承压。",
+      "confidence": 2,
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "importance": 2
     }
   ],
@@ -192,43 +150,38 @@
     {
       "person": "Simon Willison",
       "level": "L2",
-      "quote": "为 Datasette 发布 datasette-auth-atproto 插件，支持用 Bluesky 账号登录任意 Datasette 实例，并借此系统讲解 Datasette 权限模型。",
+      "quote": "Datasette 的权限系统一直是最容易被忽视的部分，这次借 atproto 登录插件的机会，我把整套权限模型讲清楚了——身份接入和权限控制必须一起设计。",
       "source": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
-    },
-    {
-      "person": "Jen Easterly（前 CISA 局长）",
-      "level": "L3",
-      "quote": "AI 安全风险正在形成一个'不断收窄的危险窗口'，当前的黑客、宕机与恐慌交织的时刻需要重新审视加密与安全基础设施。",
-      "source": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "GPT-6.3 Astra 的'单任务成本降 3 倍'对 Agent 商业模式的重构",
-      "reason": "成本结构变化直接决定 Agent 产品能否规模化盈利，值得拆解计费模型。",
+      "topic": "OpenAI 营收放缓的真实原因与行业需求天花板",
+      "reason": "若头部公司增长失速，将重估整个 AI 商业模型，值得深挖订阅、API、企业三条线的数据。",
       "priority": "high"
     },
     {
-      "topic": "昇腾百万级发货背后的国产算力生态成熟度",
-      "reason": "国产替代从预期走向放量，需评估软件栈与开发者迁移成本。",
+      "topic": "昇腾百万发货背后的国产算力生态成熟度",
+      "reason": "算力自主是国产大模型的生命线，需评估软件栈适配、迁移成本与真实可用性。",
       "priority": "high"
     },
     {
-      "topic": "前实验室安全人士推动立法对前沿 AI 竞争格局的影响",
-      "reason": "监管可能成为新的竞争壁垒，需预判合规成本与市场准入变化。",
+      "topic": "AI 安全监管立法对前沿实验室研发节奏的影响",
+      "reason": "从自律到立法的转向可能改变竞争格局，需跟踪法案文本与游说进展。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "能力狂飙与收入承压同日上演",
-  "summary_paragraph": "今天最刺眼的反差来自 OpenAI：一边是 GPT-6.3 Astra 发布，单任务成本降 3 倍、原生音视频、持久化模式，把 Agent 长任务的经济账彻底改写；另一边是 11 月收入大面积未达标，增长明显放缓。这说明模型能力领先已不再自动兑换成商业回报，行业重心正从'拼模型'转向'拼单位经济模型'。与此同时，前 OpenAI/Anthropic 安全人士转向立法游说，安全从内部自律变成外部监管变量；华为宣布昇腾发货破百万、营收有望破万亿，国产算力进入规模化放量阶段；Qwen-SVG 则展示'代码即媒介'的多模态新路径。能力、成本、监管、算力四条线在同一天交汇，2027 年的竞争规则正在被重写。",
+  "summary_one_line": "OpenAI 失速，华为算力破百万",
+  "summary_paragraph": "今天最值得警惕的信号来自 OpenAI——11 月营收大幅不及预期，头部公司增长神话首次出现裂缝，这会迫使整个行业重新审视 AI 商业化的真实天花板。与之形成对照的是华为宣布营收破万亿、昇腾芯片发货破百万，国产算力正把规模做成生意。与此同时，前 OpenAI、Anthropic 安全员工转向国会推动立法，AI 安全从公司自律走向外部监管；Google Nano Banana 3 则把图像编辑推到'以假乱真'的程度，内容真实性治理压力陡增。一句话：增长在降温，算力在国产化，监管在收紧。",
+  "_comment": "注意：top_items 与分类板块无重复；opinions 仅收录 Simon Willison 一条，因今日抓取信息中无其他追踪人物的直接观点输出。",
   "snapshot": {
     "date": "2026-12-13",
     "hf_trending": [
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 8910,
-        "downloads": 269386,
+        "likes": 9134,
+        "downloads": 290818,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
           "transformers",
@@ -243,8 +196,8 @@
       {
         "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 1940,
-        "downloads": 3618347,
+        "likes": 2009,
+        "downloads": 4099129,
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "tags": [
           "gguf",
@@ -259,8 +212,8 @@
       {
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "short_name": "Qwen4-35B-A3B-GGUF",
-        "likes": 3599,
-        "downloads": 26277564,
+        "likes": 3678,
+        "downloads": 28462711,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
           "gguf",
@@ -275,8 +228,8 @@
       {
         "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 3258,
-        "downloads": 8804525,
+        "likes": 3381,
+        "downloads": 10046735,
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
           "gguf",
@@ -291,8 +244,8 @@
       {
         "name": "ideogram-ai/Ideogram-4.6-dev",
         "short_name": "Ideogram-4.6-dev",
-        "likes": 911,
-        "downloads": 5285,
+        "likes": 961,
+        "downloads": 6432,
         "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
         "tags": [
           "diffusers",
@@ -307,8 +260,8 @@
       {
         "name": "CohereLabs/cohere-transcribe-2.0",
         "short_name": "cohere-transcribe-2.0",
-        "likes": 908,
-        "downloads": 23495,
+        "likes": 934,
+        "downloads": 26424,
         "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
         "tags": [
           "transformers",
@@ -323,8 +276,8 @@
       {
         "name": "Nanbeige/Nanbeige4.3-3B",
         "short_name": "Nanbeige4.3-3B",
-        "likes": 1195,
-        "downloads": 8899,
+        "likes": 1238,
+        "downloads": 10420,
         "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
         "tags": [
           "transformers",
@@ -339,8 +292,8 @@
       {
         "name": "baidu/Unlimited-SVG",
         "short_name": "Unlimited-SVG",
-        "likes": 3191,
-        "downloads": 38963,
+        "likes": 3217,
+        "downloads": 40463,
         "url": "https://huggingface.co/baidu/Unlimited-SVG",
         "tags": [
           "transformers",
@@ -357,47 +310,47 @@
       {
         "name": "mksglu/context-mode",
         "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL",
-        "stars": 37944,
-        "stars_today": 1274,
-        "forks": 2760,
+        "stars": 38621,
+        "stars_today": 1067,
+        "forks": 2753,
         "language": "JavaScript",
         "url": "https://github.com/mksglu/context-mode"
       },
       {
-        "name": "zed-industries/gpui",
-        "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-        "stars": 6029,
-        "stars_today": 649,
-        "forks": 591,
-        "language": "Rust",
-        "url": "https://github.com/zed-industries/gpui"
+        "name": "DietrichGebert/ponytail",
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev",
+        "stars": 211472,
+        "stars_today": 1323,
+        "forks": 12665,
+        "language": "JavaScript",
+        "url": "https://github.com/DietrichGebert/ponytail"
       },
       {
-        "name": "langbot-app/LangBot",
-        "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Sla",
-        "stars": 23945,
-        "stars_today": 927,
-        "forks": 2550,
-        "language": "Python",
-        "url": "https://github.com/langbot-app/LangBot"
+        "name": "cloudflare/security-audit-skill",
+        "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable f",
+        "stars": 86762,
+        "stars_today": 835,
+        "forks": 6298,
+        "language": "JavaScript",
+        "url": "https://github.com/cloudflare/security-audit-skill"
       },
       {
-        "name": "BaaRai/ARTEX",
-        "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin",
-        "stars": 39289,
-        "stars_today": 1090,
-        "forks": 14379,
-        "language": "Go",
-        "url": "https://github.com/BaaRai/ARTEX"
+        "name": "twobirdsfly/Hentai-Park",
+        "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client f",
+        "stars": 11233,
+        "stars_today": 1651,
+        "forks": 1408,
+        "language": "TypeScript",
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
       },
       {
-        "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-        "desc": "",
-        "stars": 2200,
-        "stars_today": 108,
-        "forks": 912,
-        "language": "Lua",
-        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+        "name": "koala73/worldmonitor",
+        "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, co",
+        "stars": 93920,
+        "stars_today": 606,
+        "forks": 14862,
+        "language": "TypeScript",
+        "url": "https://github.com/koala73/worldmonitor"
       }
     ],
     "openrouter_ranking": [
@@ -406,7 +359,7 @@
         "slug": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash",
         "org": "deepseek",
-        "total_tokens": 14679833700296,
+        "total_tokens": 14679833957247,
         "total_tokens_str": "14.7T",
         "api_calls": 0,
         "change": -9.9,
@@ -505,13 +458,13 @@
         "slug": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek V4 Flash 0423",
         "org": "deepseek",
-        "total_tokens": 441245388611,
+        "total_tokens": 441245459232,
         "total_tokens_str": "441B",
         "api_calls": 0,
         "change": -18.1,
         "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
       }
     ],
-    "hf_summary": "Qwen4多模态霸榜且GGUF量化变体泛滥 社区重部署轻原创"
+    "hf_summary": "Qwen4多模态衍生版本霸榜 开源社区围绕基座模型快速二次开发生态活跃"
   }
 }
