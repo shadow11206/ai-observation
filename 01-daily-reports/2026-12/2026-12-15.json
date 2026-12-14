@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-15",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "GPT-6.3 Astra 发布 48 小时：3D 建模与视频生成能力引发行业震动",
+      "finding": "OpenAI 新旗舰模型 GPT-6.3 Astra 上线仅两天，开发者实测显示其 3D 建模和动画生成能力远超预期。有用户花 1.75 美元、等待约 10 分钟就生成了结构完整的 3D 霸王龙模型，而竞品 Claude Fable 5.2 完成同样任务耗时近 2 小时、消耗 1469 万 token。",
+      "key_data": [
+        "1.75 美元生成 3D 模型",
+        "耗时 10 分钟",
+        "竞品耗时 1 小时 45 分",
+        "消耗 1469 万 token"
+      ],
+      "judgment": "这是模型能力从文本/代码向 3D 内容生产的关键跨越。对 3D 建模、游戏资产、动画制作行业是直接冲击——成本和时间被压缩两个数量级，传统 3D 外包和建模工具市场将面临重新定价。",
+      "confidence": 4,
+      "source": "Simon Willison / 极客公园",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "rank": 2,
+      "title": "AI 生成的文本量已达人类公开互联网的每 15 天一份",
+      "finding": "研究机构 sid.ai 测算，当前大模型每天产出的文本总量相当于人类公开互联网全部内容的十五分之一，即每 15 天就“写”出一个完整的公开互联网。该数据在 Hacker News 引发 430 分、283 条评论的热议。",
+      "key_data": [
+        "每 15 天一个互联网",
+        "HN 430 分",
+        "283 条评论"
+      ],
+      "judgment": "这是 AI 内容泛滥从定性讨论进入定量测量的标志性数据。对搜索、内容平台、数据标注和模型训练方都是警钟——互联网的“人类语料”正在被 AI 产出稀释，未来训练数据的稀缺性和真实性验证将成为核心竞争力。",
+      "confidence": 3,
+      "source": "Hacker News / sid.ai",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    },
+    {
+      "rank": 3,
+      "title": "针对 AI Agent 的恶意攻击活动“AI Hulud”正在扩散",
+      "finding": "安全公司 air.security 披露一起名为“AI Hulud”的活跃恶意活动，专门针对 AI Agent 进行攻击。该帖在 Hacker News 获得 104 分和 72 条评论，显示安全社区高度关注。",
+      "key_data": [
+        "AI Hulud 恶意活动",
+        "针对 AI Agent",
+        "HN 104 分"
+      ],
+      "judgment": "Agent 安全从理论风险变成正在发生的攻击面。所有部署自主 Agent 的团队需要立即审视权限边界和沙箱隔离——Agent 能调用工具、读写文件、执行代码，一旦被劫持，破坏力远超传统聊天机器人。",
+      "confidence": 3,
+      "source": "Hacker News / air.security",
+      "url": "https://www.air.security/blog-posts/ai-hulud"
+    },
+    {
+      "rank": 4,
+      "title": "Google 推出 Gemini Agent，正面迎战 Meta 的 Muse 和 Instinct",
+      "finding": "Google 发布全新 Gemini Agent，在美国、加拿大、澳大利亚和韩国上线，免费使用。产品采用连续对话线程设计，能在用户提问前主动“拍肩膀”提醒，被 Wired 称为“传统聊天机器人时代的终结”。",
+      "key_data": [
+        "免费使用",
+        "4 国首发",
+        "主动提醒",
+        "连续线程"
+      ],
+      "judgment": "大厂 Agent 竞争进入“主动式”阶段——从被动问答转向主动感知和介入。这对产品经理意味着交互范式正在改变：Agent 的触发时机、打扰频率和信任建立将成为新的设计核心。",
+      "confidence": 4,
+      "source": "TechCrunch / Wired",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+      "rank": 5,
+      "title": "Anthropic 调研近 50 万 Claude 用户：最大诉求竟是 AI 安全",
+      "finding": "Anthropic 对 490,074 名 Claude 和 Claude Code 用户进行调研，询问 AI 对生活的影响及对公司的期望。结果显示用户最核心的诉求是 AI 安全，而非新功能或更低价格。",
+      "key_data": [
+        "49 万用户调研",
+        "最大诉求是安全",
+        "覆盖 Claude Code"
+      ],
+      "judgment": "用户把安全放在功能之前，说明 AI 产品的信任门槛正在抬高。对 Anthropic 是品牌资产，对竞品是压力——安全叙事从合规成本变成产品差异化卖点，尤其在 Agent 自主性越来越强的当下。",
+      "confidence": 4,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "ArXiv cs.AI",
+      "title": "Anthropic 用 Lean 自主形式化费马大定理，研究质疑中间步骤语义保真度",
+      "finding": "一篇论文审计了 Anthropic 用 Lean 对费马大定理进行大规模自主形式化的过程，指出除了证明正确性外，中间形式化对象是否真正代表数学含义同样值得追问。",
+      "key_data": [
+        "费马大定理",
+        "Lean 形式化",
+        "语义保真度审计"
+      ],
+      "judgment": "AI 做数学证明的“正确”不等于“有意义”，形式化验证的可靠性边界需要重新定义。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.17398",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "研究提出“携带证明的假设检验”：让 AI 输出可认证的统计推断",
+      "finding": "论文提出一种新框架，利用 Lean 等形式化技术让 AI 生成的统计推断附带可机械验证的证明，从而确保结论的可靠性。",
+      "key_data": [
+        "携带证明的假设检验",
+        "Lean 形式化",
+        "可认证统计推断"
+      ],
+      "judgment": "AI 做数据分析的可信度问题有了新解法，金融、医疗等高风险场景值得关注。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.17446",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "RAG 评估新视角：答案正确不等于证据来源可靠",
+      "finding": "研究指出 RAG 系统仅用检索性能和答案正确性评估存在盲区——正确答案可能来自错误或无关的证据来源，需要将答案正确性与证据溯源解耦评估。",
+      "key_data": [
+        "答案正确性",
+        "证据溯源",
+        "RAG 评估盲区"
+      ],
+      "judgment": "企业 RAG 部署需要升级评估体系，否则“答对了但依据错了”会埋下合规隐患。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.17422",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "LLM 作为自动化交易策略生成器：可执行且可解释",
+      "finding": "论文探索用大模型将大规模数据集转化为既可执行又可解释的交易策略，在有限模型能力和巨大设计空间下取得进展。",
+      "key_data": [
+        "自动化交易策略",
+        "可执行可解释",
+        "LLM 生成"
+      ],
+      "judgment": "金融量化领域是 LLM 落地的高价值场景，但可解释性仍是监管过关的关键。",
+      "confidence": 2,
+      "url": "https://arxiv.org/abs/2612.17405",
+      "importance": 2
+    }
+  ],
+  "company_product": [
+    {
+      "source": "Simon Willison",
+      "title": "shot-scraper 新增视频功能，帮 Agent 录制自己的工作过程",
+      "finding": "Simon Willison 为 shot-scraper 命令行工具新增 video 命令，让 AI Agent 可以自动录制自己操作过程的视频，作为 Datasette Advent 第 13 天的内容发布。",
+      "key_data": [
+        "shot-scraper video",
+        "Agent 自录过程",
+        "开源 CLI 工具"
+      ],
+      "judgment": "Agent 可观测性工具链在补齐，录制工作过程对调试和审计 Agent 行为很实用。",
+      "confidence": 4,
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "importance": 2
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "医生时薪 500 美元训练自己的 AI 克隆体",
+      "finding": "制药公司每年花数十亿美元请医生做市场调研，一批创业公司正用 AI 克隆医生来替代这一环节，医生被付费录制自己的 AI 分身，时薪高达 500 美元。",
+      "key_data": [
+        "时薪 500 美元",
+        "AI 医生克隆",
+        "替代市场调研"
+      ],
+      "judgment": "专业知识的“数字化分身”成为新商业模式，专家时间被产品化，医疗营销链条将被重构。",
+      "confidence": 4,
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "importance": 3
+    },
+    {
+      "source": "Hacker News / Kidscreen",
+      "title": "年轻观众对 AI 生成内容正在失去兴趣",
+      "finding": "一份报告显示年轻观众对 AI 制作内容的兴趣快速下降，该帖在 Hacker News 获得 557 分，成为当日最高分讨论之一。",
+      "key_data": [
+        "年轻观众流失",
+        "HN 557 分",
+        "AI 内容疲劳"
+      ],
+      "judgment": "AI 内容供给过剩正在引发审美疲劳，内容平台需要重新思考“AI 生成”标签的价值。",
+      "confidence": 3,
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ",
+      "title": "谷歌开源 ABFS，加速大型 Git 仓库开发",
+      "finding": "Google 开源 ABFS 项目，旨在帮助大型 Git 仓库加速开发流程，面向 AI 时代的代码协作场景。",
+      "key_data": [
+        "Google 开源",
+        "ABFS",
+        "大型 Git 仓库加速"
+      ],
+      "judgment": "AI 编程工具普及后代码仓库规模膨胀，基础设施层需要配套升级，开发者可关注。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo",
+      "importance": 2
+    },
+    {
+      "source": "极客公园",
+      "title": "AI 短剧《持械入宋》全网播放破 180 亿，6 个非科班创作者远程协作",
+      "finding": "AI 短剧《持械入宋》由 6 个分散全国各地、从未见过面的非科班创作者完成，全网播放量突破 180 亿，AI 剧已成为短剧行业绕不开的主角。",
+      "key_data": [
+        "播放量 180 亿",
+        "6 人远程协作",
+        "非科班创作者"
+      ],
+      "judgment": "AI 影像生产门槛被彻底拉平，内容行业的竞争从“谁能拍”转向“谁有好故事”。",
+      "confidence": 3,
+      "url": "http://www.geekpark.net/news/375370",
+      "importance": 3
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Simon Willison",
+      "level": "L1",
+      "quote": "GPT-6.3 Astra 上线仅 48 小时，其 2D 和 3D 动画能力已成为最令人印象深刻的功能之一——这不是渐进式改进，而是能力品类的扩展。",
+      "source": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "AI Agent 安全攻击面与防御体系",
+      "reason": "AI Hulud 恶意活动正在扩散，Agent 权限边界和沙箱隔离成为部署刚需，值得系统研究。",
+      "priority": "high"
+    },
+    {
+      "topic": "GPT-6.3 Astra 的 3D/视频生成能力对内容产业链的冲击",
+      "reason": "成本和时间被压缩两个数量级，3D 建模、游戏资产、动画外包市场面临重新定价。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI 生成内容泛滥对训练数据生态的长期影响",
+      "reason": "每 15 天产出一个互联网的文本量，人类语料稀释和真实性验证将成为模型竞争新维度。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "GPT-6.3 引爆 3D 生成，Agent 安全警报拉响",
+  "summary_paragraph": "今天最值得关注的是 GPT-6.3 Astra 上线 48 小时后的能力外溢——1.75 美元、10 分钟生成完整 3D 模型，直接把 3D 内容生产的成本和时间压缩了两个数量级，3D 建模和动画外包行业面临重新定价。与此同时，针对 AI Agent 的恶意攻击活动“AI Hulud”正在扩散，Agent 安全从理论风险变成现实威胁；Google 推出主动式 Gemini Agent 迎战 Meta，大厂 Agent 竞争进入“主动感知”阶段。另一组值得警惕的数据是 AI 每 15 天就产出一个公开互联网的文本量，人类语料正在被稀释。Anthropic 近 50 万用户调研显示，用户最大诉求是安全而非功能——信任正在成为 AI 产品的新门槛。",
+  "snapshot": {
+    "date": "2026-12-15",
+    "hf_trending": [
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 9490,
+        "downloads": 313071,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 1469,
+        "downloads": 0,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "short_name": "Qwen4-35B-A3B-GGUF",
+        "likes": 3818,
+        "downloads": 30442817,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 3549,
+        "downloads": 11152849,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "safetensors",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 2128,
+        "downloads": 4500767,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ideogram-ai/Ideogram-4.6-dev",
+        "short_name": "Ideogram-4.6-dev",
+        "likes": 1058,
+        "downloads": 7358,
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "image-to-image"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "short_name": "cohere-transcribe-2.0",
+        "likes": 998,
+        "downloads": 29947,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "cohere_asr_v2"
+        ],
+        "pipeline_tag": "automatic-speech-recognition",
+        "label": "语音识别",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "short_name": "Nanbeige4.3-3B",
+        "likes": 1481,
+        "downloads": 12974,
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "nanbeige"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "heygen-com/hyperframes",
+        "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code,",
+        "stars": 103518,
+        "stars_today": 2731,
+        "forks": 9822,
+        "language": "TypeScript",
+        "url": "https://github.com/heygen-com/hyperframes"
+      },
+      {
+        "name": "mksglu/context-mode",
+        "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL",
+        "stars": 40089,
+        "stars_today": 1524,
+        "forks": 2771,
+        "language": "JavaScript",
+        "url": "https://github.com/mksglu/context-mode"
+      },
+      {
+        "name": "abhinavxd/libredesk",
+        "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Inte",
+        "stars": 4779,
+        "stars_today": 773,
+        "forks": 640,
+        "language": "Go",
+        "url": "https://github.com/abhinavxd/libredesk"
+      },
+      {
+        "name": "horizon-rust/horizon",
+        "desc": "Minecraft 26.3 rewritten in Rust.",
+        "stars": 12588,
+        "stars_today": 131,
+        "forks": 2458,
+        "language": "Rust",
+        "url": "https://github.com/horizon-rust/horizon"
+      },
+      {
+        "name": "openai/skills",
+        "desc": "Skills Catalog for Codex",
+        "stars": 29744,
+        "stars_today": 185,
+        "forks": 2165,
+        "language": "Python",
+        "url": "https://github.com/openai/skills"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 12803976550677,
+        "total_tokens_str": "12.8T",
+        "api_calls": 0,
+        "change": -12.8,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "meta/muse-ember-1.1:free",
+        "name": "Muse Ember 1.1 (free)",
+        "org": "meta",
+        "total_tokens": 3454736656815,
+        "total_tokens_str": "3.5T",
+        "api_calls": 0,
+        "change": -2.2,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
+      },
+      {
+        "rank": 3,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1619222714905,
+        "total_tokens_str": "1.6T",
+        "api_calls": 0,
+        "change": 14.0,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 4,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1038241745554,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": 10.0,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 5,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 968750100761,
+        "total_tokens_str": "969B",
+        "api_calls": 0,
+        "change": -28.3,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 6,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 776188295221,
+        "total_tokens_str": "776B",
+        "api_calls": 0,
+        "change": 1.9,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 7,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 495260737827,
+        "total_tokens_str": "495B",
+        "api_calls": 0,
+        "change": -68.1,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 8,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 494076601003,
+        "total_tokens_str": "494B",
+        "api_calls": 0,
+        "change": -4.6,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 9,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 458736992666,
+        "total_tokens_str": "459B",
+        "api_calls": 0,
+        "change": 7.4,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 10,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 450701038204,
+        "total_tokens_str": "451B",
+        "api_calls": 0,
+        "change": 2.1,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      }
+    ],
+    "hf_summary": "Qwen4多模态衍生霸榜，开源生态转向微调与量化分发"
+  }
+}
