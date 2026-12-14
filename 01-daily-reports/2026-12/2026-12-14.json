@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-14",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "OpenAI 内部模型用 21 页论文证明 π 与 e 代数独立，百年数学难题被 AI 攻克",
+      "finding": "OpenAI 的内部模型完成了一项悬置百年的数学证明：π 和 e 这两个最著名的常数在代数意义上相互独立。整个证明只用了 21 页，此前人类数学家一直未能给出完整证明。",
+      "key_data": [
+        "21 页证明",
+        "百年悬置难题",
+        "π 与 e 代数独立",
+        "OpenAI 内部模型"
+      ],
+      "judgment": "这是 AI 从「辅助工具」迈向「原创知识生产者」的标志性事件。数学证明是检验推理能力的终极试金石，如果模型能独立完成人类百年未解的证明，意味着 AI 在形式推理领域已跨过临界点，对基础科学研究的组织方式将产生实质冲击。",
+      "confidence": 4,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516837.html"
+    },
+    {
+      "rank": 2,
+      "title": "GPT-6.3 Astra 上线 48 小时：视频创作与 3D 建模能力被评「野兽级」",
+      "finding": "OpenAI 新模型 GPT-6.3 Astra 正式开放仅两天，其实时生成 2D/3D 动画和视频的能力就让一线开发者感到震惊。Simon Willison 实测后称其为「beast」，认为这是目前最令人印象深刻的模型能力之一。",
+      "key_data": [
+        "上线仅 48 小时",
+        "2D/3D 动画生成",
+        "视频创作",
+        "Simon Willison 实测"
+      ],
+      "judgment": "视频和 3D 生成正在从「演示品」变成「可用工具」，这对 Runway、Pika、Luma 等垂直视频生成公司构成直接压力。模型厂商把多模态生成能力收进通用模型，垂直工具必须靠工作流深度和行业定制来防守。",
+      "confidence": 4,
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "rank": 3,
+      "title": "研究显示 AI 每 15 天产出相当于整个公开互联网的文本量",
+      "finding": "一项研究测算，当前大模型生成的文本总量增速惊人——每 15 天产出的内容就相当于人类积累的整个公开互联网文本量。这意味着互联网上的内容构成正在被 AI 输出快速稀释。",
+      "key_data": [
+        "每 15 天=一个公开互联网",
+        "352 分 HN 热帖",
+        "235 条讨论"
+      ],
+      "judgment": "这是训练数据飞轮面临「近亲繁殖」风险的量化证据。未来模型训练数据的清洗、溯源和合成数据配比将成为核心竞争力，同时搜索引擎和内容平台需要重新设计「人类内容」的识别与权重机制。",
+      "confidence": 3,
+      "source": "Hacker News / sid.ai",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    },
+    {
+      "rank": 4,
+      "title": "Anthropic 调研近 50 万 Claude 用户：最大诉求竟是 AI 安全",
+      "finding": "Anthropic 向 490,074 名 Claude 和 Claude Code 用户发起调研，询问 AI 对生活的影响以及他们对公司的期待。结果显示，用户最关心的不是功能，而是 AI 安全。",
+      "key_data": [
+        "49 万用户调研",
+        "最大诉求是安全",
+        "覆盖 Claude Code 用户"
+      ],
+      "judgment": "这个结果反直觉但有信号价值：重度用户越深入使用 AI，越意识到失控风险。对 Anthropic 来说这是品牌护城河，对竞品来说意味着「安全叙事」正在从合规成本变成用户获取手段。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "rank": 5,
+      "title": "量子位智库发布 2026 年度 AI 十大趋势：「如何组织智能」成核心命题",
+      "finding": "量子位智库年度盘点指出，2026 年 AI 行业的关键问题已从「模型能力有多强」转向「如何组织智能」——即多 Agent 协作、系统级编排和工程化落地成为主战场。",
+      "key_data": [
+        "十大趋势",
+        "组织智能成关键命题",
+        "2026 年度盘点"
+      ],
+      "judgment": "这个判断与 AICon 上多场「企业 Agent 生产化」议题相互印证：行业叙事已从模型军备竞赛切换到系统工程能力。对产品经理而言，Agent 编排、治理和可观测性将是明年最稀缺的技能。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516918.html"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "Wired AI",
+      "title": "Google Nano Banana 3 实测：AI 图像编辑进入「手术级」时代",
+      "finding": "Google 最新图像模型 Nano Banana 3 支持精确调整光照、分离图层、精准编辑文字，合成修改几乎无法用肉眼分辨。Wired 记者实测后认为 AI 编辑时代正式到来。",
+      "key_data": [
+        "图层分离编辑",
+        "光照精确调整",
+        "文字手术级修改"
+      ],
+      "judgment": "图像真实性验证将成刚需，内容溯源和 C2PA 类标准会加速落地。",
+      "confidence": 4,
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "importance": 4
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "openJiuwen CoRSI 发布 FAST-Evolve：三权分立理念刷新算法进化多项 SOTA",
+      "finding": "openJiuwen 团队提出「三权分立」的算法进化框架 FAST-Evolve，在多项基准上刷新 SOTA。核心思路是把算法搜索、评估与治理分离，提升进化过程的稳定性。",
+      "key_data": [
+        "三权分立框架",
+        "多项 SOTA",
+        "FAST-Evolve"
+      ],
+      "judgment": "算法自进化是通往持续学习的关键路径，值得关注其工程可复现性。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&utm_medium=article",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "研究发现俄罗斯方块类游戏可干扰 AI 网络攻击",
+      "finding": "研究者发现，类似俄罗斯方块的游戏机制能有效干扰 AI 驱动的网络攻击行为，为对抗 AI 攻击提供了非常规思路。",
+      "key_data": [
+        "游戏干扰攻击",
+        "对抗 AI 网络攻击"
+      ],
+      "judgment": "AI 攻防进入博弈新阶段，防御方开始利用模型行为弱点做文章。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "importance": 2
+    }
+  ],
+  "company_product": [
+    {
+      "source": "量子位",
+      "title": "商汤大装置采用异构混推方案，性价比最高达海外主流方案 3 倍",
+      "finding": "商汤大装置宣善明在 MEET2027 上披露，通过异构混合推理方案，其算力性价比最高可达海外主流方案的 3 倍。算力供给的底层逻辑正在从「堆卡」转向「调度效率」。",
+      "key_data": [
+        "性价比 3 倍",
+        "异构混推",
+        "算力调度效率"
+      ],
+      "judgment": "国产算力突围路径从制程转向系统优化，推理成本战将更激烈。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "昆仑万维方汉：中国短剧正成为全球第四大视听形态",
+      "finding": "昆仑万维方汉在 MEET2027 表示，中国短剧正在成为全球第四大视听内容形态，并称「AI 时代的奈飞正在冉冉升起」。AI 正在重塑短剧的生产与分发链条。",
+      "key_data": [
+        "全球第四大视听形态",
+        "AI 时代奈飞",
+        "短剧出海"
+      ],
+      "judgment": "AI 内容生成最先规模化的商业场景可能是短剧而非电影，值得关注。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/516815.html",
+      "importance": 2
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "CircleCI 扩展智能测试能力，降低 CI/CD 成本加速 AI 驱动开发",
+      "finding": "CircleCI 扩展其智能测试功能，通过 AI 优化测试选择与执行，降低持续集成/交付成本，加速 AI 驱动的开发流程。",
+      "key_data": [
+        "智能测试",
+        "降低 CI/CD 成本",
+        "AI 驱动开发"
+      ],
+      "judgment": "AI 正在渗透软件交付流水线，测试环节是下一个被重构的工程节点。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "importance": 2
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "苹果或于 2027 年推出智能眼镜及多款 iPhone",
+      "finding": "报道称苹果将在 iPhone 二十周年之际推出智能眼镜和一系列新 iPhone，AI 硬件布局可能成为其下一个增长点。",
+      "key_data": [
+        "2027 年",
+        "智能眼镜",
+        "iPhone 20 周年"
+      ],
+      "judgment": "苹果 AI 硬件入场偏晚，但生态整合能力仍是最大变量。",
+      "confidence": 2,
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Simon Willison",
+      "level": "L1",
+      "quote": "GPT-6.3 Astra 开放仅 48 小时，但其 2D/3D 动画与视频生成能力已堪称「野兽级」，是目前最令人印象深刻的能力之一。",
+      "source": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "person": "方汉（昆仑万维）",
+      "level": "L3",
+      "quote": "中国短剧正在成为全球第四大视听形态，AI 时代的奈飞正在冉冉升起。",
+      "source": "https://www.qbitai.com/2026/12/516815.html"
+    },
+    {
+      "person": "宣善明（商汤）",
+      "level": "L1",
+      "quote": "大模型竞争主战场上，算力供给的底层逻辑正在发生偏移，异构混推的性价比最高可达海外主流方案的 3 倍。",
+      "source": "https://www.qbitai.com/2026/12/516849.html"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "AI 原创数学证明的能力边界与验证方法",
+      "reason": "若模型能独立完成百年难题证明，需弄清其推理链条的可验证性与泛化范围。",
+      "priority": "high"
+    },
+    {
+      "topic": "通用模型吞噬视频/3D 生成对垂直工具的影响",
+      "reason": "GPT-6.3 Astra 与 Nano Banana 3 同时冲击垂直生成工具，格局可能重排。",
+      "priority": "high"
+    },
+    {
+      "topic": "企业 Agent 生产化的异构运行与统一治理",
+      "reason": "AICon 多场议题指向同一痛点，是明年落地成败的关键工程问题。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "AI 从工具走向知识生产者",
+  "summary_paragraph": "今天最重要的信号是 AI 开始产出原创知识：OpenAI 内部模型用 21 页证明攻克百年数学难题，标志着形式推理跨过临界点。与此同时，GPT-6.3 Astra 上线两天即展现野兽级视频与 3D 生成能力，Google Nano Banana 3 把图像编辑推向手术级精度，通用模型正在吞噬垂直生成工具的生存空间。另一面，研究显示 AI 每 15 天产出相当于整个公开互联网的文本量，训练数据近亲繁殖风险被量化。行业叙事也在切换——量子位年度趋势与 AICon 议题共同指向「如何组织智能」，Agent 编排与治理成为新主战场。",
+  "snapshot": {
+    "date": "2026-12-14",
+    "hf_trending": [
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 9307,
+        "downloads": 290818,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 2091,
+        "downloads": 4099129,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "short_name": "Qwen4-35B-A3B-GGUF",
+        "likes": 3766,
+        "downloads": 28462711,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 3467,
+        "downloads": 10046735,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "safetensors",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ideogram-ai/Ideogram-4.6-dev",
+        "short_name": "Ideogram-4.6-dev",
+        "likes": 1013,
+        "downloads": 6432,
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "image-to-image"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "CohereLabs/cohere-transcribe-2.0",
+        "short_name": "cohere-transcribe-2.0",
+        "likes": 973,
+        "downloads": 26424,
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "cohere_asr_v2"
+        ],
+        "pipeline_tag": "automatic-speech-recognition",
+        "label": "语音识别",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Nanbeige/Nanbeige4.3-3B",
+        "short_name": "Nanbeige4.3-3B",
+        "likes": 1381,
+        "downloads": 10420,
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "nanbeige"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "short_name": "ACE-Music-V1-Flash",
+        "likes": 607,
+        "downloads": 3428,
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "tags": [
+          "ace-music",
+          "safetensors",
+          "music"
+        ],
+        "pipeline_tag": "text-to-audio",
+        "label": "Text To Audio",
+        "card_desc": "",
+        "trend": "new"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "mksglu/context-mode",
+        "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL",
+        "stars": 39161,
+        "stars_today": 1059,
+        "forks": 2785,
+        "language": "JavaScript",
+        "url": "https://github.com/mksglu/context-mode"
+      },
+      {
+        "name": "DietrichGebert/ponytail",
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you nev",
+        "stars": 212071,
+        "stars_today": 1316,
+        "forks": 12791,
+        "language": "JavaScript",
+        "url": "https://github.com/DietrichGebert/ponytail"
+      },
+      {
+        "name": "cloudflare/security-audit-skill",
+        "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable f",
+        "stars": 87078,
+        "stars_today": 820,
+        "forks": 6392,
+        "language": "JavaScript",
+        "url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      {
+        "name": "twobirdsfly/Hentai-Park",
+        "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client f",
+        "stars": 11893,
+        "stars_today": 1646,
+        "forks": 1535,
+        "language": "TypeScript",
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, co",
+        "stars": 94224,
+        "stars_today": 604,
+        "forks": 14963,
+        "language": "TypeScript",
+        "url": "https://github.com/koala73/worldmonitor"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 12803976550677,
+        "total_tokens_str": "12.8T",
+        "api_calls": 0,
+        "change": -12.8,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "meta/muse-ember-1.1:free",
+        "name": "Muse Ember 1.1 (free)",
+        "org": "meta",
+        "total_tokens": 3454736656815,
+        "total_tokens_str": "3.5T",
+        "api_calls": 0,
+        "change": -2.2,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
+      },
+      {
+        "rank": 3,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1619222714905,
+        "total_tokens_str": "1.6T",
+        "api_calls": 0,
+        "change": 14.0,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 4,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1038241745554,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": 10.0,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 5,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 968750100761,
+        "total_tokens_str": "969B",
+        "api_calls": 0,
+        "change": -28.3,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 6,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 776188295221,
+        "total_tokens_str": "776B",
+        "api_calls": 0,
+        "change": 1.9,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 7,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 495260737827,
+        "total_tokens_str": "495B",
+        "api_calls": 0,
+        "change": -68.1,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 8,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 494076601003,
+        "total_tokens_str": "494B",
+        "api_calls": 0,
+        "change": -4.6,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 9,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 458736992666,
+        "total_tokens_str": "459B",
+        "api_calls": 0,
+        "change": 7.4,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 10,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 450701038204,
+        "total_tokens_str": "451B",
+        "api_calls": 0,
+        "change": 2.1,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      }
+    ],
+    "hf_summary": "Qwen4多模态衍生霸榜 开源社区加速二次微调与量化落地"
+  }
+}
