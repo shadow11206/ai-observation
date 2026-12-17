@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-17",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "亚马逊发布 1.1 万亿参数开放权重智能体模型 Ergo",
+      "finding": "亚马逊推出名为 Ergo 的超大规模开放权重模型，参数规模达到 1.1 万亿，主打智能体（Agent）能力。这是目前公开可查的最大开放权重模型之一，直接对标闭源旗舰。",
+      "key_data": [
+        "1.1 万亿参数",
+        "开放权重",
+        "智能体专用",
+        "亚马逊出品"
+      ],
+      "judgment": "这是开放权重阵营的一次重量级加码。对开发者意味着多了一个可自托管、可微调的顶级基座选项；对闭源厂商意味着价格和生态壁垒会被进一步压缩。企业级 Agent 的落地成本可能因此显著下降。",
+      "confidence": 3,
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article"
+    },
+    {
+      "rank": 2,
+      "title": "DeepSeek 新 Flash 模型在编程基准上击败 Sonnet 5.5 与 GPT-6 Astra",
+      "finding": "第三方评测平台 Requesty 发布的编程基准显示，DeepSeek 新一代 Flash 模型在代码任务上超过了 Anthropic 的 Sonnet 5.5 和 OpenAI 的 GPT-6 Astra。该结果在 Hacker News 引发 200 多分讨论。",
+      "key_data": [
+        "编程基准第一",
+        "击败 Sonnet 5.5",
+        "击败 GPT-6 Astra",
+        "HN 212 分"
+      ],
+      "judgment": "如果结果可复现，这标志着开源/低价模型在编程这一最高价值场景上首次全面追平闭源旗舰。对 AI Coding 产品是直接利好——成本结构会重构；对闭源厂商则是定价权的正面挑战。需警惕单一基准的偏差，但信号足够强。",
+      "confidence": 3,
+      "source": "Hacker News / Requesty",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    },
+    {
+      "rank": 3,
+      "title": "谷歌发布首个前沿网络安全专用模型 Titanium",
+      "finding": "Google DeepMind 推出 Titanium，这是谷歌第一个专门面向网络安全的 frontier 模型，官方称已用于帮助研究人员发现关键系统中的零日漏洞。",
+      "key_data": [
+        "首个网络安全专用模型",
+        "发现零日漏洞",
+        "DeepMind 出品"
+      ],
+      "judgment": "垂直领域专用 frontier 模型开始成建制出现，安全是最先被攻克的场景之一。这意味着通用模型「一招通吃」的叙事在专业领域出现裂缝，也意味着攻防双方的能力差距会被 AI 重新拉开。安全团队需要重新评估威胁模型。",
+      "confidence": 4,
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+      "rank": 4,
+      "title": "前 OpenAI 与 Anthropic 研究员指控两家公司为竞争压低安全标准",
+      "finding": "多名前 OpenAI 和 Anthropic 研究员提交宣誓证词，质疑商业压力、员工财务激励和激烈竞争是否削弱了两家公司的安全承诺。",
+      "key_data": [
+        "宣誓证词",
+        "商业压力",
+        "安全标准争议",
+        "两家头部实验室"
+      ],
+      "judgment": "这是 AI 安全叙事从「理念之争」转向「法律与监管证据」的关键一步。对行业意味着安全承诺将越来越难靠自我声明维持，第三方审计和监管介入会加速。对产品经理而言，供应商的安全合规材料将变成采购必查项。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "rank": 5,
+      "title": "研究：机器人流量首次超过人类，互联网进入「非人主导」时代",
+      "finding": "MIT Technology Review 援引数据称，互联网上的机器人流量已首次超过人类流量。文章指出网络从未如此繁忙，却也从未如此「孤独」。",
+      "key_data": [
+        "机器人流量首超人类",
+        "互联网流量拐点",
+        "AI 生成内容激增"
+      ],
+      "judgment": "这是互联网基础设施的一个历史性拐点。对做搜索、内容分发、广告和风控的产品团队意味着：流量真实性、内容溯源、反爬与反 AI 生成将成为核心能力，而非边缘功能。数据生态的信任成本会系统性上升。",
+      "confidence": 4,
+      "source": "MIT Technology Review AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms/"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "Latent Space (Swyx)",
+      "title": "GPT-6.3 长文档处理能力引发热议：20 分钟啃完四份文档",
+      "finding": "AINews 报道 GPT-6.3 在长文档理解上表现突出，20 分钟内处理四份文档，讨论焦点在于「漏掉几页会发生什么」。",
+      "key_data": [
+        "GPT-6.3",
+        "20 分钟 4 份文档",
+        "长文档理解"
+      ],
+      "judgment": "长上下文从「能塞进去」转向「能真正读懂」，是文档类 Agent 的关键门槛。",
+      "confidence": 3,
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "importance": 4
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "研究：思维链可监控性并不因模型依赖 CoT 而得到保证",
+      "finding": "论文指出，模型依赖思维链推理并不等于监控者能可靠判断其是否在做不当行为，CoT 可监控性假设需要重新审视。",
+      "key_data": [
+        "CoT 可监控性",
+        "安全监控假设",
+        "对齐研究"
+      ],
+      "judgment": "对安全团队是警示：不能把 CoT 当作可靠的审计通道。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.22997",
+      "importance": 4
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "SkillRefiner：从历史 Agent 轨迹中离线提炼技能",
+      "finding": "该方法通过离线分析 Agent 的历史执行轨迹来改进技能指令，而非依赖在线试错生成新技能。",
+      "key_data": [
+        "离线技能提炼",
+        "Agent 轨迹",
+        "无需在线试错"
+      ],
+      "judgment": "Agent 技能沉淀开始工程化，长期看会降低 Agent 调优成本。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.22969",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "研究：计算机操作 Agent 的「任务完成」与「界面理解」应解耦评估",
+      "finding": "论文指出任务完成度与视觉界面控制是相关但不同的目标，Agent 失败时需区分是理解问题还是执行问题。",
+      "key_data": [
+        "CUA 评测",
+        "任务完成 vs 界面理解",
+        "失败归因"
+      ],
+      "judgment": "为 Computer-Use Agent 提供了更细的评测框架，利于定位瓶颈。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.22981",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.LG",
+      "title": "DLSP：为自回归 Transformer 引入深度潜在状态传播",
+      "finding": "论文提出一种双宽度 Prelude-Core-Coda 架构，在自回归 Transformer 中传递连续潜在状态。",
+      "key_data": [
+        "潜在状态传播",
+        "自回归架构",
+        "双宽度设计"
+      ],
+      "judgment": "架构层探索仍在继续，短期难落地但值得关注。",
+      "confidence": 2,
+      "url": "https://arxiv.org/abs/2612.23076",
+      "importance": 2
+    }
+  ],
+  "company_product": [
+    {
+      "source": "Google DeepMind Blog",
+      "title": "谷歌发布 Gemini Live 1 与 Gemini Live Duplex 1，推进自然对话",
+      "finding": "DeepMind 推出新一代实时语音对话模型 Gemini Live 1 和 Duplex 1，主打更自然的双向实时对话体验。",
+      "key_data": [
+        "实时语音",
+        "全双工对话",
+        "Gemini Live 1"
+      ],
+      "judgment": "语音交互是下一个入口之争，谷歌在实时对话上补齐短板。",
+      "confidence": 4,
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "importance": 4
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Meta 的 Muse 智能体支持生成图片和视频",
+      "finding": "Meta 的 Muse Agent 现在可以生成图像和视频，并可在 Meta 旗下多个社交应用间分享。",
+      "key_data": [
+        "Muse Agent",
+        "图像+视频生成",
+        "跨应用分享"
+      ],
+      "judgment": "社交平台内嵌生成能力，AI 内容供给会进一步爆发。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "模思智能发布 MOSS-Live 1.1，主打全双工实时交互",
+      "finding": "模思智能推出 MOSS-Live 全双工实时交互系统的新版本 1.1，强调 AI 持续在线能力。",
+      "key_data": [
+        "全双工实时交互",
+        "MOSS-Live 1.1",
+        "持续在线"
+      ],
+      "judgment": "国内实时语音交互赛道升温，与 Gemini Live 形成正面竞争。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "Kiro 从 AI IDE 演进为 Agentic 工程系统",
+      "finding": "InfoQ 报道 Kiro 正从单纯的 AI IDE 扩展为 Agentic 工程系统，试图拓展软件开发的边界。",
+      "key_data": [
+        "AI IDE",
+        "Agentic 工程系统",
+        "Kiro"
+      ],
+      "judgment": "AI Coding 竞争从「补全」转向「工程系统」，赛道定义在变。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "谷歌 Nano Banana 3 拆图层实测不敌国产 RabbitVis",
+      "finding": "量子位实测谷歌 Nano Banana 3 的图像拆图层能力，认为国产 RabbitVis 能拆 122 层且成本低一半。",
+      "key_data": [
+        "拆图层能力",
+        "122 层",
+        "成本低一半"
+      ],
+      "judgment": "图像编辑细分能力上国产模型已有局部领先，值得关注。",
+      "confidence": 2,
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Angie Jones（Agentic AI Foundation VP）",
+      "level": "L1",
+      "quote": "在 Block，约 95% 的 AI 采用率几乎没有提升交付速度。工程师需要自己构建、测试并保障 Agent 的安全，而不是指望工具自动带来效率。",
+      "source": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+    },
+    {
+      "person": "Mira Murati（Thinking Machines 联合创始人）",
+      "level": "L3",
+      "quote": "她谈到了打造开放权重 AI 强者的目标，以及公司更谦逊的融资野心，并回应了外界对她「背叛」OpenAI 的指责。",
+      "source": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"
+    },
+    {
+      "person": "Jeremy Howard（fast.ai）",
+      "level": "L2",
+      "quote": "AI 正在削弱数十年来关于有效解决问题的研究——当答案唾手可得，人们发现问题和定义问题的能力正在退化。",
+      "source": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "开放权重模型对闭源定价体系的冲击",
+      "reason": "亚马逊 1.1 万亿参数 Ergo 与 DeepSeek Flash 编程超越闭源旗舰，需评估成本结构重构。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI 安全承诺的法律化：宣誓证词背后的监管转向",
+      "reason": "前研究员证词可能成为监管与诉讼的关键证据，影响所有头部实验室的合规策略。",
+      "priority": "high"
+    },
+    {
+      "topic": "机器人流量超过人类后的互联网信任基础设施",
+      "reason": "流量真实性、内容溯源、反 AI 生成将重塑搜索、广告与风控的产品设计。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "开放权重反攻，安全承诺遭质疑",
+  "summary_paragraph": "今天最值得注意的信号是开放权重阵营的集体反攻：亚马逊抛出 1.1 万亿参数的 Ergo，DeepSeek 新 Flash 在编程基准上压过 Sonnet 5.5 和 GPT-6 Astra，闭源旗舰的定价权正被正面挑战。与此同时，谷歌用 Titanium 打开了「垂直专用 frontier 模型」的口子，Gemini Live 补齐实时语音短板。另一条暗线是信任危机——前 OpenAI 与 Anthropic 研究员的宣誓证词质疑安全承诺，而机器人流量首次超过人类，意味着互联网的内容真实性与可审计性将成为下一阶段的核心工程问题。",
+  "snapshot": {
+    "date": "2026-12-17",
+    "hf_trending": [
+      {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 3291,
+        "downloads": 44508,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 10184,
+        "downloads": 355962,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 4047,
+        "downloads": 13017502,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "safetensors",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 2370,
+        "downloads": 5044120,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "short_name": "ACE-Music-V1-Flash",
+        "likes": 988,
+        "downloads": 7849,
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "tags": [
+          "ace-music",
+          "safetensors",
+          "music"
+        ],
+        "pipeline_tag": "text-to-audio",
+        "label": "Text To Audio",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "short_name": "Qwen4-35B-A3B-GGUF",
+        "likes": 4149,
+        "downloads": 33426285,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ideogram-ai/Ideogram-4.6-dev",
+        "short_name": "Ideogram-4.6-dev",
+        "likes": 1312,
+        "downloads": 8624,
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "tags": [
+          "diffusers",
+          "safetensors",
+          "image-to-image"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "short_name": "Ideogram-4.6-dev-Comfy",
+        "likes": 1147,
+        "downloads": 409761,
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "tags": [
+          "diffusion-single-file",
+          "comfyui",
+          "ideogram"
+        ],
+        "pipeline_tag": "image-to-image",
+        "label": "Image To Image",
+        "card_desc": "",
+        "trend": "new"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "openai/plugins",
+        "desc": "OpenAI Plugins",
+        "stars": 10161,
+        "stars_today": 620,
+        "forks": 1256,
+        "language": "JavaScript",
+        "url": "https://github.com/openai/plugins"
+      },
+      {
+        "name": "danieldaeschle/rusty-teams",
+        "desc": "A fast, native Microsoft Teams chat client.",
+        "stars": 2638,
+        "stars_today": 825,
+        "forks": 286,
+        "language": "Rust",
+        "url": "https://github.com/danieldaeschle/rusty-teams"
+      },
+      {
+        "name": "heygen-com/hyperframes",
+        "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code,",
+        "stars": 108662,
+        "stars_today": 2118,
+        "forks": 10136,
+        "language": "TypeScript",
+        "url": "https://github.com/heygen-com/hyperframes"
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "stars": 71375,
+        "stars_today": 753,
+        "forks": 7028,
+        "language": "HTML",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      {
+        "name": "mattpocock/skills",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "stars": 349680,
+        "stars_today": 1313,
+        "forks": 29652,
+        "language": "Shell",
+        "url": "https://github.com/mattpocock/skills"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 31283367751788,
+        "total_tokens_str": "31.3T",
+        "api_calls": 0,
+        "change": 46.3,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1433081461923,
+        "total_tokens_str": "1.4T",
+        "api_calls": 0,
+        "change": -21.5,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1429577246900,
+        "total_tokens_str": "1.4T",
+        "api_calls": 0,
+        "change": 2.0,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 4,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1333118287091,
+        "total_tokens_str": "1.3T",
+        "api_calls": 0,
+        "change": -16.0,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 5,
+        "slug": "meta/muse-ember-1.1:free",
+        "name": "Muse Ember 1.1（免费）",
+        "org": "meta",
+        "total_tokens": 1321280461432,
+        "total_tokens_str": "1.3T",
+        "api_calls": 0,
+        "change": -70.5,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
+      },
+      {
+        "rank": 6,
+        "slug": "typesafe/jev-1.13",
+        "name": "Jev 1.13",
+        "org": "typesafe",
+        "total_tokens": 1099678858048,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": 0.4,
+        "url": "https://openrouter.ai/typesafe/jev-1.13"
+      },
+      {
+        "rank": 7,
+        "slug": "z-ai/glm-5.4",
+        "name": "GLM 5.4",
+        "org": "z-ai",
+        "total_tokens": 966348781717,
+        "total_tokens_str": "966B",
+        "api_calls": 0,
+        "change": 143.0,
+        "url": "https://openrouter.ai/z-ai/glm-5.4"
+      },
+      {
+        "rank": 8,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 794484377065,
+        "total_tokens_str": "794B",
+        "api_calls": 0,
+        "change": -21.9,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 9,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 698336343126,
+        "total_tokens_str": "698B",
+        "api_calls": 0,
+        "change": -11.9,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 10,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 636432060914,
+        "total_tokens_str": "636B",
+        "api_calls": 0,
+        "change": 5.2,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      }
+    ],
+    "hf_summary": "Qwen4系列霸榜多模态赛道 开源微调生态热度反超原版"
+  }
+}
