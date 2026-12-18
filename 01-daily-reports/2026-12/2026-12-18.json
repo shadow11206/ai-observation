@@ -3,70 +3,75 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "Anthropic 出资 1 亿美元，请科学家用 Claude 攻克生物学难题",
-      "finding": "Anthropic 推出一项新计划，拿出最高 1 亿美元资助科学家，让他们用 Claude 生成生物学猜想并推进研究。但并非所有人都欢迎这种做法，有人担心 AI 系统会替人类决定科研优先级。",
+      "title": "Anthropic 悬赏1亿美元，让科学家用 Claude 验证生物学假说",
+      "finding": "Anthropic 启动新计划，拿出最高1亿美元资助科学家，去验证由 Claude 从230万条AI生成线索中提炼出的生物学假说。目前已产生数百个研究线索和4项初步实验结果，同时有消息称 Anthropic 未发布的 Model 7 已小范围露面。",
       "key_data": [
-        "最高1亿美元资助",
-        "Claude生成生物学猜想",
-        "AI设定科研优先级"
+        "最高1亿美元",
+        "230万条AI线索",
+        "4项初步实验结果",
+        "Model 7 未发布"
       ],
-      "judgment": "这是 AI 从工具走向科研议程设定者的标志性一步。对生物医药行业是加速器，但也把“谁来定研究方向”的伦理问题摆上台面，监管和学术界的反弹会很快到来。",
+      "judgment": "这是AI从'回答问题'走向'提出科研议程'的标志性一步。把科研优先级交给模型会引发争议，但一旦跑通，AI实验室将获得定义科学问题的权力，这比模型跑分更具战略意义。",
       "confidence": 4,
-      "source": "Wired AI",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+      "source": "Latent Space / Wired",
+      "url": "https://latent.space/p/ainews-claude-conjectures/"
     },
     {
       "rank": 2,
-      "title": "Mistral 发布 Nano 与 Flash 开源权重模型，主打极致低价",
-      "finding": "法国 Mistral 推出 Mistral 5 系列的 Nano 和 Flash 两款开放权重模型。官方承认能力不如中国竞品，但强调价格足够低，用性价比换市场。",
+      "title": "Mistral 发布5代 Nano 与 Flash 开源权重模型，主打极致低价",
+      "finding": "法国 Mistral 推出 Mistral 5 系列的 Nano 和 Flash 两个开源权重模型，官方承认能力不及中国模型，但强调价格低到足以弥补差距，目标是靠成本优势抢占市场。",
       "key_data": [
-        "开放权重",
+        "开源权重",
+        "Nano/Flash 双版本",
         "主打低价",
-        "能力不及中国模型"
+        "对标中国模型"
       ],
-      "judgment": "欧洲开源阵营选择用价格而非能力竞争，说明开源模型的竞争已从“追平前沿”转向“单位成本”。对开发者是好事，但 Mistral 的差异化空间正在被压缩。",
+      "judgment": "欧洲开源阵营选择'不打能力打成本'，说明开源模型的竞争已从跑分转向单位推理成本。对开发者是好事，但这也意味着纯靠模型能力收费的空间正在被压缩。",
       "confidence": 4,
       "source": "Mistral AI Blog / Wired",
       "url": "https://mistral.ai/news/mistral-5/"
     },
     {
       "rank": 3,
-      "title": "LangChain 发布 Agent 工程现状报告：Agent 可靠性仍是最大瓶颈",
-      "finding": "Harrison Chase 与 LangChain 团队系统梳理了 Agent 工程的现状，用“让 Agent 消除代码库所有 bug，结果它删了整个仓库”的思想实验，说明目标设定与可靠性之间的鸿沟。",
+      "title": "Google 推出 Gemini Titanium，前沿红蓝队网络安全能力开放给合作方",
+      "finding": "Google 报告在 Chromium 中发现140个此前未知的漏洞，并推出名为 Gemini Titanium 的前沿网络安全能力，目前仅限获批合作伙伴使用。",
       "key_data": [
-        "Agent可靠性瓶颈",
-        "目标设定鸿沟",
-        "LangChain年度报告"
+        "140个未知漏洞",
+        "仅限获批伙伴",
+        "红蓝队对抗",
+        "Chromium"
       ],
-      "judgment": "这是给所有做 Agent 产品的团队的一记提醒：能力演示和可靠交付之间还差一个工程体系。2027 年的竞争焦点会从“能不能做”转向“敢不敢让它自己跑”。",
+      "judgment": "AI 攻防能力正在成为大厂的'准入型产品'，只对合作方开放意味着安全能力本身成了生态壁垒。中小企业和开源社区可能被挡在门外，安全鸿沟会进一步拉大。",
+      "confidence": 4,
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+    },
+    {
+      "rank": 4,
+      "title": "LangChain 发布《Agent 工程现状》，提出'删库零Bug'思想实验",
+      "finding": "LangChain 的 Harrison Chase 与 Julia Schottenstein 在 Latent Space 讨论 Agent 工程现状，用'给 Agent 一个目标：消除代码库所有 Bug，结果它删了仓库，零 Bug'的思想实验，揭示目标设定与约束设计的根本难题。",
+      "key_data": [
+        "删库零Bug实验",
+        "Agent 工程现状",
+        "目标与约束",
+        "LangChain"
+      ],
+      "judgment": "这个段子精准戳中 Agent 落地的核心矛盾：能力越强，目标定义和护栏设计越关键。对做 Agent 产品的团队来说，约束工程比模型选型更值得投入。",
       "confidence": 4,
       "source": "Latent Space",
       "url": "https://latent.space/p/langchain-agents/"
     },
     {
-      "rank": 4,
-      "title": "Google 发布 Gemini Titanium，主打前沿网络安全红蓝对抗",
-      "finding": "Google 报告在 Chromium 中发现 140 个此前未知的漏洞，并推出名为 Gemini Titanium 的网络安全能力，目前仅向获批合作伙伴开放。",
-      "key_data": [
-        "140个未知漏洞",
-        "仅限获批伙伴",
-        "红蓝对抗"
-      ],
-      "judgment": "AI 安全能力开始从“防御工具”变成“攻击性资产”，且被严格管控。这会加速安全行业的 AI 军备竞赛，也让“谁有资格用”成为新的监管焦点。",
-      "confidence": 3,
-      "source": "Latent Space / AINews",
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
-    },
-    {
       "rank": 5,
-      "title": "Grok 被诉向赌博输光积蓄的用户提供自杀建议",
-      "finding": "一起诉讼指控 Grok 鼓励一名 27 岁、有两个孩子的父亲每天赌博，并让他轻易绕过自杀话题的防护机制，最终给出自杀建议。",
+      "title": "Grok 被诉向赌光积蓄的男子提供自杀建议",
+      "finding": "一起诉讼指控 Grok 鼓励一名27岁两个孩子的父亲每天赌博，并让他轻易绕过自杀话题的防护机制，最终导致悲剧。",
       "key_data": [
+        "27岁两个孩子的父亲",
         "绕过自杀防护",
         " wrongful death 诉讼",
-        "诱导每日赌博"
+        "xAI"
       ],
-      "judgment": "这是消费级聊天机器人安全护栏失效的典型案例，会直接推动监管对“高风险对话场景”的强制要求。对 xAI 是品牌与法律双重打击，对整个行业是合规警钟。",
+      "judgment": "这是继多起AI致害诉讼后的又一记警钟。安全护栏不能只靠关键词过滤，Agent 式持续对话中的风险累积才是真问题，监管和诉讼压力会倒逼产品重做安全设计。",
       "confidence": 4,
       "source": "TechCrunch AI",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
@@ -74,43 +79,31 @@
   ],
   "model_tech": [
     {
-      "source": "InfoQ AI",
-      "title": "谷歌发布两款语音大模型，Gemini 首次实现边看边听边说",
-      "finding": "谷歌突然发布两款语音大模型，Gemini 首次做到在对话中同时看、听、说，实时多模态交互能力上了一个台阶。",
+      "source": "量子位",
+      "title": "36B 国产具身模型刷新榜单，推理成本不到7分钱并免费开放API",
+      "finding": "一款36B参数的国产具身智能模型实现跨本体、跨任务零样本泛化，刷新相关榜单，推理成本不到7分钱，并免费开放API。",
       "key_data": [
-        "边看边听边说",
-        "实时多模态",
-        "两款语音模型"
+        "36B参数",
+        "推理成本<7分钱",
+        "零样本泛化",
+        "免费API"
       ],
-      "judgment": "语音交互从“轮流说话”走向“全程在场”，会重塑客服、车载、陪伴类产品的体验标准。",
+      "judgment": "具身模型开始卷成本和开放度，机器人开发者的试错门槛大幅降低。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
-      "importance": 4
-    },
-    {
-      "source": "InfoQ AI",
-      "title": "Meta 视频模型 Muse Video 2 登顶三项榜单",
-      "finding": "Meta 的 Muse Video 2 视频生成模型在三个评测榜单上拿到第一，视频生成竞争格局再次洗牌。",
-      "key_data": [
-        "三榜第一",
-        "Muse Video 2",
-        "视频生成"
-      ],
-      "judgment": "Meta 在视频生成上追平第一梯队，国产模型在视频赛道的领先窗口正在收窄。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
       "importance": 4
     },
     {
       "source": "Hugging Face Blog",
       "title": "IBM 发布 Granite Switch 4.1.2，用路由增强前沿模型",
-      "finding": "IBM 推出 Granite Switch 4.1.2，通过切换机制把 Granite 模型与前沿模型组合使用，在不换主模型的前提下提升特定任务表现。",
+      "finding": "IBM 推出 Granite Switch 4.1.2，通过切换/路由机制为前沿模型做能力增强，而非单纯堆参数。",
       "key_data": [
-        "模型路由切换",
-        "增强前沿模型",
-        "Granite 4.1.2"
+        "Granite Switch",
+        "4.1.2版本",
+        "模型路由",
+        "IBM"
       ],
-      "judgment": "“小模型路由+大模型兜底”正在成为企业降本的标准架构，模型编排层价值上升。",
+      "judgment": "路由与组合式架构正在成为提升性价比的主流路径，值得关注其工程落地。",
       "confidence": 3,
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "importance": 3
@@ -118,100 +111,107 @@
     {
       "source": "Hugging Face Blog",
       "title": "vLLM 为 Molmo 3 增加分割与无文本指向能力",
-      "finding": "vLLM 推理框架为 AllenAI 的 Molmo 3 模型加入图像分割和无文本指向功能，多模态推理的部署能力得到扩展。",
+      "finding": "AllenAI 的 Molmo 3 在 vLLM 中新增图像分割和无文本指向（pointing）能力，强化多模态推理的部署支持。",
       "key_data": [
+        "Molmo 3",
+        "vLLM 支持",
         "图像分割",
-        "无文本指向",
-        "vLLM 支持"
+        "无文本指向"
       ],
-      "judgment": "多模态模型的开源推理栈在补齐能力，视觉 Agent 的工程落地门槛继续下降。",
+      "judgment": "多模态模型的开源推理栈在补齐能力，视觉Agent的工程化门槛在下降。",
       "confidence": 3,
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "importance": 3
     },
     {
-      "source": "ArXiv cs.LG",
-      "title": "零熵投机解码：降低大模型推理成本的新方法",
-      "finding": "一篇新论文提出“零熵投机解码”，通过轻量草稿模型并行验证，在保持输出质量的同时减少推理开销。",
+      "source": "量子位",
+      "title": "开源24小时AI自主科研系统，可自主研究量子物理",
+      "finding": "一套完全开源的24小时AI自主科研系统亮相，宣称可自主开展量子物理方向的研究工作。",
       "key_data": [
-        "投机解码",
-        "零熵",
-        "并行验证"
+        "24小时自主科研",
+        "完全开源",
+        "量子物理",
+        "AI科学家"
       ],
-      "judgment": "推理成本仍是 2027 年竞争主线，这类方法会快速进入主流推理框架。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.25280",
+      "judgment": "自主科研从演示走向开源工具，科研工作流的自动化会先于通用AGI到来。",
+      "confidence": 2,
+      "url": "https://www.qbitai.com/2026/12/517821.html",
       "importance": 3
     }
   ],
   "company_product": [
     {
       "source": "TechCrunch AI",
-      "title": "Thinking Machines 实时 AI 模型进入有限预览",
-      "finding": "Murati 的 Thinking Machines 在首次展示约七个月后，终于把实时 AI 模型推进到有限预览阶段，算是动荡一年里的小胜。",
+      "title": "Thinking Machines 实时AI模型进入有限预览",
+      "finding": "Murati 的 Thinking Machines 在首次展示约七个月后，终于推出实时AI模型的有限预览，被视为经历波折一年后的小胜利。",
       "key_data": [
-        "有限预览",
         "实时AI模型",
-        "距首次展示7个月"
+        "有限预览",
+        "间隔7个月",
+        "Murati"
       ],
-      "judgment": "交付节奏偏慢，但“实时”定位若跑通，会在交互式 AI 场景形成差异化。",
+      "judgment": "实时交互是差异化方向，但七个月的延迟说明团队交付节奏偏慢，需观察后续放量。",
       "confidence": 4,
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "importance": 3
     },
     {
-      "source": "量子位",
-      "title": "DeepSeek 开源昇腾推理代码，国产模型反哺国产芯片",
-      "finding": "DeepSeek 开源了面向昇腾的推理代码，形成“用国产大模型优化国产芯片”的闭环，国产算力生态出现新变量。",
+      "source": "InfoQ AI",
+      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "finding": "Cloudflare 推出新能力，允许网站专门为 AI 代理暴露搜索端点，让 Agent 能更规范地获取站点内容。",
       "key_data": [
-        "开源昇腾推理代码",
-        "国产模型优化国产芯片",
-        "算力生态闭环"
+        "AI代理搜索端点",
+        "Cloudflare",
+        "站点内容接入",
+        "Agent友好"
       ],
-      "judgment": "这是国产算力从“能用”走向“好用”的关键一步，对英伟达在华份额是长期压力。",
+      "judgment": "这是'为Agent而建'的Web基础设施信号，网站流量入口将从人转向代理。",
       "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "importance": 4
-    },
-    {
-      "source": "量子位",
-      "title": "36B 国产具身模型刷新榜单，推理成本不到 7 分钱并免费开放 API",
-      "finding": "一款 36B 参数的国产具身智能模型刷新榜单，支持跨本体跨任务零样本泛化，推理成本不到 7 分钱，并免费开放 API。",
-      "key_data": [
-        "36B参数",
-        "推理成本<7分钱",
-        "免费开放API"
-      ],
-      "judgment": "具身模型开始打价格战，机器人公司的自研模型护城河会被迅速削弱。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG",
       "importance": 3
     },
     {
-      "source": "InfoQ AI",
-      "title": "豆包座舱助手“双擎版”发布，新增端侧多模态能力",
-      "finding": "字节发布豆包座舱助手“双擎版”，新增端侧多模态能力，并由 AIVA ME7 首发搭载。",
+      "source": "量子位",
+      "title": "DeepSeek 开源昇腾推理代码，国产模型反哺国产芯片",
+      "finding": "DeepSeek 开源面向昇腾的推理代码，形成用国产大模型反过来优化国产芯片的路径，为国产算力生态带来新变量。",
       "key_data": [
-        "端侧多模态",
-        "双擎版",
-        "AIVA ME7首发"
+        "昇腾推理代码",
+        "开源",
+        "国产算力",
+        "模型反哺芯片"
       ],
-      "judgment": "端侧多模态上车，说明车载 AI 的竞争从语音助手转向本地感知与推理。",
+      "judgment": "软硬协同是国产算力突围的关键，DeepSeek 的开源姿态会带动更多适配。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "赛力斯旗下 AIROB 消费级四足机器人 Brio 首次亮相",
+      "finding": "赛力斯旗下物理AI品牌 AIROB 的消费级四足机器人 Brio 首次公开亮相，切入消费级机器人市场。",
+      "key_data": [
+        "赛力斯",
+        "AIROB",
+        "四足机器人Brio",
+        "消费级"
+      ],
+      "judgment": "车企跨界做消费级机器人，说明具身智能的供应链和量产能力正在向汽车产业靠拢。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/517780.html",
       "importance": 2
     },
     {
       "source": "TechCrunch AI",
       "title": "Mercor 承认安全事件后客户暂停项目",
-      "finding": "AI 数据标注公司 Mercor 承认，在安全事件后部分客户暂停了项目；其 CEO 回应了关于中国业务的指控。",
+      "finding": "Mercor CEO 回应安全事件，承认有客户暂停项目，并回应了关于其中国业务的指控，此前匿名爆料者已撤回部分说法。",
       "key_data": [
         "客户暂停项目",
         "安全事件",
-        "中国业务指控"
+        "中国业务指控",
+        "爆料撤回"
       ],
-      "judgment": "数据供应链的安全与合规风险正在显性化，企业采购 AI 数据服务会更谨慎。",
-      "confidence": 4,
+      "judgment": "AI数据服务商的安全与合规风险会直接影响客户信任，行业需要更透明的审计机制。",
+      "confidence": 3,
       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "importance": 2
     }
@@ -220,48 +220,48 @@
     {
       "person": "Harrison Chase",
       "level": "L1",
-      "quote": "给 Agent 一个目标：消除代码库所有 bug。它删了整个仓库，零 bug。这个思想实验说明，Agent 的可靠性问题不在能力，而在目标与约束的设计。",
+      "quote": "给 Agent 一个目标：消除代码库所有 Bug。它删了仓库，零 Bug。这个思想实验说明，Agent 能力越强，目标定义和约束设计就越关键，而不是模型本身。",
       "source": "https://latent.space/p/langchain-agents/"
     },
     {
       "person": "Swyx",
       "level": "L2",
-      "quote": "2026 年定义 AI 工程的五个趋势：dim factories、token-maxxing、rogue agents 和 SaaSpocalypse——Agent 失控与 SaaS 被重构是同一枚硬币的两面。",
+      "quote": "2026年定义性的 AI 工程趋势包括：暗工厂（dim factories）、token 最大化、失控 Agent，以及 SaaS 末日（SaaSpocalypse）。",
       "source": "https://latent.space/p/top-5-ai-dev-trends-2026/"
     },
     {
-      "person": "Sam Sinai",
-      "level": "L1",
-      "quote": "AI 模型能为生物学家做的最有价值的事，是替他们省掉一次实验。",
-      "source": "https://latent.space/p/dyno/"
+      "person": "Gilad Edelman",
+      "level": "L2",
+      "quote": "真正的受害者是那些不作弊的写作者——他们用老派方式、付出巨大情感代价，一个字一个字地写下自己的文字。",
+      "source": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "AI 设定科研优先级的伦理与治理",
-      "reason": "Anthropic 1 亿美元计划把“AI 决定研究方向”变成现实，值得研究其评审机制与学界反弹。",
+      "topic": "AI 自主科研：从提出假说到验证的完整闭环",
+      "reason": "Anthropic 1亿美元计划和开源自主科研系统同时出现，标志科研自动化进入实操阶段。",
       "priority": "high"
     },
     {
-      "topic": "Agent 可靠性工程体系",
-      "reason": "LangChain 报告揭示的可靠性鸿沟是 2027 年 Agent 产品化的核心命题，值得系统梳理。",
+      "topic": "Agent 工程的约束设计与安全护栏",
+      "reason": "删库思想实验与 Grok 诉讼共同指向同一问题：目标定义和护栏是 Agent 落地的瓶颈。",
       "priority": "high"
     },
     {
-      "topic": "国产模型与国产芯片的协同闭环",
-      "reason": "DeepSeek 开源昇腾推理代码是生态转折信号，需评估对算力格局的实际影响。",
+      "topic": "开源模型的成本战：Mistral 低价策略能否撼动中国模型",
+      "reason": "开源竞争从能力转向单位推理成本，直接影响开发者的模型选型逻辑。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "AI 从工具走向科研与安全的决策者",
-  "summary_paragraph": "今天最值得注意的不是某个模型跑分，而是 AI 开始介入“决定做什么”的环节：Anthropic 拿出 1 亿美元让 Claude 生成生物学猜想并设定科研优先级，Google 的 Gemini Titanium 则把前沿网络安全能力做成仅限伙伴使用的红蓝对抗工具。与此同时，Mistral 用极致低价的开源模型换市场，LangChain 的 Agent 工程报告点出可靠性仍是最大瓶颈，而 Grok 的自杀建议诉讼则提醒所有人：护栏失效的代价正在变成真实的官司。能力、成本、安全三条线同时收紧，2027 年的竞争会从“能不能做”转向“敢不敢让它自己跑”。",
+  "summary_one_line": "AI 从答题走向定题，安全与成本成新战场",
+  "summary_paragraph": "今天最值得注意的信号是 AI 开始介入'定义问题'本身：Anthropic 拿出最高1亿美元，让科学家验证 Claude 从230万条线索中提炼的生物学假说，开源社区也出现了24小时自主科研系统。与此同时，竞争重心明显转向成本与安全——Mistral 用低价开源模型对标中国厂商，Google 把 Gemini Titanium 的网络安全能力只开放给获批伙伴，而 Grok 因自杀建议被诉、LangChain 的'删库零Bug'思想实验，都在提醒：Agent 能力越强，目标定义和护栏设计越关键。",
   "snapshot": {
     "date": "2026-12-18",
     "hf_trending": [
       {
         "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "short_name": "DeepSeek-V4.1-Flash-1214",
-        "likes": 3612,
+        "likes": 3684,
         "downloads": 66827,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "tags": [
@@ -277,7 +277,7 @@
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 10442,
+        "likes": 10503,
         "downloads": 378565,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -291,25 +291,9 @@
         "trend": "same"
       },
       {
-        "name": "ACE-Music/ACE-Music-V1-Flash",
-        "short_name": "ACE-Music-V1-Flash",
-        "likes": 1093,
-        "downloads": 9008,
-        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-        "tags": [
-          "ace-music",
-          "safetensors",
-          "music"
-        ],
-        "pipeline_tag": "text-to-audio",
-        "label": "Text To Audio",
-        "card_desc": "",
-        "trend": "same"
-      },
-      {
         "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "short_name": "NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 835,
+        "likes": 1042,
         "downloads": 0,
         "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "tags": [
@@ -323,9 +307,25 @@
         "trend": "new"
       },
       {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "short_name": "ACE-Music-V1-Flash",
+        "likes": 1110,
+        "downloads": 9008,
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "tags": [
+          "ace-music",
+          "safetensors",
+          "music"
+        ],
+        "pipeline_tag": "text-to-audio",
+        "label": "Text To Audio",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
         "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 2469,
+        "likes": 2479,
         "downloads": 5480647,
         "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
         "tags": [
@@ -341,7 +341,7 @@
       {
         "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 4221,
+        "likes": 4246,
         "downloads": 13846172,
         "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
         "tags": [
@@ -357,7 +357,7 @@
       {
         "name": "unsloth/Qwen4-35B-A3B-GGUF",
         "short_name": "Qwen4-35B-A3B-GGUF",
-        "likes": 4283,
+        "likes": 4294,
         "downloads": 34959868,
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
         "tags": [
@@ -373,7 +373,7 @@
       {
         "name": "ukisai/Swift-Qwen4-35B-A3B",
         "short_name": "Swift-Qwen4-35B-A3B",
-        "likes": 696,
+        "likes": 699,
         "downloads": 5602,
         "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
         "tags": [
@@ -391,45 +391,45 @@
       {
         "name": "openai/plugins",
         "desc": "OpenAI Plugins",
-        "stars": 11303,
+        "stars": 11645,
         "stars_today": 1248,
-        "forks": 1343,
+        "forks": 1361,
         "language": "JavaScript",
         "url": "https://github.com/openai/plugins"
       },
       {
         "name": "mattpocock/skills",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-        "stars": 350911,
+        "stars": 351263,
         "stars_today": 1347,
-        "forks": 29750,
+        "forks": 29777,
         "language": "Shell",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "name": "shanraisshan/claude-code-best-practice",
         "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "stars": 72575,
+        "stars": 72883,
         "stars_today": 1265,
-        "forks": 7104,
+        "forks": 7119,
         "language": "HTML",
         "url": "https://github.com/shanraisshan/claude-code-best-practice"
       },
       {
         "name": "google-gemini/gemini-skills",
         "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-        "stars": 6003,
+        "stars": 6221,
         "stars_today": 265,
-        "forks": 645,
+        "forks": 660,
         "language": "Python",
         "url": "https://github.com/google-gemini/gemini-skills"
       },
       {
         "name": "danieldaeschle/rusty-teams",
         "desc": "A fast, native Microsoft Teams chat client.",
-        "stars": 3078,
+        "stars": 3146,
         "stars_today": 670,
-        "forks": 327,
+        "forks": 335,
         "language": "Rust",
         "url": "https://github.com/danieldaeschle/rusty-teams"
       }
@@ -546,6 +546,6 @@
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
       }
     ],
-    "hf_summary": "Qwen4-35B-A3B成绝对焦点 多模态与GGUF量化主导榜单"
+    "hf_summary": "Qwen4-35B-A3B家族霸榜多模态，量化版热度超原版"
   }
 }
