@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-19",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "OpenAI 发布 GPT-Live-1.2：ChatGPT 支持全双工实时视频对话",
+      "finding": "OpenAI 推出 GPT-Live-1.2，让 ChatGPT 能一边“看”你手机摄像头拍到的画面，一边实时听你说话并回应，不再需要等你说完才开口。该能力同时开放给 ChatGPT 和 OpenAI API。",
+      "key_data": [
+        "全双工实时视频",
+        "ChatGPT+API同步开放",
+        "边看边听边答"
+      ],
+      "judgment": "这是多模态交互从“上传-等待-回复”走向“实时在场”的关键一步。对开发者而言，实时视频理解 API 会催生一批新的陪伴、导览、远程协助类应用；对 OpenAI 而言，这是在 Gemini 和 Meta 智能眼镜生态之外抢占“实时多模态入口”的防守动作。",
+      "confidence": 5,
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic 悬赏最高 1 亿美元，用 Claude 验证 230 万条 AI 生成的研究线索",
+      "finding": "Anthropic 发起“Claude Conjectures”计划，拿出最高 1 亿美元，邀请研究者用 Claude 对 230 万条 AI 生成的科研线索做假设检验，目前已产出数百条研究线索和四项初步实验结果，并透露了未发布的 Model 7 的蛛丝马迹。",
+      "key_data": [
+        "最高1亿美元",
+        "230万条线索",
+        "未发布Model 7"
+      ],
+      "judgment": "这是把“AI 做科研”从演示变成有预算、有激励的规模化实验，本质是在为下一代模型收集高质量推理数据。对科研机构和药企来说，这是一个低成本试错的新渠道；对竞争对手来说，Anthropic 在用真金白银买“AI 科学家”的叙事主导权。",
+      "confidence": 4,
+      "source": "Latent Space (Swyx)",
+      "url": "https://latent.space/p/ainews-claude-conjectures/"
+    },
+    {
+      "rank": 3,
+      "title": "谷歌 Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权",
+      "finding": "据量子位报道，谷歌首席科学家 Jeff Dean 离职背后是算力分配之争，联合创始人谢尔盖·布林重新回到权力中心主导 AI 方向。",
+      "key_data": [
+        "Jeff Dean离职",
+        "算力分配之争",
+        "布林回归掌权"
+      ],
+      "judgment": "顶级研究者的离开往往不是个人选择，而是组织资源分配的信号。如果连 Jeff Dean 都因算力问题出走，说明谷歌内部“研究 vs 产品”的张力已经公开化。对行业而言，这是又一位可能流向创业公司或对手的顶级人才，值得持续跟踪其去向。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517864.html"
+    },
+    {
+      "rank": 4,
+      "title": "OpenAI 公开“智能 UI”技术架构：ChatGPT 回复不再只是文字",
+      "finding": "OpenAI 详解 ChatGPT 中 Intelligent UI 的实现方式：用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器，让模型输出可以直接变成可交互的界面组件。",
+      "key_data": [
+        "新响应格式",
+        "服务端编译器",
+        "原生渲染器"
+      ],
+      "judgment": "这比模型能力本身更值得产品经理关注：它意味着“模型输出即界面”正在成为工程范式。未来 AI 产品的竞争点会从“回答得好不好”转向“能不能直接生成可操作的交互”，前端和 Agent 框架的边界会被重写。",
+      "confidence": 5,
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "rank": 5,
+      "title": "Neel Nanda 宣布从谷歌离职，曾领导 AI 可解释性团队三年",
+      "finding": "AI 可解释性领域知名研究者 Neel Nanda 在社交平台宣布当天从谷歌辞职，他此前负责谷歌的 AI 可解释性团队长达三年，该帖在 Hacker News 引发 200 多条讨论。",
+      "key_data": [
+        "可解释性团队负责人",
+        "任职三年",
+        "HN 133分"
+      ],
+      "judgment": "可解释性一直是“重要但不紧急”的方向，负责人出走通常意味着资源优先级被压缩。结合 Jeff Dean 离职的消息看，谷歌 AI 组织正在经历一轮结构性调整，安全与可解释性研究的独立性可能被削弱，这对整个行业的透明度讨论不是好信号。",
+      "confidence": 4,
+      "source": "Hacker News / X",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "ArXiv cs.AI",
+      "title": "Agent Arena：用大规模随机对照试验评估 AI 智能体",
+      "finding": "研究者提出 Agent Arena，用随机对照试验的方式大规模测量 AI 智能体在知识工作中的进步速度，以及各家实验室竞争带来的成本下降。",
+      "key_data": [
+        "随机对照试验",
+        "知识工作评测",
+        "成本下降追踪"
+      ],
+      "judgment": "智能体评测正从静态榜单走向动态实验，这会成为衡量 Agent 真实生产力的新标准。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.27331",
+      "importance": 4
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "从助手到同事：企业中的 AI 智能体",
+      "finding": "论文把企业 AI 智能体当作“部署”而非“工具”来研究：它们会读取公司记录、调用生产系统，有时不经逐案审批就自主行动。",
+      "key_data": [
+        "读取公司记录",
+        "调用生产工具",
+        "免逐案审批"
+      ],
+      "judgment": "企业 Agent 的治理问题已经从理论变成现实，权限与审计设计会成为采购决策的关键。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.27320",
+      "importance": 4
+    },
+    {
+      "source": "ArXiv cs.AI",
+      "title": "采样条件下的可靠激活引导",
+      "finding": "研究指出激活引导（不修改模型权重而控制模型行为的方法）在采样随机性下并不可靠，并提出更稳定的方案。",
+      "key_data": [
+        "不改权重",
+        "采样随机性",
+        "可靠性提升"
+      ],
+      "judgment": "激活引导是低成本定制模型行为的热门手段，可靠性问题被点破会推动更严谨的工程实践。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.27282",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.CL",
+      "title": "MinervaE：用双枢轴语言训练开源多语言 MoE 模型",
+      "finding": "研究者公开了 MinervaE 的训练方法，用两种“枢轴语言”作为中介来训练开源多语言混合专家模型，并披露了此前不透明的数据与训练流程。",
+      "key_data": [
+        "双枢轴语言",
+        "开源MoE",
+        "训练流程透明"
+      ],
+      "judgment": "多语言开源模型长期缺少可复现的训练细节，这类工作对非英语市场的开发者价值很高。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.27322",
+      "importance": 3
+    },
+    {
+      "source": "ArXiv cs.CL",
+      "title": "工具使用与推理是开源权重模型“权重空间编程”的关键",
+      "finding": "研究发现，让开源权重模型通过工具调用和推理来完成任务，比直接修改权重更能实现“权重空间编程”的效果。",
+      "key_data": [
+        "权重空间编程",
+        "工具调用",
+        "开源权重模型"
+      ],
+      "judgment": "这提示“改模型”未必优于“给工具”，对资源有限的开源团队是务实的路线指引。",
+      "confidence": 3,
+      "url": "https://arxiv.org/abs/2612.27474",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "Latent Space (Swyx)",
+      "title": "Databricks 开源 Unity Ontology，争夺企业 Agent 的“上下文层”",
+      "finding": "Databricks 将其 Genie 企业智能体的上下文层 Unity Ontology 开源，试图把企业数据与 AI 智能体之间的语义层变成开放标准。",
+      "key_data": [
+        "开源Unity Ontology",
+        "Genie企业智能体",
+        "上下文层之争"
+      ],
+      "judgment": "企业 Agent 的胜负手正在从模型转向“上下文层”，Databricks 用开源抢标准，直接对标 Snowflake 和微软。",
+      "confidence": 4,
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "importance": 4
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+      "finding": "Cloudflare 推出新能力，让网站可以专门为 AI 代理开放搜索端点，而不是让爬虫直接抓取整站内容。",
+      "key_data": [
+        "AI代理专用端点",
+        "替代整站爬取",
+        "网站可控授权"
+      ],
+      "judgment": "这是内容方与 AI 抓取之间的一次制度化尝试，可能成为“AI 时代 robots.txt”的雏形。",
+      "confidence": 4,
+      "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG",
+      "importance": 4
+    },
+    {
+      "source": "量子位",
+      "title": "MiniMax 发布金融 AI 评测集，40 位专家联手共创",
+      "finding": "MiniMax 推出面向金融领域的 AI 评测“终极考卷”，由 40 位行业专家共同参与出题，试图建立金融场景的评测标准。",
+      "key_data": [
+        "40位专家共创",
+        "金融AI评测",
+        "行业标准之争"
+      ],
+      "judgment": "垂直评测集正在成为模型厂商抢占行业话语权的工具，金融是高价值场景，标准制定者将获得定价权。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "EFF 呼吁谷歌允许关闭搜索中的 AI，并推出移除 AI 摘要的浏览器插件",
+      "finding": "数字权利组织 EFF 要求谷歌让所有用户能关闭搜索中的 AI 功能，同时发布免费浏览器扩展，可移除谷歌和必应搜索中的 AI 生成摘要。",
+      "key_data": [
+        "可关闭AI搜索",
+        "免费浏览器插件",
+        "覆盖谷歌+必应"
+      ],
+      "judgment": "用户对“AI 强塞进搜索”的抵触正在组织化，这会迫使搜索厂商提供退出选项，也预示 AI 搜索的商业模式将面临监管压力。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "importance": 3
+    },
+    {
+      "source": "Wired AI",
+      "title": "Duolingo 全面“AI 优先”后，部分付费老用户愤怒流失",
+      "finding": "语言学习应用 Duolingo 大力推进 AI 化并加入更多强制小游戏，导致部分忠实用户抱怨错误增多、浪费时间，尽管日活仍在增长。",
+      "key_data": [
+        "AI First战略",
+        "付费用户流失",
+        "日活仍增长"
+      ],
+      "judgment": "这是“AI 优先”策略的典型副作用样本：增长数据好看，但核心用户信任在流失，值得所有消费级 AI 产品警惕。",
+      "confidence": 4,
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "importance": 3
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Mike Cannon-Brookes（Atlassian CEO）",
+      "level": "L3",
+      "quote": "“黑灯工厂（完全无人化的软件工厂）纯属胡扯。”他认为软件工程不会变成无人化流水线，AI 是增强而非替代工程师。",
+      "source": "https://latent.space/p/atlassian/"
+    },
+    {
+      "person": "Martin Casado（a16z）",
+      "level": "L3",
+      "quote": "在 AI 带来的所有担忧里，网络安全并不是他最害怕的那一个，外界对“AI 安全末日”的恐惧被高估了。",
+      "source": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+      "person": "Hamel Husain（AI 工程实践者）",
+      "level": "L1",
+      "quote": "“谎言、该死的谎言和 AI 基准测试”——公开质疑当前 AI 基准测试的可信度，认为榜单数字与真实能力脱节。",
+      "source": "https://hamel.dev/blog/posts/benchmarks/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "企业 Agent 的上下文层之争：Databricks Unity Ontology 与 Snowflake、微软的路线对比",
+      "reason": "上下文层正成为企业 AI 的核心壁垒，开源与闭源路线将决定未来两年的市场格局。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI 生成科研线索的规模化验证：Anthropic Claude Conjectures 的机制与产出评估",
+      "reason": "1 亿美元投入的“AI 做科研”实验，可能定义下一代模型的数据飞轮与科研协作方式。",
+      "priority": "high"
+    },
+    {
+      "topic": "谷歌 AI 组织动荡：Jeff Dean 与 Neel Nanda 离职背后的算力分配与优先级调整",
+      "reason": "顶级研究者连续出走是组织信号，需判断谷歌在模型竞赛中的真实处境与人才流向。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "实时多模态与AI科研规模化同日落地",
+  "summary_paragraph": "今天最值得关注的是两条主线：一是 OpenAI 发布 GPT-Live-1.2，把全双工实时视频对话带进 ChatGPT 和 API，同时公开“智能 UI”架构，意味着 AI 交互正从文字问答走向实时在场与可操作界面；二是 Anthropic 拿出最高 1 亿美元，用 Claude 规模化验证 230 万条 AI 生成的研究线索，把“AI 做科研”推向有预算的实验阶段。与此同时，谷歌传出 Jeff Dean 离职内幕和可解释性负责人 Neel Nanda 出走，顶级研究者流失暴露了算力与优先级之争。企业侧，Databricks 开源 Unity Ontology 抢占 Agent 上下文层，Cloudflare 为 AI 代理开放专用搜索端点，行业正在为“Agent 时代”重写基础设施规则。",
+  "snapshot": {
+    "date": "2026-12-19",
+    "hf_trending": [
+      {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 3837,
+        "downloads": 90338,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "short_name": "NemoChonk-Nano-95B-A7B-Preview",
+        "likes": 1482,
+        "downloads": 6081,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 10599,
+        "downloads": 403520,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "short_name": "ACE-Music-V1-Flash",
+        "likes": 1151,
+        "downloads": 9944,
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "tags": [
+          "ace-music",
+          "safetensors",
+          "music"
+        ],
+        "pipeline_tag": "text-to-audio",
+        "label": "Text To Audio",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 4272,
+        "downloads": 14535156,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "safetensors",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "short_name": "Qwen4-35B-A3B-GGUF",
+        "likes": 4328,
+        "downloads": 36286946,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "short_name": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 2484,
+        "downloads": 5775642,
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "tags": [
+          "gguf",
+          "gsq",
+          "rco"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "short_name": "NemoChonk-Flash-422B-A24B-Preview",
+        "likes": 556,
+        "downloads": 1840,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "new"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "mattpocock/skills",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "stars": 352091,
+        "stars_today": 1243,
+        "forks": 29851,
+        "language": "Shell",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "stars": 4088,
+        "stars_today": 677,
+        "forks": 279,
+        "language": "TypeScript",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "name": "openai/plugins",
+        "desc": "OpenAI Plugins",
+        "stars": 12023,
+        "stars_today": 1136,
+        "forks": 1404,
+        "language": "JavaScript",
+        "url": "https://github.com/openai/plugins"
+      },
+      {
+        "name": "php/php-src",
+        "desc": "The PHP Interpreter",
+        "stars": 41991,
+        "stars_today": 24,
+        "forks": 8564,
+        "language": "C",
+        "url": "https://github.com/php/php-src"
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+        "stars": 6601,
+        "stars_today": 718,
+        "forks": 679,
+        "language": "Python",
+        "url": "https://github.com/google-gemini/gemini-skills"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 29093917541083,
+        "total_tokens_str": "29.1T",
+        "api_calls": 0,
+        "change": -23.4,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1408232784351,
+        "total_tokens_str": "1.4T",
+        "api_calls": 0,
+        "change": 3.5,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 3,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1179028476719,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": -9.0,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 4,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1128374779292,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": -20.4,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 1001501436600,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": 9.0,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 6,
+        "slug": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "org": "meta",
+        "total_tokens": 832296124707,
+        "total_tokens_str": "832B",
+        "api_calls": 0,
+        "change": 6.7,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      },
+      {
+        "rank": 7,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 708196731372,
+        "total_tokens_str": "708B",
+        "api_calls": 0,
+        "change": 5.2,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 8,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 682064928931,
+        "total_tokens_str": "682B",
+        "api_calls": 0,
+        "change": -6.1,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 9,
+        "slug": "minimax/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash",
+        "org": "minimax",
+        "total_tokens": 574082052301,
+        "total_tokens_str": "574B",
+        "api_calls": 0,
+        "change": 16.2,
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash"
+      },
+      {
+        "rank": 10,
+        "slug": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "Nemotron 3.5 Super VL (free)",
+        "org": "nvidia",
+        "total_tokens": 567253796985,
+        "total_tokens_str": "567B",
+        "api_calls": 0,
+        "change": -5.6,
+        "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
+      }
+    ],
+    "hf_summary": "Qwen4-35B-A3B生态霸榜 多模态开源模型正快速走向量化与去审查"
+  }
+}
