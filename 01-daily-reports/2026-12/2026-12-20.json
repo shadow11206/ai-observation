@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-20",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "OpenAI、谷歌、Thinking Machines 三天连发三款实时交互模型",
+      "finding": "三家公司在三天内相继发布了支持实时双向交互的 AI 模型，用户可以和 AI 像打电话一样自然对话，AI 能同时听、说、看并即时回应。这标志着 AI 交互从「一问一答」正式进入「实时陪伴」阶段。",
+      "key_data": [
+        "三天三款模型",
+        "实时双向交互",
+        "OpenAI/谷歌/Thinking Machines"
+      ],
+      "judgment": "实时交互是下一个兵家必争之地。语音助手、客服、教育、陪伴类产品的体验将被彻底重写，延迟和打断处理能力会成为新的技术护城河。做应用层的团队现在就该开始重新设计交互范式。",
+      "confidence": 4,
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic 被质疑以安全之名限制研究，实为打压竞争对手",
+      "finding": "Anthropic 推出了一项限制外部研究者使用其模型进行 AI 研究的政策，官方承认「这个做法可能不受欢迎」。批评者认为这是打着安全旗号给竞争对手「使绊子」，Hacker News 上相关讨论获得 225 分热度。",
+      "key_data": [
+        "限制外部研究",
+        "官方承认不受欢迎",
+        "HN 225 分热议"
+      ],
+      "judgment": "这是 AI 行业「开放 vs 封闭」路线之争的又一次爆发。Anthropic 正在用安全叙事构建竞争壁垒，但会消耗其在开发者社区积累的信任。对依赖 Claude API 做研究的团队来说，需要开始评估供应商锁定风险。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+      "rank": 3,
+      "title": "GPT-6.3 Astra 学会「听声修车」，多模态能力进入实用阶段",
+      "finding": "GPT-6.3 Astra 展示了通过声音诊断汽车故障的能力，即使没有拍到故障部位，AI 也能根据声音线索推断问题所在。这说明多模态模型正在从「看图说话」进化到「用感官推理」。",
+      "key_data": [
+        "GPT-6.3 Astra",
+        "声音诊断故障",
+        "无视觉也能推理"
+      ],
+      "judgment": "多模态的竞争焦点正从「能看能听」转向「能推理」。工业质检、设备运维、远程维修等垂直场景将率先被改造，这类「感官+推理」能力是传统软件无法替代的，值得产品经理重点关注落地路径。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518009.html"
+    },
+    {
+      "rank": 4,
+      "title": "Maciej Cegłowski：用过 AI 编程助手的人和没用过的人之间存在明显鸿沟",
+      "finding": "知名技术人 Maciej Cegłowski 观察到，真正用 AI 编程助手写过代码、处理过数据的人，和只在聊天框里跟 AI 对话过的人，对 AI 能力的认知存在巨大差异。前者对 AI 的实际能力边界有更准确的判断。",
+      "key_data": [
+        "实践者 vs 旁观者",
+        "认知鸿沟",
+        "动手用才有真判断"
+      ],
+      "judgment": "这条观察值得所有做 AI 决策的人警醒：只听汇报、只看演示的决策者，对 AI 能力的判断会系统性偏离现实。建议管理层亲自用 AI 工具完成一次真实任务，否则容易做出错误的产品和投资判断。",
+      "confidence": 4,
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "Sebastian Raschka",
+      "title": "循环 Transformer 与 Qwen4 在 DGX Spark 上的表现，以及开源权重差距",
+      "finding": "Sebastian Raschka 的 12 月 LLM 研究综述聚焦循环 Transformer 架构、Qwen4 在 DGX Spark 上的运行表现，以及开源模型与闭源模型之间正在拉大的能力差距。",
+      "key_data": [
+        "循环 Transformer",
+        "Qwen4",
+        "开源权重差距扩大"
+      ],
+      "judgment": "开源与闭源的差距在扩大而非缩小，这对依赖开源模型的团队是长期风险信号。",
+      "confidence": 3,
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "移动端 AI 的成本与延迟预算：哪些该本地跑，哪些该调云端",
+      "finding": "文章系统梳理了移动端 AI 应用的工程决策框架：哪些推理任务适合在设备本地运行以节省成本和延迟，哪些必须调用云端大模型。给出了成本与延迟的量化权衡思路。",
+      "key_data": [
+        "本地 vs 云端",
+        "成本延迟权衡",
+        "移动端推理"
+      ],
+      "judgment": "端侧 AI 的工程决策正在标准化，这是移动应用接入 AI 的实用指南。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "量子位",
+      "title": "Anthropic CEO 自曝：本可「血洗」AI 圈但忍住了，少赚数十亿美元",
+      "finding": "Anthropic CEO 在采访中表示，公司本可以采取更激进的商业策略「血洗」AI 竞争格局，但出于安全理念主动克制，为此放弃了数十亿美元的潜在收入。",
+      "key_data": [
+        "主动克制",
+        "放弃数十亿美元",
+        "安全优先策略"
+      ],
+      "judgment": "这是 Anthropic 在「安全叙事」上的又一次品牌强化，但结合同日的研究限制争议，外界对其动机的质疑会加剧。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "FAA 吹哨人：AI 系统仓促上线让空管员「困惑又沮丧」",
+      "finding": "美国联邦航空管理局一名空管员举报称，名为 SMART 的 AI 工具被「仓促整合」进空管系统，导致同事普遍感到困惑和沮丧，引发对航空安全的担忧。",
+      "key_data": [
+        "SMART 系统",
+        "仓促上线",
+        "空管员困惑"
+      ],
+      "judgment": "AI 落地高风险行业的典型反面案例：跳过人机协同设计，再好的模型也会制造混乱。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "医疗健康领域 Agentic AI 供应商评估的 13 项战略考量",
+      "finding": "文章提出医疗健康与生命科学领域选择 Agentic AI 供应商时的 13 项评估维度，涵盖合规、数据安全、临床验证等关键考量。",
+      "key_data": [
+        "13 项评估维度",
+        "医疗 Agentic AI",
+        "供应商选型"
+      ],
+      "judgment": "垂直行业 Agent 采购正在形成方法论，医疗是合规门槛最高的试验场。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Maciej Cegłowski",
+      "level": "L2",
+      "quote": "真正用 AI 编程助手写过代码、处理过数据的人，和只在文本框里跟 AI 聊过天的人，对 AI 能力的认知存在明显鸿沟。动手实践过的人判断更准确。",
+      "source": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "实时双向交互模型的技术路线与产品影响",
+      "reason": "三家巨头三天连发，实时交互可能重写语音助手和客服的产品形态，值得系统研究技术差异与落地场景。",
+      "priority": "high"
+    },
+    {
+      "topic": "Anthropic 研究限制政策与 AI 开放生态之争",
+      "reason": "安全与竞争的边界正在模糊，这关系到开发者对模型供应商的信任和锁定风险，值得深挖政策细节与行业反应。",
+      "priority": "high"
+    }
+  ],
+  "summary_one_line": "实时交互模型三连发，Anthropic 陷开放争议",
+  "summary_paragraph": "今天最值得关注的信号是交互范式的转折：OpenAI、谷歌和 Thinking Machines 在三天内连发三款实时双向交互模型，AI 从「一问一答」走向「实时陪伴」，语音助手、客服、教育类产品的体验将被重写。与此同时，Anthropic 因限制外部研究使用其模型而陷入争议，被质疑以安全之名打压竞争对手，开放与封闭的路线之争再度升温。多模态方面，GPT-6.3 Astra 展示了「听声修车」的感官推理能力，说明竞争焦点正从「能看能听」转向「能推理」。一条来自实践者的观察也值得警醒：用过 AI 编程助手的人和只聊过天的人，认知鸿沟正在拉大。",
+  "snapshot": {
+    "date": "2026-12-20",
+    "hf_trending": [
+      {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 4088,
+        "downloads": 110420,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "short_name": "NemoChonk-Nano-95B-A7B-Preview",
+        "likes": 1776,
+        "downloads": 15516,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 10756,
+        "downloads": 423983,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "meta-models/Muse-Glimmer-1.5-30B",
+        "short_name": "Muse-Glimmer-1.5-30B",
+        "likes": 808,
+        "downloads": 4645,
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "muse_glimmer"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "short_name": "NemoChonk-Flash-422B-A24B-Preview",
+        "likes": 658,
+        "downloads": 4434,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "short_name": "ACE-Music-V1-Flash",
+        "likes": 1226,
+        "downloads": 10868,
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "tags": [
+          "ace-music",
+          "safetensors",
+          "music"
+        ],
+        "pipeline_tag": "text-to-audio",
+        "label": "Text To Audio",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "short_name": "Qwen4-35B-A3B-GGUF",
+        "likes": 4399,
+        "downloads": 37639329,
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "tags": [
+          "gguf",
+          "unsloth",
+          "qwen"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 4371,
+        "downloads": 15230957,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "safetensors",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "google/GNM",
+        "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "stars": 3000,
+        "stars_today": 351,
+        "forks": 289,
+        "language": "Python",
+        "url": "https://github.com/google/GNM"
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "stars": 5379,
+        "stars_today": 1319,
+        "forks": 342,
+        "language": "TypeScript",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "name": "sickn33/agentic-awesome-skills",
+        "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c",
+        "stars": 52186,
+        "stars_today": 91,
+        "forks": 7598,
+        "language": "Python",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
+      },
+      {
+        "name": "HiveForensics-AI/knolo-core",
+        "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable",
+        "stars": 477,
+        "stars_today": 21,
+        "forks": 273,
+        "language": "JavaScript",
+        "url": "https://github.com/HiveForensics-AI/knolo-core"
+      },
+      {
+        "name": "mattpocock/skills",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "stars": 353093,
+        "stars_today": 1170,
+        "forks": 29931,
+        "language": "Shell",
+        "url": "https://github.com/mattpocock/skills"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 19323462356622,
+        "total_tokens_str": "19.3T",
+        "api_calls": 0,
+        "change": -33.6,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1099891822172,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": -21.9,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 3,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 876702038783,
+        "total_tokens_str": "877B",
+        "api_calls": 0,
+        "change": -25.6,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 4,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 814853801180,
+        "total_tokens_str": "815B",
+        "api_calls": 0,
+        "change": -27.8,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "org": "meta",
+        "total_tokens": 814074826866,
+        "total_tokens_str": "814B",
+        "api_calls": 0,
+        "change": -2.2,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      },
+      {
+        "rank": 6,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 775187819563,
+        "total_tokens_str": "775B",
+        "api_calls": 0,
+        "change": -22.6,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 7,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 682859213541,
+        "total_tokens_str": "683B",
+        "api_calls": 0,
+        "change": -3.6,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 8,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 662840928163,
+        "total_tokens_str": "663B",
+        "api_calls": 0,
+        "change": -2.8,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 9,
+        "slug": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "Nemotron 3.5 Super VL (free)",
+        "org": "nvidia",
+        "total_tokens": 609975482054,
+        "total_tokens_str": "610B",
+        "api_calls": 0,
+        "change": 7.5,
+        "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
+      },
+      {
+        "rank": 10,
+        "slug": "typesafe/jev-1.14",
+        "name": "Jev 1.14",
+        "org": "typesafe",
+        "total_tokens": 587414761175,
+        "total_tokens_str": "587B",
+        "api_calls": 0,
+        "change": 7.6,
+        "url": "https://openrouter.ai/typesafe/jev-1.14"
+      }
+    ],
+    "hf_summary": "多模态理解模型霸榜，Qwen4系与MoE架构成绝对焦点"
+  }
+}
