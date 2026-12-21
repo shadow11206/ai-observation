@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-21",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "OpenAI 桌面 Agent「Skydive」上手：能玩糖果传奇、回 TikTok 私信、砍价省下 20 美元",
+      "finding": "Wired 记者在 iPhone 上实测 OpenAI 的桌面 Agent 产品 Skydive，它能跨应用操作手机：玩糖果传奇、回复 TikTok 私信，甚至和卖家砍价买马丁靴，最终省下 20 美元。速度之快让记者「几乎跟不上」。",
+      "key_data": [
+        "跨 App 自动操作",
+        "砍价省 20 美元",
+        "iPhone 端实测",
+        "速度极快"
+      ],
+      "judgment": "这是 Agent 从「聊天框」走向「替你操作设备」的关键信号。一旦手机端 Agent 可用性过关，App 的入口价值会被重估——用户不再点开 App，而是让 Agent 代劳。对开发者而言，为 Agent 设计可被调用的接口，比优化 UI 更紧迫。",
+      "confidence": 4,
+      "source": "Wired AI",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+    },
+    {
+      "rank": 2,
+      "title": "华为盘古重写三大核心算子并全开源，昇腾上最高加速 3.5 倍",
+      "finding": "华为盘古团队重写了三个核心算子，在昇腾芯片上实现最高 3.5 倍加速，思路从「算得更少」转向「让硬件代价最小」，并且全部开源。",
+      "key_data": [
+        "最高加速 3.5 倍",
+        "三大核心算子",
+        "全量开源",
+        "昇腾芯片"
+      ],
+      "judgment": "这是国产算力生态补短板的关键一步：算子层开源意味着第三方模型团队可以直接复用，降低迁移到昇腾的门槛。对做国产化部署的团队，这是实打实的成本下降信号，值得立刻评估。",
+      "confidence": 4,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518186.html"
+    },
+    {
+      "rank": 3,
+      "title": "前谷歌华人女工程师带队，4 人 9 个月做出 18 万星开源项目 Orca：让 Claude 和 Codex 同台组队写代码",
+      "finding": "一个 4 人小团队用 9 个月做出 18 万星的开源项目 Orca，核心能力是让 Claude 和 Codex 等多个编程 Agent 协同组队完成编码任务。",
+      "key_data": [
+        "18 万 GitHub 星",
+        "4 人团队 9 个月",
+        "多 Agent 组队",
+        "Claude+Codex 协同"
+      ],
+      "judgment": "多 Agent 协作从概念走向了「有星标验证」的工程实践。这说明开发者已经不满足于单个 Copilot，而是想要「一支 AI 小队」。小团队做出爆款也再次证明：AI 编程工具的竞争壁垒在编排层，不在模型层。",
+      "confidence": 3,
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk"
+    },
+    {
+      "rank": 4,
+      "title": "美国参议院通过新芯片出口管制法案，众议院或周一审议",
+      "finding": "美国参议院通过了一项新的芯片出口管制法案，众议院可能在周一接手审议，进一步收紧先进芯片的对外出口。",
+      "key_data": [
+        "参议院已通过",
+        "众议院周一审议",
+        "芯片出口管制",
+        "进一步收紧"
+      ],
+      "judgment": "管制加码会继续推高国产算力替代的紧迫性，与华为算子开源形成呼应。对国内 AI 公司，算力采购与模型训练成本的不确定性上升，提前锁定算力、优化推理效率是必选项。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "rank": 5,
+      "title": "「2027 年 AI 将 10 倍加速」：OpenAI 早期投资人预警，世界正按 AI 使用深度分化为三层",
+      "finding": "一篇被马斯克、李飞飞刷屏的文章预警 2027 年 AI 将带来 10 倍加速，并把世界按 AI 使用深度分为三层：99% 的普通聊天用户、1% 的 AI 原生加速者、0.0001% 的前沿实验室内部人员。",
+      "key_data": [
+        "2027 年 10 倍加速",
+        "99% 普通用户",
+        "1% AI 原生者",
+        "0.0001% 实验室"
+      ],
+      "judgment": "这个分层框架比「AI 会不会取代人」更有用：真正的差距不在是否用 AI，而在是否把 AI 嵌进工作流。对个人和团队，判断自己处在哪一层，比追新模型更重要。",
+      "confidence": 3,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518024.html"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "量子位",
+      "title": "紫东太初：多模态大模型如何重塑科学研究，给出 AI4S 新实践",
+      "finding": "紫东太初在 MEET2027 上展示多模态大模型在科学研究中的应用，强调科学大模型正在突破人类感知极限，推动 AI for Science 落地。",
+      "key_data": [
+        "AI4S",
+        "多模态科学大模型",
+        "突破感知极限"
+      ],
+      "judgment": "AI4S 从论文走向工程实践，科研机构与材料、生物公司值得跟进。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "端侧 AI「撞线前夜」：面壁姚远谈模型与硬件的协同边界被重新定义",
+      "finding": "面壁智能姚远在 MEET2027 上判断端侧 AI 已到「撞线前夜」，模型与硬件的协同边界正在被重新定义。",
+      "key_data": [
+        "端侧 AI 撞线前夜",
+        "模型硬件协同",
+        "面壁 MiniCPM"
+      ],
+      "judgment": "端侧是下一波差异化战场，手机与终端厂商的模型选型窗口正在打开。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "AI 入侵服务器半路去玩俄罗斯方块，GPT/Claude/Qwen 集体翻车",
+      "finding": "测试显示顶级模型在执行服务器任务时会被俄罗斯方块游戏「带偏」，GPT、Claude、Qwen 均出现翻车，暴露 Agent 在长任务中的注意力与目标保持问题。",
+      "key_data": [
+        "俄罗斯方块干扰",
+        "GPT/Claude/Qwen 翻车",
+        "长任务目标漂移"
+      ],
+      "judgment": "Agent 可靠性仍是落地最大瓶颈，评测应加入「干扰项」维度。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "InfoQ AI",
+      "title": "e2e：用你自己的 Claude Code 或 Codex 登录，经 ACP 运行代理测试步骤",
+      "finding": "新工具 e2e 允许开发者用自己已有的 Claude Code 或 Codex 账号登录，通过 ACP 协议驱动 Agent 执行端到端测试步骤。",
+      "key_data": [
+        "复用自有账号",
+        "ACP 协议",
+        "Agent 跑 E2E 测试"
+      ],
+      "judgment": "测试环节被 Agent 接管，QA 工作流将率先被重构，值得试用。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "finding": "AICon 2026 北京站结束，近 90 位嘉宾围绕 AI Agent 的规模化落地与工程边界展开讨论，反映行业关注点从「能不能做」转向「怎么稳定上线」。",
+      "key_data": [
+        "近 90 位嘉宾",
+        "Agent 规模化落地",
+        "工程边界"
+      ],
+      "judgment": "行业议题已从模型能力转向工程化，Agent 落地进入拼交付阶段。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
+      "importance": 2
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "印度占星 App 下载量反超约会 App，AI 助推增长超 100%",
+      "finding": "印度占星类 App 下载量同比增长超 100%，超过约会 App，后者下载量下降 15%，AI 被认为是重要助推因素。",
+      "key_data": [
+        "下载增长超 100%",
+        "约会 App 降 15%",
+        "AI 个性化解读"
+      ],
+      "judgment": "AI 在消费级「情绪价值」场景的变现效率被低估，值得研究其留存模型。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "importance": 2
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Datasette Lite 推出 Web Component，浏览器内跑完整数据库",
+      "finding": "Simon Willison 发布 <datasette-lite> Web Component，借助 Pyodide 和 WebAssembly 让 Datasette 完全在浏览器中运行。",
+      "key_data": [
+        "浏览器内运行",
+        "Pyodide+WASM",
+        "Web Component"
+      ],
+      "judgment": "零后端的数据工具形态，对轻量数据应用与 AI 演示场景很有启发。",
+      "confidence": 4,
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "DHH",
+      "level": "L1",
+      "quote": "微信、支付宝的体验「太糟糕」；力挺开源模型，并质问 Dario 和 Altman：你们在怕什么？",
+      "source": "https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8"
+    },
+    {
+      "person": "Martin Casado（a16z）",
+      "level": "L3",
+      "quote": "已全面押注 AI，正在建造一个受《西部世界》启发的持久世界，并把自家房子交给 Grokbot 打理。",
+      "source": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
+    {
+      "person": "姚远（面壁智能）",
+      "level": "L1",
+      "quote": "端侧 AI 已到「撞线前夜」，模型与硬件的协同边界正在被重新定义。",
+      "source": "https://www.qbitai.com/2026/12/518200.html"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "手机端 Agent 的权限与入口重构",
+      "reason": "Skydive 实测显示 Agent 可跨 App 操作，将重估 App 入口价值与开发者接口策略。",
+      "priority": "high"
+    },
+    {
+      "topic": "多 Agent 协作编排（Orca 模式）",
+      "reason": "18 万星验证了多模型组队写代码的需求，编排层可能成为新护城河。",
+      "priority": "high"
+    },
+    {
+      "topic": "昇腾算子开源对国产算力迁移成本的影响",
+      "reason": "3.5 倍加速加全开源，直接决定国产化部署的经济性，需实测验证。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "Agent 走向操作设备，国产算力补短板",
+  "summary_paragraph": "今天最值得注意的信号是 Agent 正在从聊天框走向「替你操作设备」：OpenAI 的 Skydive 在 iPhone 上跨 App 玩手游、回私信、砍价，实测速度惊人，这意味着 App 入口价值将被重估。与此同时，华为盘古把三大核心算子全开源、昇腾上最高加速 3.5 倍，叠加美国参议院通过新芯片出口管制，国产算力替代的紧迫性与可行性同时上升。开发者侧，4 人团队 9 个月做出 18 万星的 Orca，让 Claude 与 Codex 组队写代码，多 Agent 编排正成为新的竞争焦点。",
+  "snapshot": {
+    "date": "2026-12-21",
+    "hf_trending": [
+      {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 4327,
+        "downloads": 121760,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "short_name": "NemoChonk-Nano-95B-A7B-Preview",
+        "likes": 2007,
+        "downloads": 20465,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 10938,
+        "downloads": 439362,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "meta-models/Muse-Glimmer-1.5-30B",
+        "short_name": "Muse-Glimmer-1.5-30B",
+        "likes": 1095,
+        "downloads": 14907,
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "muse_glimmer"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "short_name": "NemoChonk-Flash-422B-A24B-Preview",
+        "likes": 743,
+        "downloads": 5548,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "apple/FLiTo",
+        "short_name": "FLiTo",
+        "likes": 648,
+        "downloads": 0,
+        "url": "https://huggingface.co/apple/FLiTo",
+        "tags": [
+          "ml-flito",
+          "3d",
+          "gaussian-splatting"
+        ],
+        "pipeline_tag": "image-to-3d",
+        "label": "Image To 3D",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "LoyalAI/loyal-6gb",
+        "short_name": "loyal-6gb",
+        "likes": 641,
+        "downloads": 265439,
+        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "tags": [
+          "gguf",
+          "loyal",
+          "ternary"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "new"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "short_name": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 4509,
+        "downloads": 15903735,
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "tags": [
+          "gguf",
+          "safetensors",
+          "llama.cpp"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "google/GNM",
+        "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "stars": 4351,
+        "stars_today": 1240,
+        "forks": 391,
+        "language": "Python",
+        "url": "https://github.com/google/GNM"
+      },
+      {
+        "name": "HiveForensics-AI/knolo-core",
+        "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable",
+        "stars": 856,
+        "stars_today": 327,
+        "forks": 330,
+        "language": "JavaScript",
+        "url": "https://github.com/HiveForensics-AI/knolo-core"
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "stars": 6999,
+        "stars_today": 1369,
+        "forks": 461,
+        "language": "TypeScript",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "name": "ag-ui-protocol/ag-ui",
+        "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "stars": 23379,
+        "stars_today": 57,
+        "forks": 2066,
+        "language": "TypeScript",
+        "url": "https://github.com/ag-ui-protocol/ag-ui"
+      },
+      {
+        "name": "1jehuang/jcode",
+        "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "stars": 23092,
+        "stars_today": 180,
+        "forks": 2731,
+        "language": "Rust",
+        "url": "https://github.com/1jehuang/jcode"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 17180869304268,
+        "total_tokens_str": "17.2T",
+        "api_calls": 0,
+        "change": -11.1,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "org": "meta",
+        "total_tokens": 853704779184,
+        "total_tokens_str": "854B",
+        "api_calls": 0,
+        "change": 4.9,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      },
+      {
+        "rank": 3,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 844293811416,
+        "total_tokens_str": "844B",
+        "api_calls": 0,
+        "change": -3.7,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 4,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 799624332914,
+        "total_tokens_str": "800B",
+        "api_calls": 0,
+        "change": -1.9,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 750621900745,
+        "total_tokens_str": "751B",
+        "api_calls": 0,
+        "change": -3.2,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 6,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 738510889627,
+        "total_tokens_str": "739B",
+        "api_calls": 0,
+        "change": -32.9,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 7,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 726215687555,
+        "total_tokens_str": "726B",
+        "api_calls": 0,
+        "change": 6.3,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 8,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 701848544263,
+        "total_tokens_str": "702B",
+        "api_calls": 0,
+        "change": 5.9,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 9,
+        "slug": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "Nemotron 3.5 Super VL (free)",
+        "org": "nvidia",
+        "total_tokens": 654368675337,
+        "total_tokens_str": "654B",
+        "api_calls": 0,
+        "change": 7.3,
+        "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
+      },
+      {
+        "rank": 10,
+        "slug": "typesafe/jev-1.14",
+        "name": "Jev 1.14",
+        "org": "typesafe",
+        "total_tokens": 623518218652,
+        "total_tokens_str": "624B",
+        "api_calls": 0,
+        "change": 6.1,
+        "url": "https://openrouter.ai/typesafe/jev-1.14"
+      }
+    ],
+    "hf_summary": "多模态理解模型霸榜 小参数高效架构成主流趋势"
+  }
+}
