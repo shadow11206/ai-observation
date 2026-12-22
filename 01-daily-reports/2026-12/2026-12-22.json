@@ -3,253 +3,252 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "Anthropic 发布 Claude 5.6 Sonnet 与 Opus，重夺模型王座",
-      "finding": "Anthropic 在圣诞前发布 Claude Sonnet 5.6 和 Opus 5.6，价格与前代持平但能力大幅升级，Opus 5.6 在 Artificial Analysis 智能指数上以不到一半的单任务成本登顶第一，编程能力双超 GPT-6.3 Astra。",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：智能指数登顶，单任务成本降 10 倍",
+      "finding": "Anthropic 赶在圣诞节前发布了两款新模型，价格与前代持平，但能力大幅提升。Opus 5.6 在 Artificial Analysis 智能指数上拿下第一，同时单任务成本不到前代的一半，被开发者称为“智能成本下降 10 倍”。新模型还增强了 3D 相关能力。",
       "key_data": [
-        "智能指数登顶第一",
-        "单任务成本减半",
-        "编程双超 GPT-6.3",
-        "价格持平"
+        "智能指数第一",
+        "单任务成本降10倍",
+        "价格与前代持平",
+        "增强3D能力"
       ],
-      "judgment": "这是 Anthropic 在年底打出的一记重拳，用同等价格换取能力跃升，直接压制 OpenAI 的定价空间。对开发者而言，模型选型的天平再次向 Claude 倾斜，尤其编程场景的性价比优势明显。",
+      "judgment": "这是今年最实质的一次模型迭代：能力提升的同时成本大幅下降，意味着“用得起的前沿智能”正在成为现实。对开发者而言，Agent 类应用的 token 成本瓶颈被显著打开；对竞争对手而言，年底前必须回应，否则定价权会被进一步压缩。",
       "confidence": 4,
-      "source": "Simon Willison / 量子位",
+      "source": "Simon Willison / Latent Space",
       "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
       "rank": 2,
-      "title": "OpenAI 推出 Voyager 计划，向企业和研究者开放下一代能力",
-      "finding": "OpenAI 发布 Voyager 项目，让企业和研究者提前获得下一代 AI 能力，用于解决长期难题和实现此前不可能的结果。这是 OpenAI 在商业化路径上的新尝试，从卖 API 转向卖“前沿能力访问权”。",
+      "title": "OpenAI 推出 Voyager 计划，向企业和研究者开放“下一代能力”",
+      "finding": "OpenAI 宣布了一个名为 Voyager 的新项目，让公司和研究者提前接触尚未公开的下一代 AI 能力，用来解决长期难题。官方措辞强调“此前不可能实现的结果”，但没有披露具体模型或时间表。",
       "key_data": [
-        "下一代能力访问",
+        "提前接触下一代能力",
         "面向企业与研究者",
-        "解决长期难题"
+        "未披露具体模型"
       ],
-      "judgment": "OpenAI 正在把“前沿模型”本身产品化，Voyager 本质是能力分级售卖的新包装。对竞争对手是压力，对大型企业客户则是绑定关系的新钩子，值得关注其定价与准入机制。",
+      "judgment": "这是典型的“能力预售”策略：在正式发布前锁定高价值客户和研究者，同时收集真实场景反馈。对产品经理的启示是，前沿实验室的竞争已从“发布模型”转向“提前绑定用户”，企业采购窗口正在前移。",
       "confidence": 4,
       "source": "OpenAI Blog",
       "url": "https://openai.com/index/voyager"
     },
     {
       "rank": 3,
-      "title": "GPT-Ada 助力物理学家攻克数十年难题，两篇预印本出炉",
-      "finding": "物理学家借助 GPT-Ada 在两篇预印本中描述了如何建模加速膨胀的宇宙，并更接近实时模拟标准模型。这是 AI 在基础科学领域从“辅助工具”走向“研究伙伴”的标志性案例。",
+      "title": "GPT-Ada 帮助物理学家攻克数十年难题，AI 进入基础科学验证阶段",
+      "finding": "OpenAI 发布案例称，GPT-Ada 帮助物理学家在困扰学界数十年的问题上取得进展，相关讨论在 Hacker News 获得 356 分、166 条评论。这是 AI 从“辅助写作”走向“参与真实科研推理”的一个具体样本。",
       "key_data": [
-        "两篇预印本",
-        "加速膨胀宇宙建模",
-        "实时模拟标准模型"
+        "356 HN 热度",
+        "166 条讨论",
+        "数十年未解问题"
       ],
-      "judgment": "AI 进入硬核科研的验证阶段，不再是演示而是产出可发表成果。这对科研机构和模型厂商都是信号：科学发现可能成为下一个高价值应用场景，也是模型能力的最硬核背书。",
-      "confidence": 4,
-      "source": "OpenAI Blog / Hacker News",
-      "url": "https://openai.com/index/gpt-ada-physics"
+      "judgment": "科学发现是 AI 能力最硬的试金石。如果这类案例能持续复现，AI 的叙事将从“效率工具”升级为“科研基础设施”，这会直接影响高校、实验室和科研经费的分配逻辑。",
+      "confidence": 3,
+      "source": "Hacker News / OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics/"
     },
     {
       "rank": 4,
-      "title": "Anthropic 开源新语言 Rattle，目标比 Rust 快 10 倍",
-      "finding": "Anthropic 开源名为 Rattle 的新编程语言，定位是“终结写给人看的代码”，目标性能比 Rust 快 10 倍。这是 AI 公司首次直接介入编程语言层，试图为 AI 生成代码定义新范式。",
+      "title": "DeepMind 可解释性研究员 Neel Nanda 因“前沿推进过快”辞职，呼吁政府干预",
+      "finding": "Google DeepMind 的可解释性研究员 Neel Nanda 宣布辞职，理由是担心 AI 发展速度过快，并认为现有安全机制不足，呼吁政府介入放缓前沿 AI 开发。这是近期又一位因安全节奏问题离开大实验室的研究者。",
       "key_data": [
-        "开源新语言",
-        "比 Rust 快 10 倍",
-        "面向 AI 生成代码"
+        "可解释性研究员",
+        "呼吁政府干预",
+        "近期第二起离职"
       ],
-      "judgment": "这是 Anthropic 从模型层向工具链层延伸的战略动作。如果 Rattle 被 AI 编程工具采纳，可能重塑代码生成与执行的底层标准，开发者需要关注其生态落地而非仅看性能宣传。",
-      "confidence": 3,
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z"
+      "judgment": "安全人才流失正在从个案变成趋势信号。对行业而言，这意味着前沿实验室的“安全叙事”与内部研究者的真实判断之间出现裂缝；对监管者而言，这是推动立法的现成论据。",
+      "confidence": 4,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
     },
     {
       "rank": 5,
-      "title": "Jeff Dean、吴恩达等 75 位大佬联名阻击开源“实名制”",
-      "finding": "Jeff Dean、吴恩达等 75 位行业领袖联名反对对开源模型实施实名制监管，认为闭源巨头手中的 AI 更危险。这场争论把开源监管推到了政策博弈的中心。",
+      "title": "YC 完成 AI 原生转型：批次内公司可达 200 万美元 ARR，下一个大市场是“为 Agent 而建”",
+      "finding": "Latent Space 的 Forward Deployed 播客专访 YC 合伙人 Jared Friedman，讲述 YC 如何从内部完成 AI 原生改造。关键信息是：YC 公司现在能在批次期间做到 200 万美元 ARR，而下一个大市场是“为 Agent 而不是为人构建产品”。",
       "key_data": [
-        "75 位联名",
-        "反对开源实名制",
-        "闭源更危险"
+        "批次内200万美元ARR",
+        "为Agent而建",
+        "AI原生转型"
       ],
-      "judgment": "开源与闭源的监管天平正在被重新争夺。对开源社区是利好信号，但政策走向仍取决于立法博弈，开发者应关注后续法规草案对模型发布门槛的实际影响。",
+      "judgment": "这是创业供给侧的结构性信号：AI 让早期公司收入曲线陡峭化，同时“用户”的定义正在从人变成 Agent。做产品的团队需要重新思考：你的产品是给人用的，还是给 Agent 调用的？",
       "confidence": 3,
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5"
+      "source": "Latent Space",
+      "url": "https://latent.space/p/yc-ai/"
     }
   ],
   "model_tech": [
     {
-      "source": "Hugging Face Blog",
-      "title": "LiquidAI 发布 DFlash2 草稿模型，笔记本和手机端 LFM3 提速最高 4.5 倍",
-      "finding": "LiquidAI 推出 DFlash2 草稿模型，让 LFM3 在笔记本和手机上推理速度最高提升 4.5 倍，主打端侧高效部署。",
+      "source": "Sebastian Raschka",
+      "title": "循环 Transformer、Qwen4 跑上 DGX Spark，以及开源权重差距",
+      "finding": "Raschka 在最新一期通讯中讨论了循环 Transformer 架构、Qwen4 在 DGX Spark 上的运行表现，以及开源权重模型与闭源前沿之间的差距问题。",
       "key_data": [
-        "提速 4.5 倍",
-        "端侧部署",
-        "草稿模型加速"
+        "循环Transformer",
+        "Qwen4",
+        "DGX Spark"
       ],
-      "judgment": "端侧推理效率再上台阶，小模型在本地设备的可用性显著增强。",
+      "judgment": "开源与闭源的差距仍是行业核心张力，架构创新（循环 Transformer）值得持续跟踪。",
+      "confidence": 3,
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "importance": 3
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "LiquidAI 的 DFlash2 草稿模型让 LFM3 在手机和笔记本上提速最高 4.5 倍",
+      "finding": "LiquidAI 发布 DFlash2 草稿模型技术，使 LFM3 模型在笔记本和手机等端侧设备上的推理速度最高提升 4.5 倍。",
+      "key_data": [
+        "提速4.5倍",
+        "端侧设备",
+        "草稿模型"
+      ],
+      "judgment": "端侧推理效率是消费级 AI 落地的关键变量，4.5 倍提速有实际产品意义。",
       "confidence": 4,
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "importance": 3
     },
     {
-      "source": "ArXiv cs.CL",
-      "title": "TriAD：三模式自回归-扩散混合语言模型",
-      "finding": "研究者提出 TriAD，将自回归与扩散解码结合，一次前向可预测多个 token，试图突破标准自回归逐 token 生成的吞吐瓶颈。",
+      "source": "Hugging Face Blog",
+      "title": "从提示到行动：在 Isaac Sim 与 Jetson Orin Nano 上实现 Microduck 的 Agent 控制",
+      "finding": "NVIDIA 与 Hugging Face 合作展示了一个端到端案例：用自然语言提示直接控制仿真环境中的 Microduck 机器人，并部署到 Jetson Orin Nano 边缘设备。",
       "key_data": [
-        "自回归+扩散混合",
-        "多 token 并行预测",
-        "吞吐瓶颈"
+        "自然语言控制",
+        "Isaac Sim",
+        "Jetson Orin Nano"
       ],
-      "judgment": "混合解码是提升推理吞吐的务实路线，值得关注其工程落地。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.29567",
+      "judgment": "具身智能的“提示到行动”链路正在标准化，边缘部署门槛在下降。",
+      "confidence": 4,
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "importance": 3
     },
     {
-      "source": "ArXiv cs.AI",
-      "title": "NVIDIA-Labs 开放计算机代理 NOCA：安全可扩展的电脑操作",
-      "finding": "NVIDIA 实验室发布 NOCA，让代理通过图形界面、浏览器和 shell 操作机器，完成无 API 可用的工作流，强调安全与可扩展。",
+      "source": "MIT Technology Review",
+      "title": "生物学家为何预感 AI 清算即将到来",
+      "finding": "MIT 科技评论报道，Anthropic 上周发布了 250 多份科学相关材料后，生物学界开始感到 AI 带来的压力与“清算”临近，讨论集中在研究范式被重构的焦虑。",
       "key_data": [
-        "图形界面操作",
-        "无 API 工作流",
-        "安全可扩展"
+        "250+份科学材料",
+        "生物学界焦虑",
+        "研究范式重构"
       ],
-      "judgment": "Computer-use 代理进入基础设施化阶段，企业自动化边界被拓宽。",
+      "judgment": "AI 对科研行业的冲击正从工具层进入职业层，生物学可能是下一个被重塑的领域。",
       "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.29645",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "importance": 3
-    },
-    {
-      "source": "ArXiv cs.CL",
-      "title": "LLM 在用户使用比喻表达时会给出更严厉的评判",
-      "finding": "研究发现 LLM 在评判他人及其工作时，面对比喻性表达会给出更苛刻的结论，涉及道德建议和论文评审等场景。",
-      "key_data": [
-        "比喻表达",
-        "评判更严厉",
-        "评审场景"
-      ],
-      "judgment": "AI 评审的隐性偏见被揭示，用于评审系统前需做校准。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.29571",
-      "importance": 2
     }
   ],
   "company_product": [
     {
-      "source": "OpenAI Blog",
-      "title": "OpenAI 用 GPT-Ada 两周做出两款游戏",
-      "finding": "OpenAI 用 GPT-Ada 在两周内完成两款游戏开发，其中一款与电影制作人合作改编 CRITTERZ，另一款 Bite Size Town 从零构建。",
+      "source": "TechCrunch AI",
+      "title": "OpenAI 为网络安全从业者放宽模型限制，推出专用安全模型",
+      "finding": "面对企业客户的抱怨，OpenAI 发布了一款面向网络安全防御者的专用模型，放宽了此前对安全相关请求的限制，帮助防御方更快修补系统。",
       "key_data": [
-        "两周两款游戏",
-        "从零构建",
-        "电影合作改编"
+        "专用安全模型",
+        "放宽限制",
+        "面向防御方"
       ],
-      "judgment": "游戏开发周期被压缩到周级，AI 原生内容生产进入实操阶段。",
+      "judgment": "安全领域是“能力与管控”矛盾最尖锐的场景，OpenAI 选择向企业需求倾斜，说明商业化压力正在压过保守策略。",
       "confidence": 4,
-      "url": "https://openai.com/index/next-generation-game-development",
-      "importance": 3
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "importance": 4
     },
     {
       "source": "TechCrunch AI",
-      "title": "OpenAI 为网络安全从业者放宽模型限制",
-      "finding": "面对企业客户抱怨，OpenAI 发布新的网络安全模型，帮助防御方更快修补系统，放宽了此前对安全用途的限制。",
+      "title": "Google 删除“AI 搜索导致流量下降”的博客文章，称是“编辑失误”",
+      "finding": "Google Cloud 一篇讨论 AI 搜索与网站流量下降的博客文章被删除，公司解释称该文表述过于宽泛，不代表 Search 团队的官方立场。",
       "key_data": [
-        "网络安全专用模型",
-        "放宽限制",
-        "企业投诉驱动"
+        "博客被删除",
+        "称编辑失误",
+        "AI搜索流量争议"
       ],
-      "judgment": "安全场景是模型能力变现的高价值切口，限制与需求的平衡在调整。",
+      "judgment": "删稿本身就是信号：AI 搜索对内容生态的冲击已大到 Google 不愿公开承认，内容行业的焦虑有据可依。",
       "confidence": 4,
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "importance": 3
-    },
-    {
-      "source": "量子位",
-      "title": "紫东太初开源 4B 具身新模型，参数砍半能力反升",
-      "finding": "紫东太初开源 4B 参数具身智能模型，聚焦物理世界感知与本体控制，实现“一脑多形”真机稳定运行，参数减半但能力提升。",
-      "key_data": [
-        "4B 参数",
-        "一脑多形",
-        "真机稳定运行"
-      ],
-      "judgment": "小参数具身模型开源，降低机器人厂商的模型门槛，利好国产具身生态。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/518393.html",
-      "importance": 3
-    },
-    {
-      "source": "量子位",
-      "title": "vLLM 上海年度收官：GitHub 破 9.6 万星，昇腾成核心共建方",
-      "finding": "vLLM 年度活动披露 GitHub 星数突破 9.6 万，3700+ 贡献者，23 款新模型实现 Day 0 支持，华为昇腾成为核心共建方。",
-      "key_data": [
-        "9.6 万星",
-        "3700+ 贡献者",
-        "23 款模型 Day 0",
-        "昇腾共建"
-      ],
-      "judgment": "推理框架生态与国产算力深度绑定，昇腾的软件栈话语权在提升。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/518337.html",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "importance": 3
     },
     {
       "source": "Wired AI",
-      "title": "华为 Atlas 950 挑战英伟达，配套自研 AI 模型",
-      "finding": "Wired 记者实地体验华为 Atlas 950，称这是中国在 AI 军备竞赛中最好的追赶尝试，华为还开发了配套 AI 模型帮助企业使用该硬件。",
+      "title": "华为 Atlas 950 挑战英伟达：中国 AI 算力的最好一次尝试",
+      "finding": "Wired 记者实地体验华为 Atlas 950，认为这是中国在 AI 算力竞赛中最好的一次追赶尝试，华为还开发了配套的自定义 AI 模型帮助企业使用该硬件。",
       "key_data": [
         "Atlas 950",
-        "配套自研模型",
+        "配套自定义模型",
         "挑战英伟达"
       ],
-      "judgment": "国产算力从硬件追赶转向“硬件+模型”打包方案，生态战才刚开始。",
-      "confidence": 3,
+      "judgment": "硬件+模型捆绑是华为的差异化路径，短期内难撼动英伟达，但会加速中国市场的算力替代。",
+      "confidence": 4,
       "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
       "importance": 3
+    },
+    {
+      "source": "Wired AI",
+      "title": "美国国会通过芯片管制法案，把对华 AI 芯片战握在自己手里",
+      "finding": "美国国会通过了一系列旨在减缓中国先进 AI 发展的措施，报道称英伟达 CEO 黄仁勋的相关事务刺激了国会采取行动。",
+      "key_data": [
+        "国会通过法案",
+        "对华芯片管制",
+        "黄仁勋相关事务"
+      ],
+      "judgment": "政策风险重新成为算力供应链的最大变量，中国 AI 公司的采购与自研节奏都会受影响。",
+      "confidence": 4,
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "东阳光未来实验室推出灵巧操作标准化数据方案，8 台相机裸手捕捉千万帧数据",
+      "finding": "东阳光未来实验室发布了一套标准化“超清教材”数据方案，不用数据手套，用 8 台相机即可裸手捕捉 400Hz 的灵巧操作数据，规模达千万帧。",
+      "key_data": [
+        "8台相机",
+        "400Hz",
+        "千万帧数据"
+      ],
+      "judgment": "灵巧操作数据的标准化是具身智能的卡脖子环节，这类“数据教材”可能成为行业基础设施。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "importance": 2
     }
   ],
   "opinions": [
     {
       "person": "Satya Nadella",
       "level": "L3",
-      "quote": "AI 实验室制造了网络安全危机，然后又靠这场危机赚钱。",
+      "quote": "AI 实验室制造了网络安全危机，然后又靠解决自己制造的危机赚钱。",
       "source": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     },
     {
       "person": "Neel Nanda",
       "level": "L1",
-      "quote": "因对前沿 AI 推进速度的担忧从 Google DeepMind 辞职，呼吁政府干预放缓前沿开发。",
+      "quote": "前沿 AI 推进速度过快，现有安全机制不足，需要政府介入放缓开发节奏。",
       "source": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
     },
     {
       "person": "Jared Friedman",
       "level": "L2",
-      "quote": "YC 公司在本批次内就能做到 200 万美元 ARR，下一个大市场是为代理而非人类构建产品。",
+      "quote": "YC 公司现在能在批次期间做到 200 万美元 ARR，下一个大市场是为 Agent 而不是为人构建产品。",
       "source": "https://latent.space/p/yc-ai/"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "Claude 5.6 与 GPT-6.3 的编程能力实测对比",
-      "reason": "年底旗舰模型正面交锋，直接影响开发者选型与成本结构。",
+      "topic": "Claude 5.6 的“智能成本下降 10 倍”对 Agent 应用经济模型的影响",
+      "reason": "成本结构变化会重写 Agent 产品的定价与可行性边界，值得做量化测算。",
       "priority": "high"
     },
     {
-      "topic": "Anthropic Rattle 语言的技术路线与生态可行性",
-      "reason": "AI 公司介入编程语言层是全新变量，需评估其真实落地路径。",
+      "topic": "“为 Agent 而建”的产品范式：接口、计费与身份体系如何重构",
+      "reason": "YC 的判断指向新市场，但具体产品形态和商业模式尚不清晰，值得系统梳理。",
       "priority": "high"
     },
     {
-      "topic": "开源模型实名制监管博弈的立法走向",
-      "reason": "75 位大佬联名意味着政策窗口临近，将影响开源发布门槛。",
+      "topic": "AI 实验室安全人才流失潮与监管窗口",
+      "reason": "连续离职事件可能改变政策讨论节奏，需要跟踪人物与机构动向。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "Claude 5.6 登顶，OpenAI 推 Voyager 分级卖能力",
-  "summary_paragraph": "今天的主角是 Anthropic：Claude Sonnet 5.6 与 Opus 5.6 以持平价格实现能力跃升，Opus 5.6 登顶智能指数且单任务成本减半，编程能力压过 GPT-6.3 Astra，年底模型王座易主。OpenAI 则以 Voyager 计划把“下一代能力”分级售卖，并用 GPT-Ada 在物理科研和游戏开发上拿出可验证成果，试图用应用深度对冲模型排名。与此同时，Anthropic 开源 Rattle 语言、75 位大佬联名反对开源实名制、Neel Nanda 因安全担忧离职，三条线索共同指向一个趋势：AI 竞争正从模型参数转向工具链、监管与安全话语权的多维博弈。",
+  "summary_one_line": "Claude 5.6 登顶且成本骤降，AI 进入“便宜的前沿智能”阶段。",
+  "summary_paragraph": "今天的主线是“能力更强、成本更低”：Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，智能指数登顶的同时单任务成本大幅下降，被开发者称为智能成本下降 10 倍，这直接打开了 Agent 类应用的经济空间。OpenAI 一边用 Voyager 计划提前锁定企业与研究者，一边为网络安全从业者放宽模型限制，商业化姿态明显。与此同时，DeepMind 可解释性研究员因担心前沿推进过快而辞职，Nadella 公开批评 AI 实验室“制造危机再从中获利”，安全与商业的张力在年底集中显现。YC 则给出创业侧信号：批次内 200 万美元 ARR 成为可能，下一个大市场是“为 Agent 而建”。",
   "snapshot": {
     "date": "2026-12-22",
     "hf_trending": [
       {
         "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "short_name": "NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 2233,
+        "likes": 2277,
         "downloads": 24547,
         "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "tags": [
@@ -265,7 +264,7 @@
       {
         "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "short_name": "DeepSeek-V4.1-Flash-1214",
-        "likes": 4548,
+        "likes": 4594,
         "downloads": 134345,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "tags": [
@@ -281,7 +280,7 @@
       {
         "name": "meta-models/Muse-Glimmer-1.5-30B",
         "short_name": "Muse-Glimmer-1.5-30B",
-        "likes": 1329,
+        "likes": 1373,
         "downloads": 24309,
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "tags": [
@@ -297,7 +296,7 @@
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 11117,
+        "likes": 11158,
         "downloads": 455790,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -313,7 +312,7 @@
       {
         "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
         "short_name": "NemoChonk-Flash-422B-A24B-Preview",
-        "likes": 822,
+        "likes": 830,
         "downloads": 6537,
         "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
         "tags": [
@@ -329,7 +328,7 @@
       {
         "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "short_name": "Nemotron-Labs-Cascade-3-30B-A3B",
-        "likes": 740,
+        "likes": 768,
         "downloads": 7907,
         "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "tags": [
@@ -345,7 +344,7 @@
       {
         "name": "apple/FLiTo",
         "short_name": "FLiTo",
-        "likes": 773,
+        "likes": 793,
         "downloads": 0,
         "url": "https://huggingface.co/apple/FLiTo",
         "tags": [
@@ -361,7 +360,7 @@
       {
         "name": "LoyalAI/loyal-6gb",
         "short_name": "loyal-6gb",
-        "likes": 742,
+        "likes": 764,
         "downloads": 302373,
         "url": "https://huggingface.co/LoyalAI/loyal-6gb",
         "tags": [
@@ -379,50 +378,161 @@
       {
         "name": "sickn33/agentic-awesome-skills",
         "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c",
-        "stars": 53465,
+        "stars": 53829,
         "stars_today": 753,
-        "forks": 7704,
+        "forks": 7737,
         "language": "Python",
         "url": "https://github.com/sickn33/agentic-awesome-skills"
       },
       {
         "name": "Leonxlnx/cinetic",
         "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 8991,
+        "stars": 9590,
         "stars_today": 1926,
-        "forks": 579,
+        "forks": 600,
         "language": "TypeScript",
         "url": "https://github.com/Leonxlnx/cinetic"
       },
       {
         "name": "google/GNM",
         "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "stars": 6780,
+        "stars": 7427,
         "stars_today": 1839,
-        "forks": 596,
+        "forks": 649,
         "language": "Python",
         "url": "https://github.com/google/GNM"
       },
       {
         "name": "openhackai/OpenHack",
         "desc": "The #1 Open Source Pentest Harness",
-        "stars": 4141,
+        "stars": 4453,
         "stars_today": 1134,
-        "forks": 671,
+        "forks": 708,
         "language": "TypeScript",
         "url": "https://github.com/openhackai/OpenHack"
       },
       {
         "name": "debpalash/VoiceStudio",
         "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, vi",
-        "stars": 133236,
+        "stars": 133720,
         "stars_today": 1640,
-        "forks": 14976,
+        "forks": 15009,
         "language": "Python",
         "url": "https://github.com/debpalash/VoiceStudio"
       }
     ],
-    "openrouter_ranking": [],
-    "hf_summary": "多模态理解模型霸榜且MoE架构成主流，小体量高效模型正受追捧"
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 19920523587728,
+        "total_tokens_str": "19.9T",
+        "api_calls": 0,
+        "change": 15.9,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1159098294692,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": 37.3,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 3,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 1038603792165,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": 40.6,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 4,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 1008009790808,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": 34.3,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1001076518988,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": 25.2,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 6,
+        "slug": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "org": "meta",
+        "total_tokens": 924400351228,
+        "total_tokens_str": "924B",
+        "api_calls": 0,
+        "change": 8.3,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      },
+      {
+        "rank": 7,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 743301667596,
+        "total_tokens_str": "743B",
+        "api_calls": 0,
+        "change": 2.4,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 8,
+        "slug": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "Nemotron 3.5 Super VL (free)",
+        "org": "nvidia",
+        "total_tokens": 657664944504,
+        "total_tokens_str": "658B",
+        "api_calls": 0,
+        "change": 0.5,
+        "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
+      },
+      {
+        "rank": 9,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 539699948248,
+        "total_tokens_str": "540B",
+        "api_calls": 0,
+        "change": -23.1,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 10,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 534944668471,
+        "total_tokens_str": "535B",
+        "api_calls": 0,
+        "change": 23.5,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      }
+    ],
+    "hf_summary": "多模态理解已彻底统治榜单 文本生成退居二线"
   }
 }
