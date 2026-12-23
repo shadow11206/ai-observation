@@ -3,270 +3,247 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "Claude Opus 5.6 与 Sonnet 5.6 发布：智能成本骤降 10 倍，但开发者因预训练安全限制发起 #DeClaude 抗议",
-      "finding": "Anthropic 发布新一代 Claude Opus 5.6 和 Sonnet 5.6，在多项基准上达到 SOTA，同时将“智能成本”降低约 10 倍。但开发者社区对 Anthropic 在预训练阶段加入的安全护栏强烈不满，发起 #DeClaude 话题抵制，认为限制过度影响了模型可用性。",
+      "title": "Mistral 成立科学发现团队，向科学家开放前沿模型",
+      "finding": "欧洲 AI 公司 Mistral 宣布成立专门面向科学研究的团队 Mistral Discovery，将开放模型、数据集和工具给物理、化学、数学领域的科学家使用。这是继 OpenAI、Google 之后又一家把「AI 做科学」当作独立战略方向的头部实验室。",
       "key_data": [
-        "智能成本降 10 倍",
-        "Opus/Sonnet 双版本",
-        "#DeClaude 抗议",
-        "SOTA 基准"
-      ],
-      "judgment": "这是模型能力与治理策略的正面碰撞。成本骤降会加速 Claude 在企业与开发场景的渗透，但安全限制引发的开发者反弹说明：在能力趋同的竞争格局下，可用性和信任感正在成为新的护城河。Anthropic 需要在安全叙事和开发者体验之间找到平衡，否则可能把用户推向竞品。",
-      "confidence": 4,
-      "source": "Latent Space / InfoQ",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
-    },
-    {
-      "rank": 2,
-      "title": "Mistral 成立科学专用研究团队 Mistral Discovery，开放模型、数据集与工具",
-      "finding": "Mistral AI 宣布成立名为 Mistral Discovery 的新研究团队，专注服务物理、化学、数学等领域的科学家，将开放模型、数据集和工具。该消息在 Hacker News 获得近 1300 分，成为当日最热讨论之一。",
-      "key_data": [
+        "Mistral Discovery",
         "开放模型+数据集",
         "物理/化学/数学",
-        "HN 1297 分",
-        "科学专用团队"
+        "HN 1474 分"
       ],
-      "judgment": "这是欧洲开源阵营向“科学 AI”高地的明确卡位。与 OpenAI、Google 的通用路线不同，Mistral 选择以开放生态切入科研场景，既能差异化竞争，也能借科学家社区建立数据与信任壁垒。对科研机构和开发者而言，这是难得的开放选项；对闭源巨头，则是一次垂直场景的侧翼挑战。",
+      "judgment": "科学发现正在从「AI 的一个应用场景」升级为「独立赛道」。对科研机构和药企来说，未来两年可用的开源科学模型会明显增多；对闭源厂商而言，科学场景可能成为开源阵营撕开的口子。",
       "confidence": 4,
       "source": "Mistral AI Blog / Hacker News",
       "url": "https://mistral.ai/news/mistral-discovery/"
     },
     {
-      "rank": 3,
-      "title": "OpenAI 发布 GPT-6.3 Astra 驱动的金融服务版 ChatGPT",
-      "finding": "OpenAI 推出面向金融服务行业的 ChatGPT 新版本，底层升级为 GPT-6.3 Astra，强化金融推理、金融搜索、公司筛选工具，并扩展了金融数据覆盖。这是 OpenAI 在垂直行业产品化上的又一次加码。",
+      "rank": 2,
+      "title": "OpenAI 发布 GPT-6.3 Astra，金融版 ChatGPT 上线",
+      "finding": "OpenAI 推出 ChatGPT 金融服务专版，底层升级到 GPT-6.3 Astra，强化了金融推理、金融搜索、公司筛选和金融数据接入能力。这是 GPT-6 系列首次以垂直行业产品形态落地。",
       "key_data": [
         "GPT-6.3 Astra",
         "金融推理增强",
         "公司筛选工具",
         "金融数据扩展"
       ],
-      "judgment": "OpenAI 正在把通用模型能力封装成行业解决方案，直接切入金融这一高价值、高付费意愿的市场。这对彭博、FactSet 等传统金融数据服务商构成直接压力，也意味着模型厂商的竞争正从“谁的模型强”转向“谁能在具体工作流里交付结果”。",
+      "judgment": "模型厂商的竞争正从「通用能力」转向「垂直工作流」。金融是付费意愿最强的场景之一，OpenAI 亲自下场做行业版，会直接挤压 Bloomberg、FactSet 类数据终端和垂直 AI 创业公司的空间。",
       "confidence": 5,
       "source": "OpenAI Blog",
       "url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
-      "rank": 4,
-      "title": "Google DeepMind 为 AI Agent 引入实时安全监督机制",
-      "finding": "Google DeepMind 发布博客，介绍其为 AI Agent 内置的安全监督 Agent，并给出早期评估结果。该机制旨在对 Agent 的实时行为进行监控和干预，降低自主执行带来的风险。",
+      "rank": 3,
+      "title": "Google DeepMind 为 AI Agent 加上实时安全监督",
+      "finding": "DeepMind 发布内置安全监督 Agent 的早期评估，让 AI Agent 在执行任务时能被实时监控和拦截风险行为。这是把「Agent 安全」从论文概念推进到产品级基础设施的一步。",
       "key_data": [
         "实时安全监督",
         "内置监督 Agent",
-        "早期评估",
-        "Agent 行为监控"
+        "早期评估发布"
       ],
-      "judgment": "Agent 从“能做事”走向“能放心做事”，安全监督正在成为产品标配而非附加项。DeepMind 此举释放的信号是：下一阶段 Agent 竞争的关键不只是能力上限，而是可控性和可审计性。对企业客户来说，这比多几个功能点更能决定采购决策。",
+      "judgment": "Agent 大规模落地最大的拦路虎不是能力而是可控性。谁先把「可监督、可审计」做成默认能力，谁就更容易拿到企业订单——这对所有做 Agent 的团队都是必答题。",
       "confidence": 5,
       "source": "Google DeepMind Blog",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
-      "rank": 5,
-      "title": "Claude Code 之父发表长文：人类只剩想象力，已一年没手写代码",
-      "finding": "被称作“Claude Code 之父”的人物发表长文，称自己已经一年没有手写代码，认为在代码生成与执行成本趋近于零的背景下，人类的价值将集中在想象力和问题定义上。该观点在中文 AI 圈引发广泛讨论。",
+      "rank": 4,
+      "title": "Cloudflare 悄悄删掉「不用客户数据训练 LLM」的承诺",
+      "finding": "有用户发现 Cloudflare 的 Responsible AI 页面在 12 月 8 日后删除了「我们不训练大语言模型，客户无需担心数据被用于训练」的表述，引发 HN 热议。",
       "key_data": [
-        "一年未手写代码",
-        "代码成本趋零",
-        "人类只剩想象力",
-        "范式转变"
+        "承诺表述被删",
+        "12月8日前后",
+        "HN 热议"
       ],
-      "judgment": "这是一线构建者对 AI 编程范式的极端表态，虽有营销色彩，但指向的趋势是真实的：当写代码的边际成本大幅下降，软件工程的瓶颈会从“实现”转向“定义问题”和“判断质量”。对开发者而言，这意味着技能重心必须迁移，否则会被工具重新定义。",
+      "judgment": "数据条款的措辞变化往往比产品发布更能说明战略转向。对企业客户来说，这是提醒：AI 时代的数据合规承诺要逐字读、定期复查，不能只看品牌背书。",
+      "confidence": 3,
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "rank": 5,
+      "title": "西湖大学用阿里 AI 研发帕金森新药，获 FDA 人体试验许可",
+      "finding": "西湖大学借助阿里 AI 技术、以「虚拟细胞」方式研发的帕金森新药正式进入人体试验阶段，拿到 FDA 许可。这是 AI 辅助药物发现从论文走向临床的关键节点。",
+      "key_data": [
+        "帕金森新药",
+        "FDA 人体试验许可",
+        "虚拟细胞研发"
+      ],
+      "judgment": "AI 制药喊了多年，真正拿到临床许可的案例仍然稀少。这个案例的价值不在技术本身，而在于它给「AI 能不能缩短新药周期」提供了一个可验证的样本，会加速资本和药企的投入。",
       "confidence": 3,
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518900.html"
+      "url": "https://www.qbitai.com/2026/12/518946.html"
     }
   ],
   "model_tech": [
     {
+      "source": "量子位",
+      "title": "国产 125B 生命科学模型多项评测超越 GPT-6.2 Astra",
+      "finding": "一款国产 125B 参数的生命科学大模型发布，覆盖基因组、转录组、蛋白质组学等 20 余种细分方向，多项评测成绩超过 GPT-6.2 Astra。",
+      "key_data": [
+        "125B 参数",
+        "20+ 细分方向",
+        "超越 GPT-6.2"
+      ],
+      "judgment": "垂直科学模型正在用「专精」对抗「通用」，国产团队在生命科学赛道找到了差异化突破口。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "importance": 4
+    },
+    {
       "source": "OpenAI Blog",
-      "title": "OpenAI 更新安全案例方法：用安全案例决定训练何时启动或暂停",
-      "finding": "OpenAI 发文说明其如何通过“安全案例”机制评估对齐、隔离与监控，并据此决定是否启动或暂停训练。这相当于给前沿模型训练装上了可审计的刹车系统。",
+      "title": "OpenAI 详解安全案例机制：何时开始或暂停训练",
+      "finding": "OpenAI 发文说明其「安全案例」机制，用对齐、隔离和监控三方面评估来决定一次训练是启动还是暂停。",
       "key_data": [
         "安全案例机制",
-        "训练启停决策",
-        "对齐/隔离/监控"
+        "对齐/隔离/监控",
+        "训练启停决策"
       ],
-      "judgment": "前沿实验室的治理透明度正在成为竞争维度，安全流程本身也是产品信任的一部分。",
+      "judgment": "把安全评估做成训练流程的硬闸门，是前沿实验室应对监管的标准动作，值得国内厂商参考。",
       "confidence": 5,
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "importance": 4
-    },
-    {
-      "source": "ArXiv cs.CL",
-      "title": "多智能体团队扩展新路径：用更小的开源权重模型实现协同",
-      "finding": "研究提出通过协调多个较小的开源权重 Agent 来扩展多智能体团队规模，而非依赖单一闭源大模型。这为低成本、可定制的 Agent 协作提供了新思路。",
-      "key_data": [
-        "开源权重 Agent",
-        "多智能体协同",
-        "小模型团队"
-      ],
-      "judgment": "多 Agent 扩展不必绑定闭源大模型，开源小模型协同可能成为成本敏感场景的主流方案。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.31619",
       "importance": 3
     },
     {
-      "source": "ArXiv cs.CL",
-      "title": "推理模型的脆弱性：题目换个说法答案就可能变",
-      "finding": "研究发现，即便能解奥赛数学题的推理模型，在题目被改写或加入无关文本后，答案也可能发生变化。这暴露了当前推理模型在鲁棒性上的明显短板。",
+      "source": "Wired",
+      "title": "Anthropic 开源补丁报告：Claude 会修漏洞了，但防守方仍被淹没",
+      "finding": "Anthropic 的新报告显示 Claude 不仅能找漏洞，还能写出质量不错的修复补丁，但漏洞总量增长更快，防守方依然疲于奔命。",
       "key_data": [
-        "奥赛数学能力",
-        "改写即变答案",
-        "鲁棒性短板"
-      ],
-      "judgment": "推理能力不等于稳定推理，评测和产品落地都需要把扰动鲁棒性纳入核心指标。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.31614",
-      "importance": 3
-    },
-    {
-      "source": "ArXiv cs.LG",
-      "title": "扩散模型采样查询复杂度问题获解决",
-      "finding": "论文对扩散模型采样的查询复杂度给出了定论性结果，推进了扩散模型高效采样的理论边界。这对理解生成模型的效率极限有基础性意义。",
-      "key_data": [
-        "扩散模型采样",
-        "查询复杂度",
-        "理论定论"
-      ],
-      "judgment": "理论进展短期不直接改变产品，但会影响未来采样加速技术的设计方向。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.31494",
-      "importance": 2
-    },
-    {
-      "source": "ArXiv cs.AI",
-      "title": "AI 辅助同行评审：少量人类判断为何仍然关键",
-      "finding": "研究指出，AI 辅助评审的收益取决于专家投入多少精力去转化评审意见，少量人类判断对评审质量仍然至关重要。这为学术界的 AI 评审实践提供了实证参考。",
-      "key_data": [
-        "AI 辅助评审",
-        "人类判断关键",
-        "专家精力投入"
-      ],
-      "judgment": "AI 评审不是替代人，而是重新分配人的注意力，学术流程设计需要据此调整。",
-      "confidence": 3,
-      "url": "https://arxiv.org/abs/2612.31382",
-      "importance": 2
-    }
-  ],
-  "company_product": [
-    {
-      "source": "TechCrunch AI",
-      "title": "Cognition 将 AI 编程 Agent Devin 带到 iPhone 和 iPad",
-      "finding": "Cognition 宣布 Devin 登陆 iPhone 和 iPad，开发者可以在移动端委派编码任务、审查 Pull Request 并合并代码，不必坐在电脑前。",
-      "key_data": [
-        "Devin 移动端",
-        "手机审 PR",
-        "随时委派任务"
-      ],
-      "judgment": "AI 编程 Agent 正在从桌面工具变成随身协作者，异步编程工作流会成为新常态。",
-      "confidence": 4,
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "importance": 4
-    },
-    {
-      "source": "量子位",
-      "title": "自变量发布 WALL-B 具身通用模型，一套模型驱动三种机器人",
-      "finding": "自变量公司发布 WALL-B 具身通用模型，用同一套模型支撑多种机器人完成复杂任务，提出“模型决定硬件”的新范式。",
-      "key_data": [
-        "WALL-B 模型",
-        "一套模型三种机器人",
-        "模型决定硬件"
-      ],
-      "judgment": "具身智能正从“为硬件配模型”转向“模型定义硬件”，通用机器人基座竞争开始升温。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/518834.html",
-      "importance": 3
-    },
-    {
-      "source": "量子位",
-      "title": "厘清智能发布 Litchi World，让机器人训练环境随任务扩展",
-      "finding": "厘清智能推出 Litchi World，旨在让机器人训练环境能够随任务需求动态扩展，解决具身智能训练场景不足的问题。",
-      "key_data": [
-        "Litchi World",
-        "训练环境扩展",
-        "具身智能数据"
-      ],
-      "judgment": "训练环境与数据供给是具身智能的瓶颈，平台化工具可能成为新的基础设施入口。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/518852.html",
-      "importance": 2
-    },
-    {
-      "source": "Wired AI",
-      "title": "Anthropic 开源补丁报告：Claude 更会修漏洞，但防守方仍被淹没",
-      "finding": "Anthropic 发布开源补丁报告，显示 Claude 在编写软件漏洞补丁方面能力提升，不再只是发现 bug，但最新数据表明防守方仍被大量漏洞压得喘不过气。",
-      "key_data": [
-        "Claude 写补丁",
-        "漏洞修复能力",
+        "能写修复补丁",
+        "漏洞总量增长更快",
         "防守方承压"
       ],
-      "judgment": "AI 安全能力在进步，但攻防失衡未解，安全自动化仍是巨大市场缺口。",
+      "judgment": "AI 让攻防两端同时加速，安全行业的瓶颈从「发现」转向「修复吞吐量」。",
       "confidence": 4,
       "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
       "importance": 3
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Meta 设想：让你的 AI Agent 和朋友的 Agent 互相聊天约日程",
-      "finding": "Meta 描绘了社交网络的未来图景：用户自己的 AI Agent 与亲友的 Agent 互相连接、沟通，并自动安排日程等事务。",
+      "source": "TechCrunch",
+      "title": "AI 实验室限制密码分析，引发美国密码学界反弹",
+      "finding": "多家主要 AI 实验室对密码分析能力设限，美国密码学社区认为这是对加密控制权之争的新一轮升级。",
       "key_data": [
-        "Agent 社交",
-        "自动约日程",
-        "Meta 愿景"
+        "限制密码分析",
+        "密码学界反弹",
+        "加密控制权之争"
       ],
-      "judgment": "Agent 间通信可能成为社交平台的新交互层，但隐私与信任设计将决定其能否落地。",
+      "judgment": "AI 能力边界开始触碰国家安全红线，模型发布前的「能力审查」会成为常态。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "TechCrunch",
+      "title": "Cognition 把编程 Agent Devin 搬上 iPhone 和 iPad",
+      "finding": "开发者现在可以在手机上给 Devin 派活、审 PR、合并代码，不必坐在电脑前。",
+      "key_data": [
+        "Devin 上移动端",
+        "手机审 PR",
+        "随时派活"
+      ],
+      "judgment": "编程 Agent 从「桌面工具」变成「随身同事」，异步编程工作流开始成型。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "importance": 4
+    },
+    {
+      "source": "InfoQ",
+      "title": "Figure AI 用 400 台机器人 24 小时练洗碗，每 5 分钟集体升级",
+      "finding": "Figure AI 用 400 台机器人全天候做洗碗等真实任务，每 5 分钟同步一次模型升级，死磕真机强化学习。",
+      "key_data": [
+        "400 台机器人",
+        "24 小时训练",
+        "5 分钟一次升级"
+      ],
+      "judgment": "具身智能的竞争焦点从「演示视频」转向「真机数据飞轮」，规模决定迭代速度。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL",
+      "importance": 4
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Meta 设想让 AI Agent 互相社交：你的 Muse 和我的 Muse 约日程",
+      "finding": "Meta 描绘的社交网络未来是：你的 AI Agent 与亲友的 Agent 互相连接、自动协调日程。",
+      "key_data": [
+        "Agent 互连",
+        "自动约日程",
+        "社交网络新形态"
+      ],
+      "judgment": "Agent-to-Agent 通信可能成为下一代社交产品的底层协议，值得产品经理提前布局。",
       "confidence": 3,
       "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "importance": 2
+      "importance": 3
+    },
+    {
+      "source": "InfoQ",
+      "title": "黄仁勋重掌英伟达后亲手写接班人计划，部分芯片只租不卖",
+      "finding": "黄仁勋回归后开始为离场做准备，亲自制定 CEO 接班计划，并推动部分芯片从销售转向租赁模式。",
+      "key_data": [
+        "接班人计划",
+        "芯片只租不卖",
+        "黄仁勋回归"
+      ],
+      "judgment": "算力商业模式从卖硬件转向卖服务，英伟达在为「后黄仁勋时代」和云化竞争做准备。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/f8RZqKPql6vRLi0SCZ8L",
+      "importance": 3
+    },
+    {
+      "source": "Latent Space",
+      "title": "OpenHands 大客户想买下整家公司，代码库交易市场浮现",
+      "finding": "一位创始人以 2.5 万美元卖掉代码库，而 OpenHands 的大客户则想直接收购整家公司，公司数据资产交易开始活跃。",
+      "key_data": [
+        "2.5 万美元卖代码库",
+        "客户想收购公司",
+        "数据资产交易"
+      ],
+      "judgment": "AI 让代码和公司数据成为可定价资产，并购与数据交易的玩法正在被重写。",
+      "confidence": 3,
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "importance": 3
     }
   ],
   "opinions": [
     {
-      "person": "Claude Code 之父（长文作者）",
-      "level": "L1",
-      "quote": "我已经一年没有手写代码了。当代码和执行不再昂贵，人类剩下的核心价值就是想象力——定义问题、判断方向，而不是实现细节。",
-      "source": "https://www.qbitai.com/2026/12/518900.html"
+      "person": "李开复",
+      "level": "L3",
+      "quote": "谈到「大睡理论」时表示：有些公司睡一觉确实就没了。暗指 AI 浪潮下缺乏真实壁垒的公司会被快速淘汰。",
+      "source": "https://www.qbitai.com/2026/12/519021.html"
     },
     {
-      "person": "Simon Willison",
+      "person": "Hacker News 社区",
       "level": "L2",
-      "quote": "Claude Opus 5.6 在我集成插件时主动发现了一个恶意文件名可触发代码执行的漏洞——模型已经能参与真实的安全审计工作流。",
-      "source": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
-    },
-    {
-      "person": "Hacker News 社区（高赞讨论）",
-      "level": "L2",
-      "quote": "我们能不能要一个非 AI 的首页？AI 讨论已经淹没了 HN 原本的多样性——这本身就是 AI 渗透速度的一个信号。",
+      "quote": "1273 人点赞请求 HN 增加一个「非 AI」首页，希望找回过去那种多样化的讨论氛围——这是开发者对 AI 内容过载的一次集体表态。",
       "source": "https://news.ycombinator.com/item?id=51004044"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "#DeClaude 争议：预训练安全护栏与开发者可用性的边界",
-      "reason": "这是模型治理与商业化的核心矛盾，直接影响 Anthropic 的开发者生态走向。",
+      "topic": "AI Agent 的安全监督与可审计架构",
+      "reason": "DeepMind 与 OpenAI 同日释放安全信号，Agent 落地的前置条件正在成形，值得系统研究。",
       "priority": "high"
     },
     {
-      "topic": "Mistral Discovery 的开放科学 AI 路线与闭源巨头的差异化竞争",
-      "reason": "科学 AI 是下一个高价值垂直战场，开放生态能否形成壁垒值得系统研究。",
+      "topic": "垂直科学模型（生命科学/材料）的竞争格局",
+      "reason": "Mistral Discovery 与国产 125B 生命科学模型同日出现，科学 AI 正成为独立赛道。",
       "priority": "high"
     },
     {
-      "topic": "AI Agent 实时安全监督机制的设计范式",
-      "reason": "Agent 可控性正成为企业采购的关键门槛，监督架构可能成为新标准。",
+      "topic": "AI 编程 Agent 的移动化与异步工作流",
+      "reason": "Devin 上手机意味着编程 Agent 从工具变成「随时在线的同事」，工作流设计需重新思考。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "Claude 成本骤降引开发者反弹，科学 AI 与 Agent 安全成新战场",
-  "summary_paragraph": "今天最值得关注的是 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，智能成本骤降约 10 倍，但预训练安全限制引发开发者 #DeClaude 抗议，暴露了能力与治理的张力。与此同时，Mistral 成立科学专用团队 Mistral Discovery 并开放模型与数据，OpenAI 用 GPT-6.3 Astra 加码金融服务，DeepMind 则为 Agent 引入实时安全监督。Cognition 把 Devin 搬上手机，具身智能领域 WALL-B 提出“模型决定硬件”。整体看，竞争正从模型能力转向垂直场景、可控性与开发者信任。",
+  "summary_one_line": "科学AI与Agent安全同日升温",
+  "summary_paragraph": "今天最值得注意的信号是「AI 做科学」和「Agent 安全」同时升温：Mistral 成立科学发现团队并开放模型，国产 125B 生命科学模型评测超越 GPT-6.2，西湖大学 AI 新药拿到 FDA 临床许可，科学赛道正从概念走向可验证成果。另一边，DeepMind 给 Agent 加上实时安全监督、OpenAI 详解训练启停的安全案例机制，说明 Agent 大规模落地的前提是可控可审计。产品侧，OpenAI 用 GPT-6.3 Astra 切入金融垂直场景，Devin 上手机让编程 Agent 变成随身同事，而 Cloudflare 悄悄删掉数据训练承诺则提醒企业客户：合规条款要逐字复查。",
   "snapshot": {
     "date": "2026-12-23",
     "hf_trending": [
       {
         "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "short_name": "NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 2409,
+        "likes": 2442,
         "downloads": 29753,
         "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "tags": [
@@ -282,7 +259,7 @@
       {
         "name": "meta-models/Muse-Glimmer-1.5-30B",
         "short_name": "Muse-Glimmer-1.5-30B",
-        "likes": 1515,
+        "likes": 1551,
         "downloads": 36579,
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "tags": [
@@ -298,7 +275,7 @@
       {
         "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "short_name": "DeepSeek-V4.1-Flash-1214",
-        "likes": 4722,
+        "likes": 4767,
         "downloads": 152991,
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "tags": [
@@ -314,7 +291,7 @@
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 11312,
+        "likes": 11352,
         "downloads": 475674,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -330,7 +307,7 @@
       {
         "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "short_name": "Nemotron-Labs-Cascade-3-30B-A3B",
-        "likes": 854,
+        "likes": 873,
         "downloads": 11344,
         "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "tags": [
@@ -346,7 +323,7 @@
       {
         "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
         "short_name": "NemoChonk-Flash-422B-A24B-Preview",
-        "likes": 883,
+        "likes": 891,
         "downloads": 7771,
         "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
         "tags": [
@@ -362,7 +339,7 @@
       {
         "name": "apple/FLiTo",
         "short_name": "FLiTo",
-        "likes": 872,
+        "likes": 891,
         "downloads": 68196,
         "url": "https://huggingface.co/apple/FLiTo",
         "tags": [
@@ -376,67 +353,67 @@
         "trend": "same"
       },
       {
-        "name": "LoyalAI/loyal-6gb",
-        "short_name": "loyal-6gb",
-        "likes": 834,
-        "downloads": 340642,
-        "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+        "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "short_name": "Muse-Glimmer-1.5-30B-GGUF",
+        "likes": 759,
+        "downloads": 2018639,
+        "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
         "tags": [
+          "transformers",
           "gguf",
-          "loyal",
-          "ternary"
+          "unsloth"
         ],
-        "pipeline_tag": "text-generation",
-        "label": "文本生成",
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
         "card_desc": "",
-        "trend": "same"
+        "trend": "new"
       }
     ],
     "github_trending": [
       {
         "name": "NVIDIA/NOCA",
         "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w",
-        "stars": 8928,
+        "stars": 9735,
         "stars_today": 2518,
-        "forks": 785,
+        "forks": 825,
         "language": "Python",
         "url": "https://github.com/NVIDIA/NOCA"
       },
       {
         "name": "google/GNM",
         "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-        "stars": 8273,
+        "stars": 8571,
         "stars_today": 2312,
-        "forks": 739,
+        "forks": 776,
         "language": "Python",
         "url": "https://github.com/google/GNM"
       },
       {
         "name": "deepseek-ai/3FS",
         "desc": "A high-performance distributed file system designed to address the challenges of AI training and inf",
-        "stars": 12160,
+        "stars": 12331,
         "stars_today": 568,
-        "forks": 1292,
+        "forks": 1302,
         "language": "C++",
         "url": "https://github.com/deepseek-ai/3FS"
       },
       {
-        "name": "kalil0321/reverse-api-engineer",
-        "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and Open",
-        "stars": 7940,
-        "stars_today": 324,
-        "forks": 796,
-        "language": "Python",
-        "url": "https://github.com/kalil0321/reverse-api-engineer"
-      },
-      {
         "name": "google/skills",
         "desc": "Agent Skills for Google products and technologies",
-        "stars": 26761,
+        "stars": 26903,
         "stars_today": 117,
-        "forks": 2232,
+        "forks": 2242,
         "language": "Python",
         "url": "https://github.com/google/skills"
+      },
+      {
+        "name": "sickn33/agentic-awesome-skills",
+        "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c",
+        "stars": 54408,
+        "stars_today": 828,
+        "forks": 7793,
+        "language": "Python",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
       }
     ],
     "openrouter_ranking": [
@@ -551,6 +528,6 @@
         "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
       }
     ],
-    "hf_summary": "多模态模型霸榜且MoE小激活成主流 点赞集中头部"
+    "hf_summary": "多模态理解模型霸榜，MoE稀疏架构成主流"
   }
 }
