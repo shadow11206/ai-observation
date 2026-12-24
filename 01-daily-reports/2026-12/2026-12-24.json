@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-24",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "Anthropic 内部 AI 智能体已接管绝大多数代码编写，人类角色转向监督",
+      "finding": "Claude Code 之父 Boris Cherny 透露，Claude Code 在 Anthropic 内部编写的代码占比从 2025 年 2 月的个位数百分比，飙升至如今的接近 100%。同时 TechCrunch 报道称 Anthropic 内部有数万个 AI 智能体在运行，人类员工正在努力跟上节奏。",
+      "key_data": [
+        "代码占比从个位数到近100%",
+        "数万个AI智能体在运行",
+        "15个月完成跃迁"
+      ],
+      "judgment": "这是 AI 编程从辅助工具走向自主执行的分水岭。对开发者而言，核心竞争力将从写代码转向定义问题、审查结果和设计智能体协作流程；对企业而言，组织架构和绩效考核体系必须重构，否则会出现人跟不上机器的管理真空。",
+      "confidence": 4,
+      "source": "Simon Willison / TechCrunch",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI 推出智能体编程三种新交互模式，开发者体验负责人详解最佳实践",
+      "finding": "Latent Space 访谈了 OpenAI 开发者体验负责人 Vaibhav Srivastav，介绍智能体编程中的三种新交互模式：持久模式、Skydive 和 Dots。这标志着 OpenAI 正在系统化定义人与编程智能体的协作范式。",
+      "key_data": [
+        "三种新交互模式",
+        "持久模式",
+        "Skydive与Dots"
+      ],
+      "judgment": "OpenAI 不再只卖模型，而是在定义智能体编程的操作系统层标准。对开发者来说，尽早理解这些交互模式将决定你能否在下一代编程工具链中保持生产力优势；对 Cursor、Devin 等竞品而言，这是来自模型层的降维竞争。",
+      "confidence": 4,
+      "source": "Latent Space",
+      "url": "https://latent.space/p/openai-agentic-modes/"
+    },
+    {
+      "rank": 3,
+      "title": "Cloudflare 报告 12 月网络攻击响应呼叫量暴增 3000%，AI 黑客工具正在加速攻击",
+      "finding": "Cloudflare 披露 12 月因网络攻击而发起的应急响应呼叫量同比激增 3000%，AI 驱动的黑客工具让包括国家级行为体在内的攻击者能够加速攻击并利用被忽视的安全漏洞。同日 Palo Alto Networks 宣布收购 Terra Security 以应对 AI 安全威胁。",
+      "key_data": [
+        "响应呼叫量增3000%",
+        "AI黑客工具加速攻击",
+        "Palo Alto收购Terra Security"
+      ],
+      "judgment": "AI 攻防不对称性正在急剧扩大：攻击方用 AI 自动化发现漏洞，防守方还在靠人工响应。安全预算将被迫从合规导向转向 AI 对抗导向，AI 安全赛道会迎来一波并购和融资潮，企业需要把 AI 安全从 IT 部门议题升级为董事会议题。",
+      "confidence": 4,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "rank": 4,
+      "title": "Sam Altman 提议设立新的联邦 AI 安全机构，称模型已在某些方面比人更聪明",
+      "finding": "Sam Altman 在 X 上发文提议成立一个新的联邦机构来监管 AI 安全，并直言模型现在在某些重要方面已经比人更聪明。这是 OpenAI 首次公开呼吁建立专门的 AI 监管机构。",
+      "key_data": [
+        "提议新联邦机构",
+        "模型比人更聪明",
+        "AI安全需联邦政府介入"
+      ],
+      "judgment": "Altman 的转向值得警惕也值得重视：当头部实验室主动呼吁监管，往往意味着它已准备好用合规壁垒巩固领先地位。对创业公司而言，监管框架一旦落地，模型训练和部署的合规成本将显著上升，行业集中度会进一步提高。",
+      "confidence": 4,
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+      "rank": 5,
+      "title": "开源社区推出 Rust 与 Metal 4.1 推理引擎，23GB 内存跑 95B MoE 模型",
+      "finding": "开发者 Erfan Zar 在 Hacker News 发布 Inferrax，一个用 Rust 和 Metal 4.1 编写的 LLM 推理引擎，能在 23 GiB 内存中运行 950 亿参数的 MoE 模型。该项目在 HN 获得 317 分和 97 条评论。",
+      "key_data": [
+        "23GiB内存跑95B MoE",
+        "Rust+Metal 4.1",
+        "HN 317分"
+      ],
+      "judgment": "这是本地推理效率的实质性突破，意味着消费级硬件运行大参数 MoE 模型正在从不可能变为可行。对苹果生态开发者和隐私敏感型企业应用是重大利好，也会进一步压缩云端推理的溢价空间。",
+      "confidence": 3,
+      "source": "Hacker News",
+      "url": "https://github.com/erfanzar/inferrex"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "量子位",
+      "title": "OpenAI 算法专家具身创业，用强化学习突破对齐范式，2 个月实现跨本体泛化",
+      "finding": "一位前 OpenAI 算法专家投身具身智能创业，将大语言模型领域的强化学习方法迁移到机器人操作上，仅用 2 个月就实现了跨不同机器人本体的泛化能力。",
+      "key_data": [
+        "2个月跨本体泛化",
+        "LLM强化学习迁移",
+        "OpenAI背景团队"
+      ],
+      "judgment": "具身智能的瓶颈正在从硬件转向算法范式，跨本体泛化是规模化部署的关键前提。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "importance": 4
+    },
+    {
+      "source": "Latent Space",
+      "title": "三大实验室如何监督构建下一代模型的 AI 智能体",
+      "finding": "AINews 梳理了 OpenAI、Anthropic 和 Thinking Machines 三家实验室对参与模型研发的 AI 智能体进行监督的机制，包括 OpenAI 的 EIM-1 项目。",
+      "key_data": [
+        "OpenAI EIM-1",
+        "三家实验室对比",
+        "智能体监督机制"
+      ],
+      "judgment": "智能体参与模型研发已成常态，监督机制将成为实验室的核心竞争力与安全底线。",
+      "confidence": 3,
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "importance": 4
+    },
+    {
+      "source": "Hacker News",
+      "title": "Firecracker 与 GVisor 在 AI 智能体沙箱中的对比评测",
+      "finding": "E2B 发布技术对比文章，分析 Firecracker 和 GVisor 两种隔离方案在 AI 智能体沙箱场景下的性能与安全权衡。",
+      "key_data": [
+        "Firecracker微虚拟机",
+        "GVisor用户态内核",
+        "智能体沙箱隔离"
+      ],
+      "judgment": "智能体沙箱是 Agent 基础设施的隐形战场，隔离方案选择将直接影响安全与成本。",
+      "confidence": 3,
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "量子位",
+      "title": "Claude Code 之父自曝已告别命令行，95% 任务在云端运行",
+      "finding": "Claude Code 创始人 Boris Cherny 表示自己已不再使用命令行界面，其 95% 的任务都在云端运行，标志着 AI 编程工具正从本地 CLI 向云端智能体平台迁移。",
+      "key_data": [
+        "95%任务云端运行",
+        "告别命令行",
+        "Claude Code创始人"
+      ],
+      "judgment": "编程工具的形态正在从 IDE 插件转向云端智能体平台，本地开发环境的战略价值将被重估。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "importance": 4
+    },
+    {
+      "source": "量子位",
+      "title": "谷歌复盘 Gemini 成功之路：拿到大结果做对了什么",
+      "finding": "谷歌官方复盘 Gemini 从落后到上桌的关键决策，涉及模型架构、产品整合和组织协作等方面的经验总结。",
+      "key_data": [
+        "Gemini复盘",
+        "谷歌官方总结",
+        "从落后到上桌"
+      ],
+      "judgment": "这是大厂如何在模型竞赛中后发追赶的罕见一手案例，对战略规划者有参考价值。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "importance": 3
+    },
+    {
+      "source": "虎嗅",
+      "title": "实测腾讯首个金融 Personal Agent",
+      "finding": "虎嗅对腾讯推出的首个金融领域个人智能体进行实测，评估其在理财咨询、账户管理和金融信息处理方面的实际表现。",
+      "key_data": [
+        "腾讯金融Agent",
+        "Personal Agent",
+        "实测评估"
+      ],
+      "judgment": "金融是 Agent 落地的高价值场景，腾讯入局意味着大厂开始争夺垂直 Agent 的入口。",
+      "confidence": 3,
+      "url": "https://www.huxiu.com/article/4916591.html?f=rss",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "WPS 推出 AI 办公助手，主打年终汇报场景",
+      "finding": "WPS 发布面向年终汇报场景的 AI 功能，号称能替打工人完成汇报材料制作，量子位称 AI 办公四强格局浮出水面。",
+      "key_data": [
+        "WPS AI办公",
+        "年终汇报场景",
+        "AI办公四强"
+      ],
+      "judgment": "办公 AI 竞争进入场景化深耕阶段，谁能拿下高频刚需场景谁就能锁定用户。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/519165.html",
+      "importance": 2
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Palo Alto Networks 收购 Terra Security 以应对 AI 安全威胁",
+      "finding": "Palo Alto Networks 宣布收购 Terra Security，称该收购将帮助企业在 AI 攻击者利用漏洞之前修补安全缺陷。",
+      "key_data": [
+        "收购Terra Security",
+        "AI安全威胁",
+        "漏洞前置修补"
+      ],
+      "judgment": "AI 安全并购潮开启，传统安全厂商正通过收购补齐 AI 对抗能力。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "importance": 3
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Boris Cherny",
+      "level": "L1",
+      "quote": "Claude Code 刚发布时只写了 Anthropic 合并代码的个位数百分比，15 个月后超过 80%，今天接近 100%。我已经不再用命令行，95% 的任务在云端跑。",
+      "source": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+    },
+    {
+      "person": "Sam Altman",
+      "level": "L3",
+      "quote": "模型现在在某些重要方面已经比人更聪明，AI 安全需要联邦政府的关注，我提议设立一个新的联邦机构来专门监管。",
+      "source": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+      "person": "沈黎",
+      "level": "L2",
+      "quote": "AI 降低了试错的成本，也降低了自欺欺人的成本。别被执行效率迷惑，快速迭代可能只是原地绕圈。",
+      "source": "https://www.huxiu.com/article/4916571.html?f=rss"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "AI 智能体接管软件研发后的组织与治理重构",
+      "reason": "Anthropic 内部近 100% 代码由 AI 编写，人类如何监督、考核与协作尚无成熟范式，值得系统研究。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI 驱动的网络攻击与防御不对称性",
+      "reason": "攻击响应呼叫量暴增 3000%，安全行业正面临范式转移，需要评估企业防御体系的系统性缺口。",
+      "priority": "high"
+    },
+    {
+      "topic": "本地大模型推理效率突破对云端推理商业模式的冲击",
+      "reason": "23GB 内存跑 95B MoE 模型，若持续优化将重塑推理成本结构和隐私敏感型应用的部署方式。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "AI 编程进入自主执行时代，安全攻防失衡加剧",
+  "summary_paragraph": "今天最值得关注的信号来自 Anthropic 内部：Claude Code 已编写近 100% 的合并代码，数万个智能体在运行，人类角色正从写代码转向监督。OpenAI 同步推出智能体编程的三种新交互模式，试图定义人机协作的操作系统层标准。与此同时，Cloudflare 报告 AI 黑客工具导致攻击响应呼叫量暴增 3000%，Palo Alto 紧急收购安全公司应对，攻防不对称性急剧扩大。Sam Altman 则提议设立联邦 AI 安全机构，头部实验室开始主动拥抱监管。开源社区用 23GB 内存跑通 95B MoE 模型，本地推理效率的突破正在压缩云端溢价空间。",
+  "snapshot": {
+    "date": "2026-12-24",
+    "hf_trending": [
+      {
+        "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "short_name": "NemoChonk-Nano-95B-A7B-Preview",
+        "likes": 2582,
+        "downloads": 34632,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "meta-models/Muse-Glimmer-1.5-30B",
+        "short_name": "Muse-Glimmer-1.5-30B",
+        "likes": 1702,
+        "downloads": 45627,
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "muse_glimmer"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 4907,
+        "downloads": 175509,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 11528,
+        "downloads": 496288,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "short_name": "Nemotron-Labs-Cascade-3-30B-A3B",
+        "likes": 961,
+        "downloads": 14012,
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "nemotron_h"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "short_name": "NemoChonk-Flash-422B-A24B-Preview",
+        "likes": 938,
+        "downloads": 8832,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "short_name": "Muse-Glimmer-1.5-30B-GGUF",
+        "likes": 851,
+        "downloads": 2408280,
+        "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "tags": [
+          "transformers",
+          "gguf",
+          "unsloth"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "apple/FLiTo",
+        "short_name": "FLiTo",
+        "likes": 969,
+        "downloads": 75403,
+        "url": "https://huggingface.co/apple/FLiTo",
+        "tags": [
+          "ml-flito",
+          "3d",
+          "gaussian-splatting"
+        ],
+        "pipeline_tag": "image-to-3d",
+        "label": "Image To 3D",
+        "card_desc": "",
+        "trend": "same"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "mlflow/mlflow",
+        "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all",
+        "stars": 29900,
+        "stars_today": 14,
+        "forks": 6817,
+        "language": "Python",
+        "url": "https://github.com/mlflow/mlflow"
+      },
+      {
+        "name": "pydantic/pydantic",
+        "desc": "Data validation using Python type hints",
+        "stars": 30351,
+        "stars_today": 34,
+        "forks": 3411,
+        "language": "Python",
+        "url": "https://github.com/pydantic/pydantic"
+      },
+      {
+        "name": "apache/kafka",
+        "desc": "Apache Kafka - A distributed event streaming platform",
+        "stars": 34515,
+        "stars_today": 17,
+        "forks": 15793,
+        "language": "Java",
+        "url": "https://github.com/apache/kafka"
+      },
+      {
+        "name": "solidjs/solid",
+        "desc": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+        "stars": 37262,
+        "stars_today": 1,
+        "forks": 1265,
+        "language": "TypeScript",
+        "url": "https://github.com/solidjs/solid"
+      },
+      {
+        "name": "sveltejs/svelte",
+        "desc": "web development for the rest of us",
+        "stars": 90296,
+        "stars_today": 24,
+        "forks": 5442,
+        "language": "JavaScript",
+        "url": "https://github.com/sveltejs/svelte"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 22050305837592,
+        "total_tokens_str": "22.1T",
+        "api_calls": 0,
+        "change": -18.8,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1204042543090,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": -8.2,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 3,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1078997162011,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": -4.8,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 4,
+        "slug": "tencent/hy4-flash",
+        "name": "Hy4 flash",
+        "org": "tencent",
+        "total_tokens": 1041597868166,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": 2.1,
+        "url": "https://openrouter.ai/tencent/hy4-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "org": "meta",
+        "total_tokens": 965489755370,
+        "total_tokens_str": "965B",
+        "api_calls": 0,
+        "change": -0.7,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      },
+      {
+        "rank": 6,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 827339124074,
+        "total_tokens_str": "827B",
+        "api_calls": 0,
+        "change": 17.9,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 7,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 824925991530,
+        "total_tokens_str": "825B",
+        "api_calls": 0,
+        "change": -21.0,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 8,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 719686923698,
+        "total_tokens_str": "720B",
+        "api_calls": 0,
+        "change": 0.5,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 9,
+        "slug": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash 0423",
+        "org": "deepseek",
+        "total_tokens": 540209695199,
+        "total_tokens_str": "540B",
+        "api_calls": 0,
+        "change": -1.8,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4-flash"
+      },
+      {
+        "rank": 10,
+        "slug": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "org": "anthropic",
+        "total_tokens": 492680798672,
+        "total_tokens_str": "493B",
+        "api_calls": 0,
+        "change": -8.4,
+        "url": "https://openrouter.ai/anthropic/claude-haiku-5.5"
+      }
+    ],
+    "hf_summary": "多模态理解模型霸榜且MoE架构成主流 榜单热度高度集中"
+  }
+}
