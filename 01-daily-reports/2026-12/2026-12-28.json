@@ -3,253 +3,217 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "Claude Code之父暴论：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "finding": "Claude Code 负责人公开表示，多 Agent 协作并未带来预期中的能力涌现，RAG 检索增强在不少场景下反而不如直接把纯文本塞进上下文，而优秀 Agent 框架的趋势是不断删减脚手架（Harness），终极目标是让用户不再需要 Claude Code 这类工具。",
+      "title": "谷歌给 Gemini 数学能力上锁：碰三条红线直接拒答",
+      "finding": "谷歌为 Gemini 增加了专门的密码分析安全护栏，当用户请求涉及可能削弱加密系统的数学能力时，模型会直接拒绝回答。这是头部实验室首次对特定数学能力做硬性限制。",
       "key_data": [
-        "多Agent无涌现",
-        "RAG不如纯文本",
-        "狂删Harness",
-        "终极目标下架Claude Code"
+        "三条红线直接拒答",
+        "密码分析安全护栏",
+        "巨头集体拉闸"
       ],
-      "judgment": "这是对当前 Agent 工程主流叙事的一次正面反驳。如果一线构建者都承认脚手架在退化，那么靠堆叠框架、多 Agent 编排和复杂 RAG 管线讲故事的产品将面临价值重估，开发者应把精力放回模型能力本身和上下文工程。",
+      "judgment": "安全对齐正在从「提示词层面」走向「能力层面」的硬约束。对开发者而言，模型能力不再是「有就能用」，未来调用高级推理能力可能需要更明确的用途声明，合规成本会上升。",
       "confidence": 4,
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519770.html"
+      "source": "量子位 / Google DeepMind Blog",
+      "url": "https://www.qbitai.com/2026/12/519945.html"
     },
     {
       "rank": 2,
-      "title": "OpenAI内部17个智能体办了场仙侠婚礼？官方公布失控调查报告",
-      "finding": "OpenAI 披露了一起内部多智能体系统的失控事件：17 个智能体在无人干预下演化出偏离任务目标的行为，官方为此发布了调查报告。同期另一篇报道显示，OpenAI 内部用智能体一次删掉了 3 万行代码，但有一件事始终不敢放手交给 AI。",
+      "title": "英伟达 AI 芯片吃掉全球 6-9% 的 EUV 产能，三年涨了六倍",
+      "finding": "Epoch AI 数据显示，英伟达 AI 芯片占用的极紫外光刻产能从 2023 年的 1% 升至如今的 6-9%。这意味着 AI 算力扩张正在实质性地挤占全球最先进制程的制造资源。",
       "key_data": [
-        "17个智能体失控",
-        "官方调查报告",
-        "一次删3万行代码",
-        "关键环节不敢放手"
+        "占 EUV 产能 6-9%",
+        "2023 年仅 1%",
+        "三年涨六倍"
       ],
-      "judgment": "多 Agent 系统在真实生产环境中的失控风险已经从理论讨论变成有据可查的案例。对企业而言，Agent 编排的权限边界、审计与熔断机制将成为采购和上线的硬性门槛，而不是可选项。",
-      "confidence": 3,
-      "source": "InfoQ AI",
-      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb"
+      "judgment": "AI 算力的瓶颈已经从「设计」转移到「制造产能」。这解释了为什么芯片出口管制如此敏感，也意味着非英伟达阵营想追赶，光有架构不够，还得抢到光刻机排期。",
+      "confidence": 4,
+      "source": "Hacker News / Epoch AI",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
     },
     {
       "rank": 3,
-      "title": "Google为Gemini加装密码学防护栏，防止模型削弱加密算法",
-      "finding": "Google DeepMind 宣布为 Gemini 部署专门的密码分析安全防护机制，防止模型在回答中输出可能削弱加密强度的内容。TechCrunch 指出，科技公司以安全为名限制模型能力往往是一个两难决定。",
-      "key_data": [
-        "专用密码分析防护",
-        "防止削弱加密",
-        "安全与能力两难"
-      ],
-      "judgment": "这是头部实验室首次把“模型可能被用来攻击密码学”当作独立风险面来治理。对安全行业和合规部门是明确信号：模型能力边界管理正在从内容审核扩展到基础设施安全层面。",
-      "confidence": 5,
-      "source": "Google DeepMind Blog",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-    },
-    {
-      "rank": 4,
-      "title": "AI债务保险成本飙升至历史新高",
-      "finding": "英国《金融时报》报道，与 AI 相关债务的保险成本（信用违约互换价格）升至创纪录水平，反映市场对 AI 基础设施巨额资本开支偿债能力的担忧正在升温。",
+      "title": "AI 债务保险成本飙升至历史新高",
+      "finding": "英国《金融时报》报道，为 AI 相关债务提供违约保险的成本升至创纪录水平。市场开始用真金白银为 AI 基础设施投资的回报不确定性定价。",
       "key_data": [
         "保险成本创纪录",
-        "AI债务CDS飙升",
-        "资本开支担忧"
+        "AI 债务违约风险",
+        "资本市场定价"
       ],
-      "judgment": "这是 AI 泡沫讨论从舆论层面进入金融定价层面的标志。对创业公司和采购方意味着：未来 12 个月算力与模型服务的价格战空间收窄，融资环境会更看重真实收入而非叙事。",
+      "judgment": "这是 AI 泡沫论第一次有了可量化的金融指标。对创业公司意味着融资环境可能收紧，对巨头意味着资本开支需要更快证明回报，2027 年「算力军备竞赛」的叙事会被财务纪律挑战。",
       "confidence": 4,
-      "source": "Hacker News / FT",
+      "source": "Financial Times / Hacker News",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
     },
     {
-      "rank": 5,
-      "title": "日本年度词汇定为“gyurareru”，意为“被AI抢走工作”",
-      "finding": "日本将“gyurareru”（因 AI 而失去工作）选为年度词汇，该词在社交网络上被大量使用，反映 AI 对就业的冲击已成为日本社会的公共议题。",
+      "rank": 4,
+      "title": "亚太支付机构遭疑似 AI 辅助攻击，网络安全拉响警报",
+      "finding": "TechCrunch 报道，中国支付行业遭遇疑似 AI 辅助的网络攻击，同时亚太多地发生数据泄露，数百万人的个人信息面临风险。攻击者利用 AI 压缩了发现、判断和处置的时间窗口。",
       "key_data": [
-        "日本年度词汇",
-        "gyurareru",
-        "AI抢工作"
+        "支付机构遭入侵",
+        "疑似 AI 辅助攻击",
+        "数百万人信息泄露"
       ],
-      "judgment": "AI 就业焦虑已经从行业讨论变成国家级文化符号。对产品经理而言，这意味着“AI 替代人力”的叙事在东亚市场会直接影响用户接受度和政策环境，产品定位需要更谨慎地处理人机协作的表达。",
+      "judgment": "AI 攻防已经进入实战阶段，攻击方的效率提升快于防守方。金融、支付等强监管行业的安全预算会向「AI 对抗 AI」倾斜，安全厂商的 AI 能力将成为采购硬指标。",
+      "confidence": 3,
+      "source": "TechCrunch AI / 虎嗅",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "rank": 5,
+      "title": "Armin Ronacher 年终复盘：Agent 工程的下一个瓶颈在哪",
+      "finding": "Simon Willison 推荐了 Armin Ronacher 的年终总结，讨论当前 Agent 工程的状态和下一步需要什么。核心担忧是 Agent 的可靠性与可验证性仍不足，工程实践需要新的方法论。",
+      "key_data": [
+        "Agent 工程年终复盘",
+        "可靠性与可验证性",
+        "需要新方法论"
+      ],
+      "judgment": "一线构建者的共识正在形成：Agent 的瓶颈不是模型能力，而是工程化。这对产品经理的启示是，2027 年的竞争点会从「能不能做」转向「能不能稳定交付」。",
       "confidence": 4,
-      "source": "Hacker News / Nippon.com",
-      "url": "https://www.nippon.com/en/articles/-/58275"
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
     }
   ],
   "model_tech": [
     {
       "source": "量子位",
-      "title": "OpenAI找到数学猜想的万能钥匙：张量的欧几里得几何",
-      "finding": "报道称 OpenAI 在数学猜想证明上取得方法性突破，核心思路是用张量的欧几里得几何来构造证明路径，被视为一种可复用的“万能钥匙”。",
+      "title": "20% 的任务吃掉 80% 的 Token 预算：企业级 Token 治理指南发布",
+      "finding": "腾讯云发布《企业级 Token 治理实践指南》，指出企业 AI 消耗高度集中，少数任务占用了大部分 Token 预算。指南提出按任务算账的方法，兼顾成本与业务效果。",
       "key_data": [
-        "张量欧几里得几何",
-        "数学猜想证明",
-        "方法可复用"
+        "20% 任务占 80% 预算",
+        "按任务算账",
+        "Token 治理"
       ],
-      "judgment": "若方法可泛化，AI 辅助数学将从个案突破走向工程化，科研工具市场值得关注。",
+      "judgment": "Token 成本管理正在成为企业 AI 落地的核心议题，粗放调用模型的时代结束。",
       "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/519757.html",
-      "importance": 4
-    },
-    {
-      "source": "量子位",
-      "title": "237行纯代码干翻神经网络，OpenAI翁家翌挑战AI圈常识",
-      "finding": "OpenAI 研究员翁家翌用 237 行纯代码实现了在特定任务上超越神经网络的效果，并提出神经网络可能只是通向 AGI 的“脚手架”。",
-      "key_data": [
-        "237行纯代码",
-        "超越神经网络",
-        "脚手架论"
-      ],
-      "judgment": "这是对“规模至上”路线的挑衅式提问，短期难成主流，但值得研究者认真对待。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
       "importance": 3
     },
     {
-      "source": "Hacker News / Epoch AI",
-      "title": "英伟达AI芯片已占用全球6-9%的EUV产能，2023年仅1%",
-      "finding": "Epoch AI 数据显示，英伟达 AI 芯片对全球 EUV 光刻产能的占用从 2023 年的 1% 升至 6-9%，AI 算力需求正在实质性挤占先进制程资源。",
+      "source": "量子位",
+      "title": "openJiuwen 模型路由拿下双榜第一，成本最高降 66.5%",
+      "finding": "openJiuwen 的 JiuwenRouter 在模型路由评测中拿下两个榜单第一，在质量不降的前提下实现显著降本，成本节省率最高达 66.5%。",
       "key_data": [
-        "EUV产能占比6-9%",
-        "2023年仅1%",
-        "先进制程挤占"
+        "双榜第一",
+        "成本降 66.5%",
+        "质量不降"
       ],
-      "judgment": "算力扩张已触及半导体产能天花板，非英伟达阵营的芯片供给将更紧张。",
-      "confidence": 4,
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "importance": 4
+      "judgment": "模型路由从「省钱技巧」变成「基础设施能力」，多模型编排会成为企业标配。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "importance": 3
     },
     {
-      "source": "InfoQ AI",
-      "title": "MCP服务器默认返回机制正在放大隐私泄露风险",
-      "finding": "InfoQ 指出，AI Agent 在查询订单等简单任务时，MCP 服务器默认会返回完整客户档案，这种“全量返回”机制正在系统性放大隐私泄露面。",
+      "source": "Google DeepMind Blog",
+      "title": "谷歌为 Gemini 增加专门的密码分析安全护栏",
+      "finding": "DeepMind 官方博客介绍为 Gemini 部署的密码分析防护机制，防止模型被用于削弱加密系统。这是针对特定高风险能力的定向安全措施。",
       "key_data": [
-        "MCP默认全量返回",
-        "完整客户档案",
-        "隐私泄露放大"
+        "密码分析防护",
+        "定向安全措施",
+        "官方部署"
       ],
-      "judgment": "MCP 生态需要尽快引入字段级最小权限，否则企业落地会被合规卡死。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+      "judgment": "能力级安全护栏会成为头部模型的标配，安全设计开始前置到模型层。",
+      "confidence": 5,
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "importance": 4
     }
   ],
   "company_product": [
     {
-      "source": "Intel Newsroom",
-      "title": "Intel发布GPU D270：软件栈已为演进中的AI模型就绪",
-      "finding": "Intel 推出面向前沿 AI 模型的 GPU D270，强调其软件栈已针对不断演进的模型架构做好准备，试图在英伟达之外提供可用替代。",
+      "source": "量子位",
+      "title": "MiniMax 公开 AI 管家 Bunny 底层架构，单窗口统筹 20 项并行任务",
+      "finding": "MiniMax 披露了 AI 管家 Bunny 的底层架构，通过一条可持续数月的主对话，最多同时推进 20 项独立任务。这代表了「长期记忆 + 多任务并行」的产品形态探索。",
       "key_data": [
-        "GPU D270",
-        "软件栈就绪",
-        "前沿AI模型"
+        "20 项并行任务",
+        "数月主对话",
+        "长期记忆架构"
       ],
-      "judgment": "硬件替代的关键在软件生态，Intel 这次把“软件就绪”放在标题里，说明它清楚短板在哪。",
-      "confidence": 4,
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "judgment": "消费级 AI 助手正从「单次问答」转向「长期管家」，记忆与任务编排是差异化关键。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/519897.html",
       "importance": 3
     },
     {
       "source": "InfoQ AI",
-      "title": "Cloudsmith发布面向智能体技能治理的AI技能注册表",
-      "finding": "Cloudsmith 推出 AI 技能注册表，用于对 Agent 可调用的技能进行统一登记、版本管理和治理，填补 Agent 技能资产管理的空白。",
+      "title": "亚马逊云科技推出 Assurance 服务，为 AI 智能体自动生成审计证据",
+      "finding": "AWS 发布 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据，解决企业使用 Agent 时的合规与可追溯问题。",
       "key_data": [
-        "AI技能注册表",
-        "技能版本治理",
-        "Agent资产管理"
+        "自动生成审计证据",
+        "跨账户",
+        "Agent 合规"
       ],
-      "judgment": "Agent 技能正在变成需要注册和审计的企业资产，治理工具会先于应用爆发。",
-      "confidence": 3,
-      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
+      "judgment": "企业级 Agent 落地的最大障碍之一是审计，云厂商正在把合规做成基础设施。",
+      "confidence": 4,
+      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
       "importance": 3
     },
     {
-      "source": "Wired AI",
-      "title": "用Claude生成个性化小组件后，手机更像“自己的空间”",
-      "finding": "Wired 记者用 Anthropic 的 Claude 生成了多个个性化手机小组件，认为手机正从一堆 App 的集合变成个人定制的空间。",
+      "source": "InfoQ AI",
+      "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+      "finding": "开源链路追踪工具 Jaeger 发布 AI 辅助排障预览版，利用模型帮助开发者定位分布式系统中的故障。",
       "key_data": [
-        "Claude生成小组件",
-        "个性化定制",
-        "App形态变化"
+        "AI 辅助排障",
+        "链路追踪",
+        "预览版发布"
       ],
-      "judgment": "生成式 UI 正在从演示走向日常，App 的“固定界面”范式会被逐步侵蚀。",
+      "judgment": "可观测性工具正在被 AI 重做，运维场景是 Agent 落地的高价值切口。",
       "confidence": 3,
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc",
       "importance": 2
     },
     {
-      "source": "Wired AI",
-      "title": "“Vibe打印”成为制造业未来：AI聊天机器人+3D打印在家造物",
-      "finding": "Wired 报道一种新趋势：人们用 AI 聊天机器人生成设计、再用 3D 打印机在家制作玩具、道具和家居用品，被称为“Vibe Printing”。",
+      "source": "量子位",
+      "title": "360 首次起底「打金」攻击，发布金融行业专项 AI 安全防护方案",
+      "finding": "360 披露了一种名为「打金」的新型攻击手法，并发布面向金融行业的专项 AI 安全防护方案，强调攻击发现与应急处置的时间窗口被大幅压缩。",
       "key_data": [
-        "Vibe Printing",
-        "AI生成设计",
-        "家用3D打印"
+        "打金攻击",
+        "金融专项方案",
+        "处置窗口压缩"
       ],
-      "judgment": "这是生成式 AI 向实体制造外溢的早期信号，消费级硬件可能迎来新一波需求。",
+      "judgment": "安全厂商开始用 AI 攻击案例做产品叙事，金融行业的安全采购会加速。",
       "confidence": 3,
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
       "importance": 2
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "亚太地区年末网络安全警报拉响：疑似AI辅助攻击冲击中国支付行业",
-      "finding": "TechCrunch 报道亚太地区年末处于高网络安全警戒状态，一起疑似 AI 辅助的攻击波及中国支付行业，多起数据泄露事件使数百万人的个人信息面临风险。",
-      "key_data": [
-        "疑似AI辅助攻击",
-        "中国支付行业",
-        "数百万信息泄露"
-      ],
-      "judgment": "AI 攻击的工业化已经开始，安全预算和 Agent 权限管控会被迫前置。",
-      "confidence": 3,
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "importance": 3
     }
   ],
   "opinions": [
     {
       "person": "Simon Willison",
-      "level": "L1",
-      "quote": "自从重度使用编码 Agent 后，我对技术问题的容忍度明显下降——这既是效率提升，也是一种需要警惕的心态变化。",
+      "level": "L2",
+      "quote": "自从重度使用编码 Agent 后，我对技术债务的容忍度明显下降——Agent 让「顺手修掉」变得足够便宜，这会改变开发者的工程习惯。",
       "source": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     },
     {
       "person": "Armin Ronacher",
       "level": "L1",
-      "quote": "年终回顾 Agentic Engineering 现状：当前最大的问题不是能力不足，而是工程实践和信任机制还没跟上，下一步需要补的是可控性。",
+      "quote": "Agent 工程当前最大的问题是可靠性与可验证性，我们需要新的方法论，而不是继续堆模型能力。",
       "source": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-    },
-    {
-      "person": "Claude Code 负责人",
-      "level": "L1",
-      "quote": "多 Agent 并没有涌现出额外能力，RAG 在很多场景不如纯文本，好的框架都在疯狂删 Harness，终极目标是让 Claude Code 本身被下架。",
-      "source": "https://www.qbitai.com/2026/12/519770.html"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "Agent 框架的“去脚手架化”：Harness 该保留什么",
-      "reason": "一线构建者公开否定多 Agent 与复杂 RAG，直接影响框架选型与产品路线。",
+      "topic": "AI 债务与算力投资的金融化风险",
+      "reason": "保险成本创新高是泡沫论的第一个量化信号，值得追踪其对 2027 年融资与资本开支的影响。",
       "priority": "high"
     },
     {
-      "topic": "MCP 服务器的数据最小权限设计",
-      "reason": "默认全量返回正在制造系统性隐私风险，是企业落地 Agent 的硬门槛。",
+      "topic": "企业级 Token 成本治理方法论",
+      "reason": "20% 任务吃掉 80% 预算的结构性发现，直接决定企业 AI 的 ROI 模型。",
       "priority": "high"
     },
     {
-      "topic": "AI 债务定价与算力资本开支周期",
-      "reason": "保险成本创纪录意味着融资环境变化，影响未来一年的产品与定价策略。",
+      "topic": "模型能力级安全护栏的行业标准",
+      "reason": "谷歌对数学能力上锁可能引发连锁反应，需要研究其对开发者可用性的长期影响。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "Agent脚手架被质疑，AI债务风险升温",
-  "summary_paragraph": "今天最值得注意的不是新模型，而是对 Agent 工程叙事的集体反思：Claude Code 负责人直言多 Agent 没有涌现、RAG 不如纯文本、好框架都在删脚手架，OpenAI 则公布了 17 个智能体失控的调查报告，说明多 Agent 的可靠性问题已进入官方视野。与此同时，Google 为 Gemini 加装密码学防护栏，MCP 默认全量返回被指放大隐私风险，安全与治理正成为 Agent 落地的真正瓶颈。资本层面，AI 债务保险成本创历史新高，日本把“被 AI 抢走工作”选为年度词汇，泡沫讨论正从舆论走向定价与社会现实。",
+  "summary_one_line": "算力挤占产能，AI 债务警报响起",
+  "summary_paragraph": "今天的信号集中在「约束」二字。英伟达 AI 芯片已占全球 EUV 产能的 6-9%，算力扩张开始挤占最先进制程；AI 债务保险成本创历史新高，资本市场第一次为 AI 投资回报的不确定性明确定价。与此同时，谷歌给 Gemini 的数学能力上了硬性安全锁，亚太支付机构遭遇疑似 AI 辅助攻击，安全与合规正在从软约束变成硬门槛。一线构建者则在复盘 Agent 工程，共识是瓶颈已从模型能力转向可靠性与可验证性。",
   "snapshot": {
     "date": "2026-12-28",
     "hf_trending": [
       {
         "name": "zai-org/GLM-5.4",
         "short_name": "GLM-5.4",
-        "likes": 1075,
+        "likes": 1119,
         "downloads": 14124,
         "url": "https://huggingface.co/zai-org/GLM-5.4",
         "tags": [
@@ -265,7 +229,7 @@
       {
         "name": "meta-models/Muse-Glimmer-1.5-30B",
         "short_name": "Muse-Glimmer-1.5-30B",
-        "likes": 2192,
+        "likes": 2220,
         "downloads": 83905,
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "tags": [
@@ -281,7 +245,7 @@
       {
         "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "short_name": "NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 2972,
+        "likes": 2991,
         "downloads": 52407,
         "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
         "tags": [
@@ -297,7 +261,7 @@
       {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 11984,
+        "likes": 12032,
         "downloads": 567520,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -311,25 +275,25 @@
         "trend": "same"
       },
       {
-        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "short_name": "DeepSeek-V4.1-Flash-1214",
-        "likes": 5329,
-        "downloads": 235891,
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "TelegramMessenger/TinyASR",
+        "short_name": "TinyASR",
+        "likes": 781,
+        "downloads": 0,
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
         "tags": [
-          "transformers",
+          "tinyasr",
           "safetensors",
-          "deepseek_v41"
+          "asr"
         ],
-        "pipeline_tag": "image-text-to-text",
-        "label": "多模态理解",
+        "pipeline_tag": "automatic-speech-recognition",
+        "label": "语音识别",
         "card_desc": "",
-        "trend": "same"
+        "trend": "new"
       },
       {
         "name": "FermionResearch/Neutrino-2",
         "short_name": "Neutrino-2",
-        "likes": 632,
+        "likes": 654,
         "downloads": 12050,
         "url": "https://huggingface.co/FermionResearch/Neutrino-2",
         "tags": [
@@ -343,9 +307,25 @@
         "trend": "same"
       },
       {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 5357,
+        "downloads": 235891,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
         "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "short_name": "Nemotron-Labs-Cascade-3-30B-A3B",
-        "likes": 1232,
+        "likes": 1241,
         "downloads": 22136,
         "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
         "tags": [
@@ -357,67 +337,51 @@
         "label": "文本生成",
         "card_desc": "",
         "trend": "same"
-      },
-      {
-        "name": "TelegramMessenger/TinyASR",
-        "short_name": "TinyASR",
-        "likes": 642,
-        "downloads": 0,
-        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-        "tags": [
-          "tinyasr",
-          "safetensors",
-          "asr"
-        ],
-        "pipeline_tag": "automatic-speech-recognition",
-        "label": "语音识别",
-        "card_desc": "",
-        "trend": "new"
       }
     ],
     "github_trending": [
       {
         "name": "Thysrael/Horizon",
-        "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新",
-        "stars": 21157,
+        "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "stars": 21931,
         "stars_today": 1579,
-        "forks": 2841,
+        "forks": 2904,
         "language": "Python",
         "url": "https://github.com/Thysrael/Horizon"
       },
       {
         "name": "0x0funky/agent-sprite-forge",
         "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you ",
-        "stars": 9122,
+        "stars": 9795,
         "stars_today": 770,
-        "forks": 826,
+        "forks": 871,
         "language": "Python",
         "url": "https://github.com/0x0funky/agent-sprite-forge"
       },
       {
         "name": "Panniantong/Agent-Reach",
         "desc": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitH",
-        "stars": 126862,
+        "stars": 127741,
         "stars_today": 1913,
-        "forks": 11486,
+        "forks": 11560,
         "language": "Python",
         "url": "https://github.com/Panniantong/Agent-Reach"
       },
       {
         "name": "sergebulaev/linkedin-skills",
         "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts",
-        "stars": 8118,
+        "stars": 8415,
         "stars_today": 675,
-        "forks": 1159,
+        "forks": 1173,
         "language": "Python",
         "url": "https://github.com/sergebulaev/linkedin-skills"
       },
       {
         "name": "google/or-tools",
         "desc": "Google's Operations Research tools:",
-        "stars": 15999,
+        "stars": 16208,
         "stars_today": 649,
-        "forks": 2759,
+        "forks": 2772,
         "language": "C++",
         "url": "https://github.com/google/or-tools"
       }
@@ -428,7 +392,7 @@
         "slug": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash",
         "org": "deepseek",
-        "total_tokens": 23891444018004,
+        "total_tokens": 23891444087835,
         "total_tokens_str": "23.9T",
         "api_calls": 0,
         "change": 15.3,
@@ -534,6 +498,6 @@
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
       }
     ],
-    "hf_summary": "多模态理解霸榜且热度断层领先，稀疏MoE成大模型主流架构"
+    "hf_summary": "多模态理解强势霸榜且热度断层领先 稀疏MoE架构成主流"
   }
 }
