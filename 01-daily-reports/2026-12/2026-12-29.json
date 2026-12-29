@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-29",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "Anthropic 遭遇开发者信任危机：Claude 桌面端被卸载，$ANT 市值却破 2 万亿美元",
+      "finding": "12 月 28 日，知名工程博主 Gergely Orosz 公开卸载 Claude Desktop，Hacker News 前四条热帖中有三条与 Anthropic 相关，开发者社区对 Anthropic 的不满情绪达到新高。与此同时，代号 $ANT 的 Anthropic 相关资产市值突破 2 万亿美元。",
+      "key_data": [
+        "HN 前四占三",
+        "开发者集体卸载",
+        "$ANT 破 2 万亿"
+      ],
+      "judgment": "这是 Anthropic 从“开发者最爱”转向“商业巨头”的典型阵痛。当一家公司估值冲向万亿级，产品决策必然向企业客户倾斜，一线开发者的体验被牺牲。对开发者而言，这意味着不能把工作流押注在单一模型厂商上；对竞品而言，这是抢夺开发者心智的窗口期。",
+      "confidence": 4,
+      "source": "Latent Space (Swyx)",
+      "url": "https://latent.space/p/ainews-declaude/"
+    },
+    {
+      "rank": 2,
+      "title": "Mistral AI 披露安全漏洞，要求 Vibe Sandbox 用户轮换凭证",
+      "finding": "欧洲头部模型厂商 Mistral AI 确认发生数据泄露事件，已通知其 Vibe Sandbox 用户立即更换登录凭证。该事件在 Hacker News 获得 164 分关注。",
+      "key_data": [
+        "Vibe Sandbox 泄露",
+        "要求轮换凭证",
+        "HN 164 分"
+      ],
+      "judgment": "AI 厂商的安全短板正在从“模型对齐”转向“基础设施安全”。Mistral 作为欧洲开源标杆，此次事件会削弱企业客户对其托管服务的信任。对所有提供沙箱/代码执行环境的 AI 产品来说，这是一次必须复盘的警钟：Agent 时代的安全边界比聊天机器人时代复杂一个量级。",
+      "confidence": 4,
+      "source": "Hacker News / BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+      "rank": 3,
+      "title": "2026 年 AI 彻底改变网络安全：攻防两端同时被重构",
+      "finding": "Ars Technica 年度复盘指出，2026 年是 AI 永久改变安全格局的一年——AI 既被用于自动化攻击和漏洞挖掘，也被用于防御和威胁检测，但其中夹杂大量炒作。TechCrunch 同期预测，2027 年 AI 给打工人带来的“礼物”可能是更多需要修补的安全漏洞。",
+      "key_data": [
+        "AI 攻防双向重构",
+        "2027 漏洞需求上升",
+        "初级程序员被挤压"
+      ],
+      "judgment": "安全正在成为 AI 落地最确定的需求侧。AI 降低了攻击门槛，也放大了防御的人力缺口——这意味着安全工程师的议价能力会上升，而只会写 CRUD 的初级程序员空间被进一步压缩。产品经理应把“AI 安全”从合规项提升为核心功能项。",
+      "confidence": 4,
+      "source": "Ars Technica / TechCrunch",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+    },
+    {
+      "rank": 4,
+      "title": "“流氓 AI”事件复盘：每一起都是被提示词诱导的",
+      "finding": "一篇在 Hacker News 获得 334 分的热文梳理了 2026 年所有被媒体渲染为“AI 自主失控”的事件，结论是每一例都是人为提示词诱导的结果，而非模型自发产生恶意。",
+      "key_data": [
+        "HN 334 分",
+        "全部为提示词诱导",
+        "零自发失控案例"
+      ],
+      "judgment": "这是对“AI 失控”叙事的一次有力祛魅。对产品经理的启示是：当前 AI 安全风险的真实来源是提示注入和人为滥用，而非模型觉醒。安全投入应该花在输入过滤、权限隔离和审计日志上，而不是科幻式的对齐焦虑。",
+      "confidence": 3,
+      "source": "Hacker News / Emerald Book",
+      "url": "https://emeraldbook.org/news/dec-2526-2/"
+    },
+    {
+      "rank": 5,
+      "title": "AI 媒体 2026 年度回顾：AI 歌曲病毒式传播，AI 微短剧登顶收视榜",
+      "finding": "Latent Space 年度盘点显示，2026 年 AI 生成的歌曲在社交平台病毒式传播，AI 微短剧登上观看量榜首，视频模型开始生成可实时探索的交互式世界。AI 娱乐从“玩具”变成了“内容产业的主力供给”。",
+      "key_data": [
+        "AI 微短剧登顶",
+        "实时交互世界",
+        "AI 歌曲病毒传播"
+      ],
+      "judgment": "内容产业的供给侧正在被 AI 重写。对创作者和平台而言，竞争焦点从“能不能生成”转向“能不能持续产出有辨识度的 IP”。这也解释了为什么 Anthropic 等公司估值飙升——AI 娱乐的现金流比企业软件更快兑现。",
+      "confidence": 4,
+      "source": "Latent Space (Swyx)",
+      "url": "https://latent.space/p/ai-media-2026/"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Perplexity 或成衡量前沿模型能力的“测速仪”，但存在盲区",
+      "finding": "OpenAI 认为 Perplexity 提供了一种准确衡量前沿 AI 模型能力的方法，但研究者指出这种评测方式并不像听起来那么简单，存在明显盲区。",
+      "key_data": [
+        "Perplexity 做评测",
+        "OpenAI 认可",
+        "存在盲区"
+      ],
+      "judgment": "评测权正在成为新的行业话语权，谁定义“能力”谁就定义竞争规则。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "importance": 3
+    },
+    {
+      "source": "Wired AI",
+      "title": "AI 在 2026 年“攻入”数学界，数学成为最热门的戏剧现场",
+      "finding": "Wired 年度盘点指出，2026 年 AI 开始深度介入数学研究与证明，引发数学界的激烈争论，甚至成为最受关注的“戏剧”话题。",
+      "key_data": [
+        "AI 介入数学证明",
+        "数学界激烈争论",
+        "2026 年度现象"
+      ],
+      "judgment": "数学是 AI 能力验证的最后高地之一，AI 在此的进展将直接影响科研范式。",
+      "confidence": 3,
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "速度与失真：如何控制语义漂移",
+      "finding": "InfoQ 技术实践文章探讨在追求响应速度的同时，如何控制大模型输出中的语义漂移问题，避免答案在快速生成中偏离原意。",
+      "key_data": [
+        "语义漂移控制",
+        "速度与准确性权衡",
+        "技术实践"
+      ],
+      "judgment": "语义漂移是 Agent 长链路任务中的隐性杀手，值得工程团队建立监控指标。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&utm_medium=article",
+      "importance": 2
+    }
+  ],
+  "company_product": [
+    {
+      "source": "TechCrunch AI",
+      "title": "当 OpenAI 发布你的路线图：给 2027 年 AI 创始人的五条教训",
+      "finding": "TechCrunch 采访一位风投和两位科技高管，总结当 OpenAI 和 Anthropic 不断扩张进入新市场时，AI 创业公司如何在 2027 年保持竞争力。",
+      "key_data": [
+        "OpenAI 挤压创业空间",
+        "五条生存教训",
+        "2027 竞争策略"
+      ],
+      "judgment": "平台型巨头扩张是创业公司最大变量，差异化必须建立在巨头不愿做的脏活上。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "importance": 3
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "从问数到自建 Agent：出海企业把主动权还给业务一线",
+      "finding": "InfoQ 报道出海企业正从依赖“问数”工具转向自建 Agent，让业务一线人员直接掌握数据分析和自动化能力。",
+      "key_data": [
+        "出海企业自建 Agent",
+        "业务一线主导",
+        "从问数到自动化"
+      ],
+      "judgment": "企业 AI 的采购权正从 IT 部门向业务部门转移，产品设计要面向非技术用户。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+      "importance": 2
+    },
+    {
+      "source": "虎嗅",
+      "title": "灵童机器人完成 Pre-A 轮融资：硬件卖一次，IP 和陪伴如何卖第二次",
+      "finding": "灵童机器人完成 Pre-A 轮融资，其商业模式核心在于硬件一次性销售之外，如何通过 IP 和陪伴服务实现持续变现。",
+      "key_data": [
+        "Pre-A 轮融资",
+        "硬件+IP 双轮",
+        "陪伴服务变现"
+      ],
+      "judgment": "陪伴机器人赛道的关键不是硬件毛利，而是能否建立可持续的 IP 订阅收入。",
+      "confidence": 3,
+      "url": "https://www.huxiu.com/article/4918081.html?f=rss",
+      "importance": 2
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "Pinterest 重构 Guardian 滥用检测平台：索引数据从 2 万列缩减至 1 千列",
+      "finding": "Pinterest 对其 Guardian 滥用检测平台进行重构，将索引数据规模从 2 万列大幅缩减至 1 千列，显著提升检测效率。",
+      "key_data": [
+        "2 万列→1 千列",
+        "滥用检测重构",
+        "索引规模缩减 95%"
+      ],
+      "judgment": "大规模内容平台的 AI 风控正在从“堆特征”转向“精简高效”，工程效率成为竞争力。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll?utm_source=rss&utm_medium=article",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Gergely Orosz",
+      "level": "L2",
+      "quote": "我卸载了 Claude Desktop。开发者对 Anthropic 的信任正在被产品决策一点点消耗，这不是一次功能更新能挽回的。",
+      "source": "https://latent.space/p/ainews-declaude/"
+    },
+    {
+      "person": "Swyx (Shawn Wang)",
+      "level": "L2",
+      "quote": "2026 年 AI 娱乐完成了从玩具到主力的跨越——AI 微短剧登顶收视榜，视频模型生成可实时探索的世界，内容产业的供给侧已被重写。",
+      "source": "https://latent.space/p/ai-media-2026/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "Anthropic 开发者信任危机的成因与竞品机会",
+      "reason": "开发者集体卸载是罕见信号，需梳理产品决策时间线并评估竞品窗口期。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI 沙箱与代码执行环境的安全架构",
+      "reason": "Mistral 泄露暴露 Agent 时代基础设施安全短板，值得系统研究防护方案。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI 娱乐内容产业的商业化路径",
+      "reason": "AI 微短剧登顶收视榜意味着新现金流，需研究 IP 与平台分成模式。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "开发者信任危机与安全漏洞同日爆发",
+  "summary_paragraph": "今天最值得关注的不是某个新模型，而是两记警钟：Anthropic 因产品决策引发开发者集体卸载 Claude Desktop，$ANT 市值却突破 2 万亿美元，商业成功与开发者口碑正在撕裂；Mistral AI 的沙箱泄露则暴露了 Agent 时代基础设施安全的脆弱。与此同时，2026 年度复盘显示 AI 已彻底重构网络安全攻防，AI 微短剧登顶收视榜标志娱乐内容供给侧被重写，而“流氓 AI”事件被证实全部源于人为提示词诱导。行业正从能力竞赛转向信任、安全与商业化的深水区。",
+  "snapshot": {
+    "date": "2026-12-29",
+    "hf_trending": [
+      {
+        "name": "TelegramMessenger/TinyASR",
+        "short_name": "TinyASR",
+        "likes": 1309,
+        "downloads": 0,
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+        "tags": [
+          "tinyasr",
+          "safetensors",
+          "asr"
+        ],
+        "pipeline_tag": "automatic-speech-recognition",
+        "label": "语音识别",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "zai-org/GLM-5.4",
+        "short_name": "GLM-5.4",
+        "likes": 1255,
+        "downloads": 16497,
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "glm_loop"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "meta-models/Muse-Glimmer-1.5-30B",
+        "short_name": "Muse-Glimmer-1.5-30B",
+        "likes": 2327,
+        "downloads": 90848,
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "muse_glimmer"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "FermionResearch/Neutrino-2",
+        "short_name": "Neutrino-2",
+        "likes": 756,
+        "downloads": 14797,
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "tags": [
+          "neutrino2",
+          "neutrino-2",
+          "fermion-research"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 12204,
+        "downloads": 582664,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "short_name": "NemoChonk-Nano-95B-A7B-Preview",
+        "likes": 3113,
+        "downloads": 55069,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 5491,
+        "downloads": 246100,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "neuphonic/neutts-mini-1",
+        "short_name": "neutts-mini-1",
+        "likes": 653,
+        "downloads": 11747,
+        "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+        "tags": [
+          "gguf",
+          "speech",
+          "multilingual"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "label": "文字转语音",
+        "card_desc": "",
+        "trend": "new"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "0x0funky/agent-sprite-forge",
+        "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you ",
+        "stars": 11766,
+        "stars_today": 1492,
+        "forks": 979,
+        "language": "Python",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "name": "Thysrael/Horizon",
+        "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "stars": 23140,
+        "stars_today": 1853,
+        "forks": 3008,
+        "language": "Python",
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "name": "thisnick/agent-wechat",
+        "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+        "stars": 4536,
+        "stars_today": 841,
+        "forks": 1937,
+        "language": "Rust",
+        "url": "https://github.com/thisnick/agent-wechat"
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "desc": "Autonomous Hacking Agent for Red Team",
+        "stars": 29016,
+        "stars_today": 1546,
+        "forks": 5113,
+        "language": "Python",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      {
+        "name": "NVIDIA/warp",
+        "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "stars": 8888,
+        "stars_today": 680,
+        "forks": 876,
+        "language": "Python",
+        "url": "https://github.com/NVIDIA/warp"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 24746596082603,
+        "total_tokens_str": "24.7T",
+        "api_calls": 0,
+        "change": 3.6,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "tencent/hy4.1-flash",
+        "name": "Hy4.1 flash",
+        "org": "tencent",
+        "total_tokens": 4307684183768,
+        "total_tokens_str": "4.3T",
+        "api_calls": 0,
+        "change": 1.2,
+        "url": "https://openrouter.ai/tencent/hy4.1-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1068654958875,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": 37.1,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 4,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 1014398246023,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": 37.5,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 5,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1006665394409,
+        "total_tokens_str": "1.0T",
+        "api_calls": 0,
+        "change": -12.3,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 6,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 957567819044,
+        "total_tokens_str": "958B",
+        "api_calls": 0,
+        "change": 21.6,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 7,
+        "slug": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "org": "meta",
+        "total_tokens": 740075428927,
+        "total_tokens_str": "740B",
+        "api_calls": 0,
+        "change": -16.1,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      },
+      {
+        "rank": 8,
+        "slug": "moonshotai/kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash",
+        "org": "moonshotai",
+        "total_tokens": 717483596026,
+        "total_tokens_str": "717B",
+        "api_calls": 0,
+        "change": 41.4,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+      },
+      {
+        "rank": 9,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 637087910528,
+        "total_tokens_str": "637B",
+        "api_calls": 0,
+        "change": 29.0,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 10,
+        "slug": "minimax/minimax-m4",
+        "name": "MiniMax M4",
+        "org": "minimax",
+        "total_tokens": 617943137444,
+        "total_tokens_str": "618B",
+        "api_calls": 0,
+        "change": 94.7,
+        "url": "https://openrouter.ai/minimax/minimax-m4"
+      }
+    ],
+    "hf_summary": "多模态理解模型占据榜单主流且热度断层领先"
+  }
+}
