@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-30",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "OpenAI 新功能让 iPhone 直接开发 App，Mac 不再是必需",
+      "finding": "OpenAI 推出新功能，用户可以直接在 iPhone 上完成 App 开发流程，不再依赖 Mac 电脑。这大幅降低了移动端开发的门槛，让编程从桌面场景走向随身场景。",
+      "key_data": [
+        "iPhone 直接开发",
+        "无需 Mac",
+        "OpenAI 新功能"
+      ],
+      "judgment": "这是 AI 编程工具从“辅助写代码”走向“重塑开发环境”的信号。对开发者意味着设备束缚被打破，对 Cursor、Replit 等工具意味着竞争维度从功能转向场景覆盖。",
+      "confidence": 4,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520014.html"
+    },
+    {
+      "rank": 2,
+      "title": "开发者对 Anthropic 情绪跌至新低，“DeClaude” 话题发酵",
+      "finding": "Gergely Orosz 卸载 Claude Desktop，Hacker News 前四条中有三条与 Anthropic 相关，开发者社区对 Anthropic 的不满集中爆发。与此同时，$ANT 代币市值突破 2 万亿美元。",
+      "key_data": [
+        "开发者情绪新低",
+        "HN 前四占三",
+        "$ANT 破 2 万亿"
+      ],
+      "judgment": "Anthropic 正面临“技术口碑好但开发者体验差”的信任危机。对竞品是窗口期，对 Anthropic 是必须回应的产品体验问题，否则 Claude Code 的领先地位会被侵蚀。",
+      "confidence": 4,
+      "source": "Latent Space (Swyx)",
+      "url": "https://latent.space/p/ainews-declaude/"
+    },
+    {
+      "rank": 3,
+      "title": "Sand.ai 开源视频模型 MAGI-2，放出全套代码与权重",
+      "finding": "国产视频生成模型 MAGI-2 由 Sand.ai 开源，代码和权重全部公开，并已完成国产算力适配。这是视频生成领域少见的完整开源动作。",
+      "key_data": [
+        "全套代码权重",
+        "国产算力适配",
+        "视频模型开源"
+      ],
+      "judgment": "视频生成的开源竞赛正式打响。对开发者意味着可以自建视频生成能力，对闭源视频模型厂商意味着定价权将被压缩，国产算力适配则是战略信号。",
+      "confidence": 4,
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520025.html"
+    },
+    {
+      "rank": 4,
+      "title": "Meta 首席 AI 官私下对 AI 前景的描述与公开叙事截然不同",
+      "finding": "TechCrunch 报道称，Meta 对外一直讲述乐观的 AI 故事，但其首席 AI 官 Alexandr Wang 在私下场合描绘了完全不同的图景。公开叙事与内部判断出现明显落差。",
+      "key_data": [
+        "公开与私下叙事背离",
+        "首席 AI 官 Alexandr Wang",
+        "TechCrunch 调查"
+      ],
+      "judgment": "大厂 AI 叙事的可信度正在被审视。对投资者和合作伙伴意味着需要更谨慎地解读 Meta 的 AI 进展声明，对行业意味着“AI 乐观主义”进入被质疑阶段。",
+      "confidence": 3,
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+      "rank": 5,
+      "title": "所有“失控 AI”事件其实都是被提示诱导的",
+      "finding": "一篇在 Hacker News 获得 459 分的热文指出，所谓“AI 失控”事件无一例外都是被提示词诱导产生的，并非模型自主行为。这挑战了当前 AI 安全讨论的叙事基础。",
+      "key_data": [
+        "459 分 HN 热帖",
+        "234 条评论",
+        "失控事件均为诱导"
+      ],
+      "judgment": "AI 安全讨论需要从“模型会不会失控”转向“谁在诱导模型”。对安全研究者和监管者意味着评估框架要重构，对公众意味着“AI 失控”新闻需要更严格的溯源。",
+      "confidence": 3,
+      "source": "Hacker News",
+      "url": "https://emeraldbook.org/news/dec-2526-2/"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "量子位",
+      "title": "DeepSeek 作者谈“Agent 一天，地上一年”与华为卡使用体验",
+      "finding": "DeepSeek 相关作者在访谈中表示今年来了很多华为卡，并形容 Agent 时代“一天等于一年”。这透露出国产算力在头部模型团队中的实际使用进展。",
+      "key_data": [
+        "华为卡大量到位",
+        "Agent 一天地上一年",
+        "DeepSeek 作者访谈"
+      ],
+      "judgment": "国产算力进入头部模型训练实战，是供应链自主化的实质信号。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/519988.html",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "2027 年预测：AI 使用更便宜，但构建更昂贵",
+      "finding": "投资人和创始人预测 2027 年推理成本继续下降，但基础设施投入和建设成本上升，前沿实验室的定价权将承压。竞争重心从模型能力转向成本结构。",
+      "key_data": [
+        "推理更便宜",
+        "建设更昂贵",
+        "前沿实验室定价权承压"
+      ],
+      "judgment": "AI 进入“用得起但建不起”阶段，应用层受益，基础设施层洗牌。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "importance": 3
+    },
+    {
+      "source": "Wired AI",
+      "title": "2026 年最严重的黑客事件盘点：AI Agent 泄密上榜",
+      "finding": "Wired 年度盘点将“AI Agent 泄密”列为重大安全事件，美国水务系统遭攻击、智能冰箱被入侵等案例显示 AI 系统正成为新的攻击面。",
+      "key_data": [
+        "AI Agent 泄密",
+        "水务系统被攻击",
+        "智能设备入侵"
+      ],
+      "judgment": "Agent 部署的安全成本被低估，企业上线前必须做权限隔离。",
+      "confidence": 3,
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "量子位",
+      "title": "RoboScience 发布 Dodopod 咚咚包，免费开放机器人新玩法",
+      "finding": "RoboScience 机器科学推出 Dodopod 咚咚包，号称三步就能教机器人新本领，并免费向所有人开放。这是机器人技能开发门槛下探的尝试。",
+      "key_data": [
+        "三步教机器人",
+        "免费开放",
+        "Dodopod 咚咚包"
+      ],
+      "judgment": "机器人开发从专业团队走向大众创作，生态入口之争开始。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "importance": 2
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "小鹏 CEO 称人形机器人利润三四年内或超过汽车业务",
+      "finding": "小鹏创始人何小鹏表示，预计人形机器人业务在三到四年内产生的利润将超过汽车业务。这是车企押注具身智能的明确表态。",
+      "key_data": [
+        "三到四年",
+        "机器人利润超汽车",
+        "何小鹏表态"
+      ],
+      "judgment": "车企转型具身智能的叙事从概念走向利润预期，值得持续跟踪。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "importance": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "英伟达 2023 年以来最大手笔的创业投资版图曝光",
+      "finding": "英伟达用膨胀的财力投资了 100 多家 AI 初创公司，覆盖 AI 实验室到机器人。TechCrunch 梳理了其最大几笔投资。",
+      "key_data": [
+        "投资超 100 家",
+        "覆盖实验室到机器人",
+        "2023 年以来"
+      ],
+      "judgment": "英伟达在用资本锁定下游生态，芯片霸权正在转化为生态霸权。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "importance": 3
+    },
+    {
+      "source": "虎嗅",
+      "title": "黄仁勋复职一个月，英伟达开始遭遇退单",
+      "finding": "报道称黄仁勋复职一个月后，英伟达开始出现客户退单情况。这与 AI 基础设施投资节奏变化有关。",
+      "key_data": [
+        "复职一个月",
+        "开始遭遇退单",
+        "黄仁勋"
+      ],
+      "judgment": "算力需求见顶的信号若属实，将重塑整个 AI 基础设施投资逻辑。",
+      "confidence": 2,
+      "url": "https://www.huxiu.com/article/4918273.html",
+      "importance": 3
+    },
+    {
+      "source": "Wired AI",
+      "title": "脑机接口 + AI：准备好把 AI 装进大脑了吗",
+      "finding": "Wired 报道称，长期讨论的人机智能融合正通过脑机接口走向现实，AI 从业者开始推动这一方向。",
+      "key_data": [
+        "脑机接口",
+        "人机融合",
+        "AI 进大脑"
+      ],
+      "judgment": "BCI+AI 从科幻进入工程讨论，伦理和监管会先于产品到来。",
+      "confidence": 2,
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "importance": 2
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Simon Willison",
+      "level": "L1",
+      "quote": "用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单 3D 物体，它建模后直接发到打印机——这是我体验过最像钢铁侠 Jarvis 的时刻。",
+      "source": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    },
+    {
+      "person": "Amos Wenger",
+      "level": "L1",
+      "quote": "我确实享受手写代码，就像二十多岁时享受争论从零开始还是从一开始索引一样。各人体验不同，你有权拥有自己深刻的偏好。",
+      "source": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "Anthropic 开发者信任危机与 Claude Code 竞争格局",
+      "reason": "开发者情绪跌至新低叠加 $ANT 市值异动，需判断是产品问题还是社区情绪周期。",
+      "priority": "high"
+    },
+    {
+      "topic": "视频生成模型开源竞赛：MAGI-2 与国产算力适配",
+      "reason": "全套代码权重开源可能改变视频生成定价权，需评估对闭源厂商的冲击。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI Agent 安全事件与权限隔离实践",
+      "reason": "年度黑客盘点将 Agent 泄密列为主要威胁，企业部署前需要可落地的安全框架。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "OpenAI 把开发搬上手机，Anthropic 遭开发者反噬",
+  "summary_paragraph": "今天最值得注意的不是某个模型升级，而是开发范式的迁移与信任的松动。OpenAI 让 iPhone 直接开发 App，把编程从桌面解放出来；与此同时，开发者对 Anthropic 的不满集中爆发，Hacker News 前四条占三条，Claude 的口碑优势正在被体验问题消耗。视频生成领域，Sand.ai 开源 MAGI-2 全套代码权重并适配国产算力，开源竞赛正式打响。Meta 被曝公开叙事与内部判断背离，加上“失控 AI 都是被诱导”的热帖，说明行业正从乐观叙事进入审视期。",
+  "snapshot": {
+    "date": "2026-12-30",
+    "hf_trending": [
+      {
+        "name": "TelegramMessenger/TinyASR",
+        "short_name": "TinyASR",
+        "likes": 1991,
+        "downloads": 0,
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+        "tags": [
+          "tinyasr",
+          "safetensors",
+          "asr"
+        ],
+        "pipeline_tag": "automatic-speech-recognition",
+        "label": "语音识别",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "zai-org/GLM-5.4",
+        "short_name": "GLM-5.4",
+        "likes": 1343,
+        "downloads": 19682,
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "glm_loop"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "FermionResearch/Neutrino-2",
+        "short_name": "Neutrino-2",
+        "likes": 1020,
+        "downloads": 17366,
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "tags": [
+          "neutrino2",
+          "neutrino-2",
+          "fermion-research"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "meta-models/Muse-Glimmer-1.5-30B",
+        "short_name": "Muse-Glimmer-1.5-30B",
+        "likes": 2415,
+        "downloads": 99263,
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "muse_glimmer"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 12318,
+        "downloads": 600651,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "short_name": "NemoChonk-Nano-95B-A7B-Preview",
+        "likes": 3181,
+        "downloads": 57587,
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "tags": [
+          "vLLM",
+          "conversational",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "neuphonic/neutts-mini-1",
+        "short_name": "neutts-mini-1",
+        "likes": 781,
+        "downloads": 14764,
+        "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+        "tags": [
+          "gguf",
+          "speech",
+          "multilingual"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "label": "文字转语音",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "short_name": "DeepSeek-V4.1-Flash-1214",
+        "likes": 5565,
+        "downloads": 256332,
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "deepseek_v41"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "0x0funky/agent-sprite-forge",
+        "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you ",
+        "stars": 13153,
+        "stars_today": 2086,
+        "forks": 1078,
+        "language": "Python",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "desc": "Autonomous Hacking Agent for Red Team",
+        "stars": 30490,
+        "stars_today": 2508,
+        "forks": 5364,
+        "language": "Python",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      {
+        "name": "Thysrael/Horizon",
+        "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "stars": 23858,
+        "stars_today": 1197,
+        "forks": 3079,
+        "language": "Python",
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "name": "thisnick/agent-wechat",
+        "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+        "stars": 5200,
+        "stars_today": 1877,
+        "forks": 2150,
+        "language": "Rust",
+        "url": "https://github.com/thisnick/agent-wechat"
+      },
+      {
+        "name": "shinyobjectz/raea",
+        "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React an",
+        "stars": 7897,
+        "stars_today": 295,
+        "forks": 600,
+        "language": "TypeScript",
+        "url": "https://github.com/shinyobjectz/raea"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 22176232503103,
+        "total_tokens_str": "22.2T",
+        "api_calls": 0,
+        "change": -10.4,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "tencent/hy4.1-flash",
+        "name": "Hy4.1 flash",
+        "org": "tencent",
+        "total_tokens": 3373726792865,
+        "total_tokens_str": "3.4T",
+        "api_calls": 0,
+        "change": -21.7,
+        "url": "https://openrouter.ai/tencent/hy4.1-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "minimax/minimax-m4",
+        "name": "MiniMax M4",
+        "org": "minimax",
+        "total_tokens": 1195145809539,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": 93.4,
+        "url": "https://openrouter.ai/minimax/minimax-m4"
+      },
+      {
+        "rank": 4,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 1102648758861,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": 15.2,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 5,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 1092915313578,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": 8.6,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 6,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1050597339918,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": -1.7,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 7,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 855272233383,
+        "total_tokens_str": "855B",
+        "api_calls": 0,
+        "change": -15.7,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 8,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 674532724808,
+        "total_tokens_str": "675B",
+        "api_calls": 0,
+        "change": 5.9,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 9,
+        "slug": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "org": "meta",
+        "total_tokens": 580289854789,
+        "total_tokens_str": "580B",
+        "api_calls": 0,
+        "change": -21.6,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      },
+      {
+        "rank": 10,
+        "slug": "perplexity/pplx-decider-v1.3:free",
+        "name": "Pplx Decider V1.3（免费）",
+        "org": "perplexity",
+        "total_tokens": 536022845623,
+        "total_tokens_str": "536B",
+        "api_calls": 0,
+        "change": 10.7,
+        "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free"
+      }
+    ],
+    "hf_summary": "多模态理解模型霸榜且热度断层领先，开源社区正加速向多模态融合演进"
+  }
+}
