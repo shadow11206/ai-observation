@@ -3,188 +3,188 @@
   "top_items": [
     {
       "rank": 1,
-      "title": "谷歌模型权重疑似被盗，Anthropic 被曝用其训练 Grok",
-      "finding": "纽约时报报道 SpaceX 使用 Anthropic 的 AI 训练 Grok，同时 Helen Toner 指出谷歌的模型权重可能已被窃取，而谷歌的公告措辞模糊，反而加深了外界怀疑。这两件事叠加，让“模型权重安全”从理论风险变成了正在发生的事故。",
+      "title": "阿里发布 Qwen Image 3.5 与 Qwen Audio 4：图像全球第三、TTS 全球第一，但不再开源",
+      "finding": "阿里通义千问发布新一代图像模型 Qwen Image 3.5 和语音合成模型 Qwen Audio 4，前者在图像生成榜单排全球第三，后者在 TTS 榜单排第一。但这次两个模型都不再开源，与阿里过去主打开源的形象形成明显转折。",
       "key_data": [
-        "SpaceX 用 Anthropic 训 Grok",
-        "谷歌权重疑似被盗",
-        "公告措辞模糊"
+        "图像模型全球第3",
+        "TTS 模型全球第1",
+        "不再开源"
       ],
-      "judgment": "模型权重正在成为比代码更危险的资产。如果连谷歌都无法确认权重是否外泄，闭源护城河的可信度会被重新定价，企业采购模型时会开始要求权重托管与审计条款。",
-      "confidence": 3,
-      "source": "Hacker News / Simon Willison",
-      "url": "https://news.ycombinator.com/item?id=51113632"
+      "judgment": "这是中国大模型厂商从“开源换生态”转向“闭源换收入”的标志性信号。对开发者意味着免费可用的顶级中文多模态模型变少，对阿里自身则是在用最强能力测试商业化天花板。",
+      "confidence": 4,
+      "source": "Latent Space (Swyx)",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
     },
     {
       "rank": 2,
-      "title": "Spotify 最大 AI 艺人半年流失 68% 听众",
-      "finding": "一项统计显示，Spotify 上播放量最高的 AI 生成艺人，在六个月内失去了 68% 的听众。AI 音乐从“流量奇观”快速回落到真实留存检验。",
+      "title": "《纽约时报》曝 SpaceX 用 Anthropic 模型训练 Grok，马斯克否认并称已暂停合作",
+      "finding": "《纽约时报》报道称 SpaceX 工程师曾使用 Anthropic 的 Claude 模型来训练 xAI 的 Grok，涉及收集约 100 万条数据。马斯克在 X 上强烈否认，称是他下令暂停 SpaceX 和特斯拉使用 Anthropic 服务，原因是双方对 AI 处理数据的使用方式存在分歧。",
       "key_data": [
-        "68% 听众流失",
-        "6 个月周期",
-        "AI 艺人榜单"
+        "约100万条数据",
+        "马斯克否认",
+        "已暂停合作"
       ],
-      "judgment": "这是 AI 内容泡沫的第一个硬数据。生成成本趋近于零不等于需求存在，内容平台接下来会把推荐权重从“产量”转向“复听率”，纯 AI 账号的流量红利期基本结束。",
+      "judgment": "无论真相如何，这暴露出头部 AI 公司之间“用对手模型训练自己模型”的灰色地带。对行业意味着模型蒸馏与数据来源的合规问题将从技术争议升级为商业和法律风险。",
       "confidence": 3,
-      "source": "Hacker News",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+      "source": "极客公园 / Hacker News",
+      "url": "http://www.geekpark.net/news/376183"
     },
     {
       "rank": 3,
-      "title": "元点机器人 5000 台消费级人形机器人量产交付",
-      "finding": "乐享科技旗下元点机器人在苏州完成 M1 人形机器人 5000 台量产下线并交付，同时开放量产工厂。这是全球首个达到该量级的消费级人形机器人交付。",
+      "title": "OpenAI 想让 iPhone 上五分钟自制 App，绕开应用商店",
+      "finding": "OpenAI 正在推动一种新范式：用户在 iPhone 上用自然语言描述需求，几分钟内生成一个可用的 App，从而绕开传统应用商店的分发体系。核心障碍在于苹果对第三方侧载和生态开放的严防死守。",
       "key_data": [
-        "5000 台量产交付",
-        "消费级人形机器人",
-        "开放量产工厂"
+        "5分钟生成App",
+        "绕开应用商店",
+        "iOS生态封闭"
       ],
-      "judgment": "人形机器人从 demo 进入出货阶段，真正的分水岭不是技术而是供应链与良率。5000 台意味着中国厂商开始用消费电子打法做机器人，海外实验室式玩家会被成本曲线甩开。",
+      "judgment": "这是对“应用商店”这一移动互联网基础设施的直接挑战。如果跑通，App 将从“下载安装”变成“按需生成”，对独立开发者和苹果的抽成模式都是结构性冲击。",
+      "confidence": 3,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/376182"
+    },
+    {
+      "rank": 4,
+      "title": "元点机器人 5000 台消费级人形机器人量产交付，全球首开量产工厂",
+      "finding": "乐享科技旗下元点机器人在苏州举行 M1 人形机器人 5000 台量产下线交付仪式，并首次向外界开放消费级人形机器人的量产工厂。这是消费级人形机器人首次达到千台级交付规模。",
+      "key_data": [
+        "5000台交付",
+        "消费级人形机器人",
+        "首次开放量产工厂"
+      ],
+      "judgment": "人形机器人从“演示视频”进入“批量交付”阶段，但 5000 台是否真正被使用而非堆在仓库，是接下来最该盯的指标。对供应链和成本曲线是积极信号。",
       "confidence": 3,
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/520116.html"
     },
     {
-      "rank": 4,
-      "title": "摩尔线程 S6000 跑 DeepSeek 达 480 Token/s，万亿科学模型开训",
-      "finding": "摩尔线程发布旗舰 GPU S6000，在 DeepSeek 上实测 480 Token/s，并宣布万亿参数科学模型已开始训练。国产 GPU 首次在“训国模”上给出可验证的性能数字。",
-      "key_data": [
-        "480 Token/s",
-        "万亿科学模型开训",
-        "开发者破 100 万"
-      ],
-      "judgment": "国产算力的叙事从“能用”转向“能训”。对开发者而言，真正的观察点是软件栈兼容性而非峰值算力，如果 S6000 能稳定跑通主流框架，国产替代才具备商业意义。",
-      "confidence": 3,
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC"
-    },
-    {
       "rank": 5,
-      "title": "AI Agent 正在以全新方式摧毁在线隐私",
-      "finding": "Wired 指出，当用户让 AI Agent 代为处理生活事务时，Agent 会跨服务读取、关联并留存大量个人数据，其隐私暴露程度远超定向广告。",
+      "title": "Anthropic 用“结果导向”策略做代码审核，回滚数量减少三分之二",
+      "finding": "Anthropic 公开了一套基于结果（outcome-based）的代码审核方法，通过让模型对最终结果负责而非逐行检查，将代码回滚数量减少了约三分之二。这是 AI 参与工程流程的一次可量化实践。",
       "key_data": [
-        "Agent 跨服务读取",
-        "隐私暴露超定向广告",
-        "授权链条失控"
+        "回滚减少2/3",
+        "结果导向审核",
+        "工程流程实践"
       ],
-      "judgment": "Agent 的产品体验越好，隐私账单越晚到。这是 2027 年最可能爆发的合规雷区，做 Agent 产品的团队现在就该把权限最小化和数据留存策略当成核心功能，而不是法务附件。",
-      "confidence": 3,
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+      "judgment": "这是 AI Coding 从“写代码”走向“管质量”的关键一步。对工程团队意味着 AI 的价值衡量标准正在从生成速度转向交付可靠性，值得所有用 AI 做代码审核的团队参考。",
+      "confidence": 4,
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y"
     }
   ],
   "model_tech": [
     {
       "source": "量子位",
-      "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型",
-      "finding": "小米推出国内首个主打“真实场景开箱即用”的通用机器人基座模型，目标是让机器人无需大量现场调参即可上手任务。",
+      "title": "具身模型实现 200+ 任务零样本泛化，效率达 GPT-Ada 的 89 倍",
+      "finding": "一款具身智能模型在 200 多个任务上实现零样本泛化，无需针对每个任务单独训练，效率达到对比模型 GPT-Ada 的 89 倍。",
       "key_data": [
-        "开箱即用",
-        "通用基座模型",
-        "真实场景"
+        "200+任务零样本",
+        "效率89倍",
+        "对比GPT-Ada"
       ],
-      "judgment": "基座模型竞争从语言蔓延到机器人，小米用消费电子渠道优势切入，具身智能的“安卓时刻”在逼近。",
+      "judgment": "零样本泛化是具身智能规模化的关键门槛，若可复现将大幅降低机器人部署成本。",
       "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
       "importance": 4
     },
     {
       "source": "量子位",
-      "title": "高德发布具身仿真平台 ABot-Sim 0，真机补拣货成功率超 90%",
-      "finding": "阿里旗下高德推出具身仿真平台 ABot-Sim 0，打通仿真训练到真机部署的全链路，在拣货补货任务上真机成功率超过 90%。",
-      "key_data": [
-        "真机成功率>90%",
-        "仿真到真机全链路",
-        "拣货补货场景"
-      ],
-      "judgment": "仿真到真机的 gap 是具身智能最大成本项，90% 成功率若可复现，将显著压缩机器人落地周期。",
-      "confidence": 3,
-      "url": "https://www.qbitai.com/2026/12/520106.html",
-      "importance": 3
-    },
-    {
-      "source": "量子位",
       "title": "国产 GPU 十余款新品齐发，开发者突破 100 万",
-      "finding": "国产 GPU 厂商集中发布十余款新品，生态开发者数量突破 100 万，晶圆实现纯国产化。",
+      "finding": "国产 GPU 厂商集中发布 10 余款新品，并宣布开发者生态突破 100 万人。这是国产算力在软件生态上的一次集中补课。",
       "key_data": [
-        "十余款新品",
-        "开发者破 100 万",
+        "10余款新品",
+        "开发者100万",
         "纯国产晶圆"
       ],
-      "judgment": "数量不是壁垒，开发者规模才是。100 万开发者是国产 GPU 从政策采购走向市场采购的关键门槛。",
+      "judgment": "硬件参数之外，100 万开发者才是国产 GPU 能否形成生态闭环的真正分水岭。",
       "confidence": 3,
       "url": "https://www.qbitai.com/2026/12/520127.html",
       "importance": 3
     },
     {
       "source": "量子位",
-      "title": "鸡蛋大小空间相机打入硅谷供应链，5 毫米精度 30 米测距",
-      "finding": "一款鸡蛋大小的空间相机实现 5 毫米精度、30 米测距不衰减，已进入硅谷供应链，用于缓解具身智能的数据荒。",
+      "title": "鸡蛋大小空间相机打入硅谷供应链，5 毫米精度、30 米测距不衰减",
+      "finding": "一款鸡蛋大小的空间相机进入硅谷供应链，具备 5 毫米精度和 30 米测距不衰减的能力，瞄准机器人等场景的空间数据采集。",
       "key_data": [
-        "5 毫米精度",
-        "30 米测距",
-        "鸡蛋大小"
+        "鸡蛋大小",
+        "5毫米精度",
+        "30米测距"
       ],
-      "judgment": "空间数据采集硬件的成熟，比模型进步更能决定具身智能的迭代速度。",
+      "judgment": "空间数据是具身智能的“燃料”，小型化高精度传感器是解决数据荒的关键硬件。",
       "confidence": 3,
       "url": "https://www.qbitai.com/2026/12/520243.html",
+      "importance": 3
+    },
+    {
+      "source": "量子位",
+      "title": "威云创达 Day 0 支持 Sand.ai 新一代模型 MAGI-2 本地部署",
+      "finding": "威云创达在 Sand.ai 发布 MAGI-2 模型当天即支持其本地部署，加速 AI 视频创作技术在生产环境落地。",
+      "key_data": [
+        "Day 0支持",
+        "MAGI-2",
+        "本地部署"
+      ],
+      "judgment": "视频模型竞争已从“效果比拼”转向“部署速度比拼”，本地化能力成为企业采购关键。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/520260.html",
       "importance": 2
     }
   ],
   "company_product": [
     {
-      "source": "Latent Space",
-      "title": "AI Agent 正在接管医疗账单，保险公司用 Agent 反击",
-      "finding": "Commure 的 Dhruv Parthasarathy 介绍，General Catalyst 收购了一家 5.15 亿美元的医院系统作为试验场，AI Agent 已接管医疗账单处理，保险公司也开始部署自己的 Agent 对抗。",
+      "source": "Latent Space (Swyx)",
+      "title": "Commure 用 AI Agent 接管医疗账单，投资方买下 5.15 亿美元医院做试验场",
+      "finding": "Commure 的 Dhruv Parthasarathy 分享 AI Agent 如何接管医疗账单处理，其投资方 General Catalyst 直接收购了一家价值 5.15 亿美元的医院系统作为试验场，保险公司也在用 Agent 反击。",
       "key_data": [
-        "5.15 亿美元医院",
-        "Agent 接管账单",
-        "保险方反制"
+        "5.15亿美元医院",
+        "AI接管账单",
+        "保险方Agent反击"
       ],
-      "judgment": "医疗支付是 Agent 最先跑通 ROI 的场景，但双方都用 Agent 意味着这是军备竞赛而非效率工具。",
+      "judgment": "医疗账单是 AI Agent 少见的“高价值、可量化”落地场景，资本直接买场景验证值得关注。",
       "confidence": 4,
       "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
       "importance": 4
     },
     {
-      "source": "InfoQ",
-      "title": "Kiro Crew 支撑软件工厂每周千条 PR 稳定交付",
-      "finding": "Kiro Crew 披露其“软件工厂”模式已能稳定支撑每周上千条 PR 的交付，AI 生成代码进入规模化流水线阶段。",
+      "source": "InfoQ AI",
+      "title": "龙蜥操作系统让 Agent 住进操作系统层",
+      "finding": "龙蜥社区推动将 AI Agent 直接集成到操作系统层，而非作为上层应用运行，试图重新定义 Agent 与系统资源的关系。",
       "key_data": [
-        "每周千条 PR",
-        "软件工厂模式",
-        "稳定交付"
+        "Agent进OS层",
+        "龙蜥社区",
+        "系统级集成"
       ],
-      "judgment": "AI Coding 的竞争焦点从补全速度转向交付吞吐与稳定性，工程治理能力成为新护城河。",
+      "judgment": "Agent 下沉到操作系统是重要架构信号，可能改变应用与系统权限的边界。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM",
+      "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI",
       "importance": 3
     },
     {
-      "source": "InfoQ",
-      "title": "周鸿祎：网络攻击数量或增十倍，支付行业须转向智能体自主作战",
-      "finding": "周鸿祎判断未来网络攻击数量可能增长十倍以上，支付行业必须从“人看告警”转向由智能体自主作战的防御模式。",
+      "source": "InfoQ AI",
+      "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
+      "finding": "groundcover 发布 Investigations 功能，让值班工程师和 AI 代理共同参与故障排查，AI 代理可直接介入线上问题定位。",
       "key_data": [
-        "攻击量增十倍",
-        "智能体自主防御",
-        "支付行业"
+        "Investigations功能",
+        "AI代理参与排障",
+        "值班工程师"
       ],
-      "judgment": "安全是 Agent 落地最刚性的场景，但“自主作战”也意味着责任归属问题会被提前摆上台面。",
+      "judgment": "可观测性工具开始把 AI Agent 当作“同事”而非“功能”，运维人机协作范式在成型。",
       "confidence": 3,
-      "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka",
-      "importance": 3
+      "url": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF",
+      "importance": 2
     },
     {
-      "source": "Latent Space",
-      "title": "AI Engineer Europe 公布 2027 年主要议题",
-      "finding": "Latent Space 的 AINews 梳理了 AI Engineer Europe 2027 的核心议题，CFP 即将截止，议题方向反映工程侧关注点的迁移。",
+      "source": "极客公园",
+      "title": "MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案",
+      "finding": "MiniMax 公开其内部 AI 安全攻防实践，并推出面向企业的网络安全解决方案，回应“黑客已用上 Agent”的攻防失衡问题。",
       "key_data": [
-        "AI Engineer Europe",
-        "2027 议题",
-        "CFP 截止"
+        "内部攻防实践",
+        "网络安全方案",
+        "Agent攻防"
       ],
-      "judgment": "会议议题是行业焦虑的晴雨表，值得作为 2027 年技术选型的参考坐标。",
+      "judgment": "模型厂商开始把安全能力产品化，AI 安全从合规成本变成可售卖的业务线。",
       "confidence": 3,
-      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "url": "http://www.geekpark.net/news/376183",
       "importance": 2
     }
   ],
@@ -192,48 +192,42 @@
     {
       "person": "Helen Toner",
       "level": "L2",
-      "quote": "如果谷歌的模型权重没有被盗，他们应该立刻说清楚。目前的公告听起来像是权重可能真的被拿走了，这将是史上最严重的安全事件之一。",
+      "quote": "如果谷歌的模型权重没有被窃取，他们应该立刻说清楚。目前的公告听起来像是权重可能真的被拿走了，这将是极其严重的事。",
       "source": "https://simonwillison.net/2026/Dec/30/helen-toner/"
     },
     {
-      "person": "Swyx",
+      "person": "Swyx (Shawn Wang)",
       "level": "L2",
-      "quote": "公开学习让我在 30 岁转入软件工程，早期押注 AI 工程是我做过最正确的判断之一，放弃的机会同样教会我如何选择。",
+      "quote": "公开学习（learning in public）帮我 30 岁才转入软件工程，也让我早早押注 AI 工程这个方向。放弃一些大厂机会，换来的是更早站到前沿。",
       "source": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech"
-    },
-    {
-      "person": "Nate Silver",
-      "level": "L2",
-      "quote": "没有人要求这样的 AI 未来。行业在替用户决定他们需要什么，而用户的实际感受被排除在讨论之外。",
-      "source": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
     }
   ],
   "deep_dive_suggestions": [
     {
-      "topic": "模型权重安全与泄露责任链",
-      "reason": "谷歌权重疑似外泄叠加 SpaceX 用 Anthropic 训 Grok，涉及闭源护城河与供应链信任的根本问题。",
+      "topic": "阿里 Qwen 从开源转向闭源的战略动因与影响",
+      "reason": "头部厂商集体转向闭源，将重塑开发者选型与国内开源生态格局。",
       "priority": "high"
     },
     {
-      "topic": "AI Agent 的隐私与授权合规框架",
-      "reason": "Agent 跨服务读取数据的隐私风险尚无成熟方案，是 2027 年最可能爆发的合规雷区。",
+      "topic": "AI Agent 在医疗账单场景的落地路径与 ROI",
+      "reason": "资本直接收购医院做试验场，是少见的可量化 Agent 商业化样本。",
       "priority": "high"
     },
     {
-      "topic": "消费级人形机器人量产供应链",
-      "reason": "5000 台交付是行业分水岭，需拆解成本结构、良率与真实场景可用性。",
+      "topic": "消费级人形机器人 5000 台交付的真实使用率",
+      "reason": "量产数字易得，真实使用率才是判断行业是否跨过泡沫期的关键。",
       "priority": "medium"
     }
   ],
-  "summary_one_line": "权重安全与 Agent 隐私成新雷区",
-  "summary_paragraph": "今天最值得警惕的不是新模型，而是两起安全信号：谷歌模型权重疑似外泄，以及 SpaceX 被曝用 Anthropic 的 AI 训练 Grok，闭源护城河的可信度正在被重新定价。与此同时，AI 内容泡沫出现第一个硬数据——Spotify 最大 AI 艺人半年流失 68% 听众。产业侧则在加速落地：元点机器人 5000 台消费级人形机器人量产交付，摩尔线程 S6000 跑 DeepSeek 达 480 Token/s 并开训万亿科学模型，医疗账单 Agent 已进入真实支付流程。热闹之下，隐私与责任归属正在成为下一阶段的主战场。",
+  "summary_one_line": "开源退潮、Agent 落地、人形机器人量产",
+  "summary_paragraph": "今天最值得注意的信号是阿里 Qwen 图像与语音模型登顶榜单却选择不再开源，中国大模型厂商正从“开源换生态”转向“闭源换收入”。与此同时，AI Agent 正在向纵深落地：Commure 用 Agent 接管医疗账单并获资本买下医院做试验场，Anthropic 用结果导向审核把代码回滚砍掉三分之二，龙蜥则把 Agent 塞进操作系统层。另一边，SpaceX 用 Claude 训练 Grok 的争议暴露出模型蒸馏的合规灰色地带，而元点机器人 5000 台消费级人形机器人交付，则把人形机器人推到了“量产之后看使用率”的新阶段。",
   "snapshot": {
     "date": "2026-12-31",
     "hf_trending": [
       {
         "name": "TelegramMessenger/TinyASR",
         "short_name": "TinyASR",
-        "likes": 3127,
+        "likes": 3369,
         "downloads": 0,
         "url": "https://huggingface.co/TelegramMessenger/TinyASR",
         "tags": [
@@ -247,25 +241,9 @@
         "trend": "same"
       },
       {
-        "name": "FermionResearch/Neutrino-2",
-        "short_name": "Neutrino-2",
-        "likes": 1179,
-        "downloads": 19361,
-        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-        "tags": [
-          "neutrino2",
-          "neutrino-2",
-          "fermion-research"
-        ],
-        "pipeline_tag": "text-generation",
-        "label": "文本生成",
-        "card_desc": "",
-        "trend": "same"
-      },
-      {
         "name": "openbmb/MiniCPM-o-5_5",
         "short_name": "MiniCPM-o-5_5",
-        "likes": 750,
+        "likes": 852,
         "downloads": 702,
         "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
         "tags": [
@@ -279,9 +257,25 @@
         "trend": "new"
       },
       {
+        "name": "FermionResearch/Neutrino-2",
+        "short_name": "Neutrino-2",
+        "likes": 1203,
+        "downloads": 19361,
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "tags": [
+          "neutrino2",
+          "neutrino-2",
+          "fermion-research"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
         "name": "Qwen/Qwen4-35B-A3B",
         "short_name": "Qwen4-35B-A3B",
-        "likes": 12502,
+        "likes": 12564,
         "downloads": 620206,
         "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
         "tags": [
@@ -297,7 +291,7 @@
       {
         "name": "meta-models/Muse-Glimmer-1.5-30B",
         "short_name": "Muse-Glimmer-1.5-30B",
-        "likes": 2543,
+        "likes": 2572,
         "downloads": 106653,
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
         "tags": [
@@ -311,25 +305,9 @@
         "trend": "same"
       },
       {
-        "name": "zai-org/GLM-5.4",
-        "short_name": "GLM-5.4",
-        "likes": 1431,
-        "downloads": 23342,
-        "url": "https://huggingface.co/zai-org/GLM-5.4",
-        "tags": [
-          "transformers",
-          "safetensors",
-          "glm_loop"
-        ],
-        "pipeline_tag": "text-generation",
-        "label": "文本生成",
-        "card_desc": "",
-        "trend": "same"
-      },
-      {
         "name": "sand-ai/MAGI-2",
         "short_name": "MAGI-2",
-        "likes": 632,
+        "likes": 653,
         "downloads": 1113,
         "url": "https://huggingface.co/sand-ai/MAGI-2",
         "tags": [
@@ -345,7 +323,7 @@
       {
         "name": "neuphonic/neutts-mini-1",
         "short_name": "neutts-mini-1",
-        "likes": 929,
+        "likes": 957,
         "downloads": 19390,
         "url": "https://huggingface.co/neuphonic/neutts-mini-1",
         "tags": [
@@ -357,51 +335,67 @@
         "label": "文字转语音",
         "card_desc": "",
         "trend": "same"
+      },
+      {
+        "name": "zai-org/GLM-5.4",
+        "short_name": "GLM-5.4",
+        "likes": 1444,
+        "downloads": 23342,
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "glm_loop"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
       }
     ],
     "github_trending": [
       {
         "name": "cursor/plugins",
         "desc": "Cursor plugin specification and official plugins",
-        "stars": 32788,
+        "stars": 33489,
         "stars_today": 2574,
-        "forks": 3467,
+        "forks": 3558,
         "language": "TypeScript",
         "url": "https://github.com/cursor/plugins"
       },
       {
         "name": "0x0funky/agent-sprite-forge",
         "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you ",
-        "stars": 14856,
+        "stars": 15325,
         "stars_today": 2326,
-        "forks": 1192,
+        "forks": 1234,
         "language": "Python",
         "url": "https://github.com/0x0funky/agent-sprite-forge"
       },
       {
         "name": "mattpocock/skills",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-        "stars": 362474,
+        "stars": 362912,
         "stars_today": 1689,
-        "forks": 30649,
+        "forks": 30686,
         "language": "Shell",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "name": "OpenBMB/VoxCPM",
         "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-L",
-        "stars": 46760,
+        "stars": 47012,
         "stars_today": 495,
-        "forks": 5292,
+        "forks": 5308,
         "language": "Python",
         "url": "https://github.com/OpenBMB/VoxCPM"
       },
       {
         "name": "pbakaus/impeccable",
         "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and ",
-        "stars": 134067,
+        "stars": 134374,
         "stars_today": 1065,
-        "forks": 8206,
+        "forks": 8221,
         "language": "Rust",
         "url": "https://github.com/pbakaus/impeccable"
       }
@@ -518,6 +512,6 @@
         "url": "https://openrouter.ai/meta/muse-ember-1.1"
       }
     ],
-    "hf_summary": "多模态成绝对主流，语音与视频小模型热度崛起"
+    "hf_summary": "多模态理解霸榜且Qwen4热度断层领先，语音小模型成新战场"
   }
 }
