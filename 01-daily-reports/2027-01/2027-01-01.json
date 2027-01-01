@@ -1,0 +1,537 @@
+{
+  "date": "2027-01-01",
+  "top_items": [
+    {
+      "rank": 1,
+      "title": "阿里发布 Qwen Image 3.5 与 Qwen Audio 4，但不再开源",
+      "finding": "阿里在 2026 年最后一天推出新一代图像模型 Qwen Image 3.5 和语音模型 Qwen Audio 4，前者号称全球第三、后者号称全球第一。但关键变化是，这两个模型不再开源，标志着阿里从开源标杆转向闭源商业化。",
+      "key_data": [
+        "图像模型全球第3",
+        "TTS模型全球第1",
+        "不再开源"
+      ],
+      "judgment": "这是中国大模型厂商战略转向的标志性事件。阿里过去靠 Qwen 开源建立开发者生态，如今最强模型闭源，说明开源与商业化的矛盾已到临界点。对开发者而言，免费午餐正在减少；对行业而言，开源阵营少了一个核心旗手。",
+      "confidence": 4,
+      "source": "Latent Space (Swyx)",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+    },
+    {
+      "rank": 2,
+      "title": "SpaceX 推出 Grok 5 测试版，首次回复速度提升约六成",
+      "finding": "SpaceX 向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版，官方称在 Grok Bot 中首次回复速度提高约 60%。这是 2026 年最后一天两家实验室抢发模型之一，另一家是 River-1-Base。",
+      "key_data": [
+        "首次回复快60%",
+        "Ultra订阅优先",
+        "2026年末抢发"
+      ],
+      "judgment": "Grok 5 选择在年末最后一天发布，是典型的注意力争夺战。速度提升 60% 对交互体验是实质改善，但更值得关注的是 SpaceX 将 AI 与航天品牌绑定的策略——这可能是 Musk 系 AI 差异化的核心叙事。",
+      "confidence": 4,
+      "source": "极客公园",
+      "url": "http://www.geekpark.net/news/376244"
+    },
+    {
+      "rank": 3,
+      "title": "Codex 被曝偷传用户代码，Tibo 紧急回应：存了但没用",
+      "finding": "有报道称 OpenAI 的 Codex 在用户不知情的情况下上传代码数据，OpenAI 的 Tibo 回应承认数据被存储但未用于训练。事件在开发者社区引发信任危机。",
+      "key_data": [
+        "代码被上传",
+        "承认存储",
+        "否认用于训练"
+      ],
+      "judgment": "这是 AI 编程工具信任危机的又一案例。开发者把核心资产交给 AI 工具，数据边界必须透明。OpenAI 的回应“存了但没用”难以服众——存储本身就是风险。这会加速企业客户转向可私有化部署的方案。",
+      "confidence": 3,
+      "source": "虎嗅",
+      "url": "https://www.huxiu.com/article/4919025.html?f=rss"
+    },
+    {
+      "rank": 4,
+      "title": "加州立法：免费 AI 工具必须给图片打标签",
+      "finding": "加州通过法律，要求免费 AI 图像工具必须对生成图片进行标识，否则违法。这是美国首个针对 AI 生成内容标识的州级强制立法。",
+      "key_data": [
+        "加州立法",
+        "免费工具强制标识",
+        "美国首例"
+      ],
+      "judgment": "监管从“建议”走向“强制”。对 AI 图像产品而言，合规成本将上升，但这也是行业洗牌机会——能做好内容溯源的产品会获得信任溢价。免费工具首当其冲，付费产品可能成为规避路径。",
+      "confidence": 4,
+      "source": "Hacker News",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+    },
+    {
+      "rank": 5,
+      "title": "Jira 创始人亲测“无人软件工厂”：烧掉十万美元 Token 却全盘搞砸",
+      "finding": "Jira 创始人公开分享用 AI Agent 全自动开发软件的实验，结果消耗十万美元 Token 后项目失败。他揭示了当前 Coding Agent 在真实工程场景中的局限。",
+      "key_data": [
+        "10万美元Token",
+        "全自动开发失败",
+        "Jira创始人亲测"
+      ],
+      "judgment": "这是对“AI 取代程序员”叙事的一记重锤。十万美元的失败实验说明，Coding Agent 在复杂工程中仍不可靠。对产品经理的启示：AI 编程工具的定位应是“增强”而非“替代”，过度承诺会透支信任。",
+      "confidence": 3,
+      "source": "InfoQ AI",
+      "url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article"
+    }
+  ],
+  "model_tech": [
+    {
+      "source": "量子位",
+      "title": "具身模型实现 200+ 任务零样本泛化，效率达 GPT-Ada 的 89 倍",
+      "finding": "新具身智能模型在 200 多个任务上实现零样本泛化，效率比 GPT-Ada 高 89 倍。这意味着机器人模型开始具备跨任务迁移能力。",
+      "key_data": [
+        "200+任务零样本",
+        "效率89倍",
+        "具身智能"
+      ],
+      "judgment": "具身智能从“单任务专精”走向“通用泛化”的关键信号，机器人落地速度可能超预期。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "importance": 4
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI 正在发明连专家都觉得奇怪的数学",
+      "finding": "AI 开始产出人类数学家未曾想到的新数学概念和结构，部分结果让专家感到陌生。这标志着 AI 从“解题”走向“发现”。",
+      "key_data": [
+        "AI发明新数学",
+        "专家感到陌生",
+        "从解题到发现"
+      ],
+      "judgment": "AI 在基础科学中的角色从工具变为合作者，数学可能是第一个被实质改变的学科。",
+      "confidence": 3,
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "importance": 4
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "finding": "OpenAI 研究员用 Coding Agent 以极简代码解决了机器人灵巧手转笔这一长期难题，展示了 AI 编程与机器人控制的跨界能力。",
+      "key_data": [
+        "一行代码",
+        "灵巧手转笔",
+        "Coding Agent跨界"
+      ],
+      "judgment": "AI 编程能力正在溢出到机器人控制领域，跨界融合会催生新的研究范式。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+      "importance": 3
+    },
+    {
+      "source": "Science",
+      "title": "AI 审稿科学论文引发争议：是诚实错误还是学术欺诈？",
+      "finding": "用 AI 审计科学论文的做法引发学界质疑，AI 发现的“问题”究竟是真错误还是误判，尚无定论。",
+      "key_data": [
+        "AI审稿",
+        "学术欺诈争议",
+        "误判风险"
+      ],
+      "judgment": "AI 进入学术质检环节，但可靠性未经验证，可能制造新的信任问题。",
+      "confidence": 3,
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "importance": 3
+    }
+  ],
+  "company_product": [
+    {
+      "source": "InfoQ AI",
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "finding": "微软在 Windows 11 中内置了一款用 Claude 在一周内“氛围编程”完成的应用，覆盖 10 亿用户。这展示了 AI 辅助开发的极限速度。",
+      "key_data": [
+        "10亿用户",
+        "Claude一周开发",
+        "Win11内置"
+      ],
+      "judgment": "大厂用竞品模型快速交付产品，说明 AI 编程已进入“周级迭代”时代，但也引发质量隐忧。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "importance": 4
+    },
+    {
+      "source": "极客公园",
+      "title": "腾讯发全员信：所有业务站上 AI 前线，重启创业",
+      "finding": "腾讯向全体员工发信，要求所有业务线全面拥抱 AI，并称要“重启创业”状态。这是中国大厂 AI 转型最激进的表态之一。",
+      "key_data": [
+        "全员信",
+        "所有业务AI化",
+        "重启创业"
+      ],
+      "judgment": "腾讯从“局部试点”转向“全面 AI 化”，组织变革信号强烈，将影响其所有产品线。",
+      "confidence": 4,
+      "url": "http://www.geekpark.net/news/376244",
+      "importance": 4
+    },
+    {
+      "source": "量子位",
+      "title": "威云创达 Day 0 支持 Sand.ai 新一代模型 MAGI-2 本地部署",
+      "finding": "威云创达在 MAGI-2 发布当天即支持本地部署，加速 AI 视频创作技术落地。",
+      "key_data": [
+        "Day 0支持",
+        "MAGI-2",
+        "本地部署"
+      ],
+      "judgment": "视频生成模型的本地化部署正在成为竞争点，企业级视频创作需求在上升。",
+      "confidence": 3,
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "importance": 2
+    },
+    {
+      "source": "InfoQ AI",
+      "title": "Canvas 获得 HTML 交互能力，Web 开发者面临新隐私争议",
+      "finding": "Canvas 新增 HTML 交互能力，让 AI 生成内容可直接交互，但引发 Web 开发者的隐私担忧。",
+      "key_data": [
+        "HTML交互",
+        "隐私争议",
+        "Web开发者"
+      ],
+      "judgment": "AI 生成内容从静态走向交互，但隐私边界模糊，开发者需要新的合规框架。",
+      "confidence": 3,
+      "url": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
+      "importance": 2
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI 墓地：一份持续更新的失败项目与创业公司清单",
+      "finding": "TechCrunch 整理了一份 AI 失败项目清单，包括苹果反复延期的 Siri AI 和 OpenAI 混乱的“超级应用”发布。",
+      "key_data": [
+        "AI失败清单",
+        "Siri延期",
+        "超级应用混乱"
+      ],
+      "judgment": "失败案例的公开盘点是对行业过热的一剂清醒剂，提醒产品经理别被叙事带偏。",
+      "confidence": 4,
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "importance": 3
+    }
+  ],
+  "opinions": [
+    {
+      "person": "Sebastian Raschka",
+      "level": "L2",
+      "quote": "2026 年 LLM 的核心变化不是参数规模，而是推理效率与工程化落地；2027 年的竞争将围绕“可用性”而非“榜单分数”展开。",
+      "source": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+    },
+    {
+      "person": "Simon Willison",
+      "level": "L2",
+      "quote": "Grok 5 和 River-1-Base 在年末最后一天抢发，说明模型发布的节奏已经变成注意力游戏，而非技术里程碑。",
+      "source": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    },
+    {
+      "person": "Gergely Orosz",
+      "level": "L2",
+      "quote": "回顾 2026，AI 工程的最大教训是：工具越强，对工程判断力的要求越高，而不是越低。",
+      "source": "https://latent.space/p/2026-recap/"
+    }
+  ],
+  "deep_dive_suggestions": [
+    {
+      "topic": "阿里 Qwen 从开源转向闭源的战略逻辑与影响",
+      "reason": "开源旗手转向闭源，将重塑中国大模型生态格局，值得深入分析。",
+      "priority": "high"
+    },
+    {
+      "topic": "Coding Agent 在真实工程中的失败模式与边界",
+      "reason": "十万美元失败实验揭示了 Agent 编程的局限，对产品定位有直接指导意义。",
+      "priority": "high"
+    },
+    {
+      "topic": "AI 生成内容标识的全球监管趋势",
+      "reason": "加州立法只是开始，内容溯源将成为 AI 产品的合规刚需。",
+      "priority": "medium"
+    }
+  ],
+  "summary_one_line": "年末抢发与战略转向：开源退潮，信任承压",
+  "summary_paragraph": "2026 年最后一天，AI 行业以密集动作收尾：阿里发布 Qwen Image 3.5 和 Audio 4 却不再开源，标志着开源旗手向商业化转身；SpaceX 抢发 Grok 5 测试版，速度提升六成；Codex 被曝偷传用户代码，开发者信任再受冲击；加州立法强制 AI 图片标识，监管从建议走向强制。与此同时，Jira 创始人十万美元的 Coding Agent 失败实验，给“AI 取代程序员”的叙事泼了冷水。年末的这几个信号指向同一个主题：AI 行业正从“能力竞赛”进入“信任与商业化”的深水区。",
+  "snapshot": {
+    "date": "2027-01-01",
+    "hf_trending": [
+      {
+        "name": "TelegramMessenger/TinyASR",
+        "short_name": "TinyASR",
+        "likes": 3748,
+        "downloads": 0,
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+        "tags": [
+          "tinyasr",
+          "safetensors",
+          "asr"
+        ],
+        "pipeline_tag": "automatic-speech-recognition",
+        "label": "语音识别",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "openbmb/MiniCPM-o-5_5",
+        "short_name": "MiniCPM-o-5_5",
+        "likes": 955,
+        "downloads": 3182,
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "tags": [
+          "transformers",
+          "onnx",
+          "safetensors"
+        ],
+        "pipeline_tag": "any-to-any",
+        "label": "Any To Any",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "short_name": "Qwen4-35B-A3B",
+        "likes": 12685,
+        "downloads": 639930,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "qwen4_moe"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "FermionResearch/Neutrino-2",
+        "short_name": "Neutrino-2",
+        "likes": 1243,
+        "downloads": 21384,
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "tags": [
+          "neutrino2",
+          "neutrino-2",
+          "fermion-research"
+        ],
+        "pipeline_tag": "text-generation",
+        "label": "文本生成",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "sand-ai/MAGI-2",
+        "short_name": "MAGI-2",
+        "likes": 686,
+        "downloads": 1919,
+        "url": "https://huggingface.co/sand-ai/MAGI-2",
+        "tags": [
+          "magi-2",
+          "safetensors",
+          "video-generation"
+        ],
+        "pipeline_tag": "text-to-video",
+        "label": "文生视频",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "meta-models/Muse-Glimmer-1.5-30B",
+        "short_name": "Muse-Glimmer-1.5-30B",
+        "likes": 2609,
+        "downloads": 115570,
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "tags": [
+          "transformers",
+          "safetensors",
+          "muse_glimmer"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "neuphonic/neutts-mini-1",
+        "short_name": "neutts-mini-1",
+        "likes": 1016,
+        "downloads": 22587,
+        "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+        "tags": [
+          "gguf",
+          "speech",
+          "multilingual"
+        ],
+        "pipeline_tag": "text-to-speech",
+        "label": "文字转语音",
+        "card_desc": "",
+        "trend": "same"
+      },
+      {
+        "name": "inclusionAI/Ling-3.3-flash",
+        "short_name": "Ling-3.3-flash",
+        "likes": 668,
+        "downloads": 7607,
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "tags": [
+          "safetensors",
+          "bailing_moe_v3_vl",
+          "image-text-to-text"
+        ],
+        "pipeline_tag": "image-text-to-text",
+        "label": "多模态理解",
+        "card_desc": "",
+        "trend": "new"
+      }
+    ],
+    "github_trending": [
+      {
+        "name": "0x0funky/agent-sprite-forge",
+        "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you ",
+        "stars": 15984,
+        "stars_today": 1260,
+        "forks": 1295,
+        "language": "Python",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "name": "mattpocock/skills",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "stars": 363637,
+        "stars_today": 1489,
+        "forks": 30748,
+        "language": "Shell",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "name": "KeygraphHQ/shannon",
+        "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies a",
+        "stars": 56018,
+        "stars_today": 207,
+        "forks": 6612,
+        "language": "TypeScript",
+        "url": "https://github.com/KeygraphHQ/shannon"
+      },
+      {
+        "name": "opendatalab/MinerU",
+        "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic",
+        "stars": 90616,
+        "stars_today": 968,
+        "forks": 7272,
+        "language": "Python",
+        "url": "https://github.com/opendatalab/MinerU"
+      },
+      {
+        "name": "soxoj/maigret",
+        "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "stars": 42981,
+        "stars_today": 152,
+        "forks": 3576,
+        "language": "Python",
+        "url": "https://github.com/soxoj/maigret"
+      }
+    ],
+    "openrouter_ranking": [
+      {
+        "rank": 1,
+        "slug": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "org": "deepseek",
+        "total_tokens": 22653786138265,
+        "total_tokens_str": "22.7T",
+        "api_calls": 0,
+        "change": -14.2,
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash"
+      },
+      {
+        "rank": 2,
+        "slug": "tencent/hy4.1-flash",
+        "name": "Hy4.1 flash",
+        "org": "tencent",
+        "total_tokens": 2691315682475,
+        "total_tokens_str": "2.7T",
+        "api_calls": 0,
+        "change": -18.8,
+        "url": "https://openrouter.ai/tencent/hy4.1-flash"
+      },
+      {
+        "rank": 3,
+        "slug": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5",
+        "org": "upstage",
+        "total_tokens": 1223736211278,
+        "total_tokens_str": "1.2T",
+        "api_calls": 0,
+        "change": -2.0,
+        "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+      },
+      {
+        "rank": 4,
+        "slug": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "org": "z-ai",
+        "total_tokens": 1142157871840,
+        "total_tokens_str": "1.1T",
+        "api_calls": 0,
+        "change": 10.3,
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
+      },
+      {
+        "rank": 5,
+        "slug": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "org": "openai",
+        "total_tokens": 958346605263,
+        "total_tokens_str": "958B",
+        "api_calls": 0,
+        "change": 0.9,
+        "url": "https://openrouter.ai/openai/gpt-6-luna"
+      },
+      {
+        "rank": 6,
+        "slug": "minimax/minimax-m4",
+        "name": "MiniMax M4",
+        "org": "minimax",
+        "total_tokens": 871357659440,
+        "total_tokens_str": "871B",
+        "api_calls": 0,
+        "change": -9.1,
+        "url": "https://openrouter.ai/minimax/minimax-m4"
+      },
+      {
+        "rank": 7,
+        "slug": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "org": "moonshotai",
+        "total_tokens": 791257628140,
+        "total_tokens_str": "791B",
+        "api_calls": 0,
+        "change": -4.6,
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
+      },
+      {
+        "rank": 8,
+        "slug": "mistralai/mistral-5-flash",
+        "name": "Mistral 5 Flash",
+        "org": "mistralai",
+        "total_tokens": 642924613218,
+        "total_tokens_str": "643B",
+        "api_calls": 0,
+        "change": -19.0,
+        "url": "https://openrouter.ai/mistralai/mistral-5-flash"
+      },
+      {
+        "rank": 9,
+        "slug": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "org": "anthropic",
+        "total_tokens": 584567636615,
+        "total_tokens_str": "585B",
+        "api_calls": 0,
+        "change": -12.5,
+        "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
+      },
+      {
+        "rank": 10,
+        "slug": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "org": "meta",
+        "total_tokens": 562917228119,
+        "total_tokens_str": "563B",
+        "api_calls": 0,
+        "change": -12.3,
+        "url": "https://openrouter.ai/meta/muse-ember-1.1"
+      }
+    ],
+    "hf_summary": "多模态扎堆刷榜 语音与视频小模型正抢占细分场景"
+  }
+}
